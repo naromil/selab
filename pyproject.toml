@@ -1,5 +1,5 @@
 [project]
-name = "setree"
+name = "selab"
 version = "0.1.0"
 description = "A lab for agent memory tools and memory benchmarks"
 requires-python = ">=3.11"

@@ -8,7 +8,7 @@ Scored with the official LoCoMo metrics (locomo_score.py): F1 for categories 1-4
 mentioned". Also recorded: context tokens read, follow-ups used, and whether any gold evidence turn
 was ever shown.
 
-    python -m setree.agent --llm-config chat.config.json
+    python -m selab.agent --llm-config chat.config.json
                            [--conv ...] [--per-category 4] [--budget 1024] [--steps 3]
 """
 

@@ -1,4 +1,4 @@
-# setree-py — a lab for agent memory
+# selab — a lab for agent memory
 
 A free-form workspace for trying agent memory tools and measuring them on memory benchmarks. Each
 experiment can add its own tools, and nothing here is bound to a stable design. It needs no other
@@ -25,8 +25,8 @@ Dependencies: `numpy`, `onnxruntime`, `tokenizers` (see `pyproject.toml`).
 ```bash
 scripts/fetch_data.sh                     # model + LoCoMo into data/ (gitignored)
 python3 -m pytest tests                   # model-free unit tests
-python3 -m setree.eval [--conv conv-26]
-python3 -m setree.agent --llm-config chat.config.json [--per-category 4] [--budget 1024] [--steps 3]
+python3 -m selab.eval [--conv conv-26]
+python3 -m selab.agent --llm-config chat.config.json [--per-category 4] [--budget 1024] [--steps 3]
 ```
 
 `--llm-config` reads the `chat` section (`base_url`, `model`, optional `api_key`, `timeout_s`) of a
@@ -37,7 +37,7 @@ key via `SETR_LLM_API_KEY`. Outputs go to `out/` (gitignored).
 
 Agents get bash through `Sandbox` (needs `bubblewrap`). It shows them `/memory` read-only, a
 persistent writable `/work` and the host's `/usr`. The project (so `data/` with its gold answers,
-and `out/`), the home dir, the environment and the network are out of reach. `setree/sandbox.py`
+and `out/`), the home dir, the environment and the network are out of reach. `selab/sandbox.py`
 lists the rest of what it guarantees, and its limits.
 
 ```python

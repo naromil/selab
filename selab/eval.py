@@ -4,7 +4,7 @@ Every gold evidence turn of every question (categories 1-4) is classified:
   direct    the turn is in the context verbatim
   silent    nothing in the context points to it
 
-    python -m setree.eval [--conv conv-26 ...] [--budgets 256,512,1024,2048]
+    python -m selab.eval [--conv conv-26 ...] [--budgets 256,512,1024,2048]
 """
 
 from __future__ import annotations

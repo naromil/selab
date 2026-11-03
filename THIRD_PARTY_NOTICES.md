@@ -6,7 +6,7 @@
 - **Author:** NLTK Project
 - **Copyright:** 2001-2024 NLTK Project (https://www.nltk.org/)
 - **License:** Apache-2.0
-- **Used for:** `setree/porter.py` — vendored from `nltk/stem/porter.py`
+- **Used for:** `selab/porter.py` — vendored from `nltk/stem/porter.py`
   (tag v3.10.3), with the nltk-only imports and the treebank `demo()` removed.
   The official LoCoMo evaluation code stems F1 tokens with
   `nltk.stem.PorterStemmer`; the vendored copy gives the same stems without the dependency.

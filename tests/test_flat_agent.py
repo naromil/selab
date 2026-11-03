@@ -4,9 +4,9 @@ import unittest
 
 import numpy as np
 
-from setree.agent import parse_action, run_episode
-from setree.flat import estimate_tokens, flat_topk, pack
-from setree.locomo import Conversation
+from selab.agent import parse_action, run_episode
+from selab.flat import estimate_tokens, flat_topk, pack
+from selab.locomo import Conversation
 
 ITEMS = ["a" * 40, "b" * 40, "c" * 40]  # 10 tokens each
 EMBS = np.array([[1.0, 0.0], [0.8, 0.6], [0.0, 1.0]])

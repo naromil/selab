@@ -1,7 +1,7 @@
 import unittest
 
-from setree import porter
-from setree.locomo_score import f1_multi, f1_score, normalize_answer, score_generation
+from selab import porter
+from selab.locomo_score import f1_multi, f1_score, normalize_answer, score_generation
 
 
 class LocomoScoreTest(unittest.TestCase):

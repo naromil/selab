@@ -10,9 +10,9 @@ import unittest
 from pathlib import Path
 from unittest import mock
 
-from setree import paths, sandbox
-from setree.locomo import Conversation, export_memory
-from setree.sandbox import Sandbox, SandboxError
+from selab import paths, sandbox
+from selab.locomo import Conversation, export_memory
+from selab.sandbox import Sandbox, SandboxError
 
 HAS_BWRAP = shutil.which("bwrap") is not None
 
