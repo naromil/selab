@@ -1,0 +1,9 @@
+[project]
+name = "setree"
+version = "0.1.0"
+description = "A lab for agent memory tools and memory benchmarks"
+requires-python = ">=3.11"
+dependencies = ["numpy", "onnxruntime", "tokenizers"]
+
+[tool.ruff]
+line-length = 110
