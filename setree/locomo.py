@@ -9,6 +9,7 @@ from __future__ import annotations
 
 import json
 from dataclasses import dataclass
+from pathlib import Path
 
 from .paths import DATA
 
@@ -48,3 +49,14 @@ def load_conversations(ids: list[str] | None = None) -> list[Conversation]:
         ]
         out.append(Conversation(raw["sample_id"], items, turn_index, qas))
     return out
+
+
+def export_memory(conv: Conversation, dest: str | Path) -> Path:
+    """Write what an agent may read: turns.txt, one turn per line (line n is item id n-1).
+
+    Only the turns: the questions, gold answers and evidence stay out.
+    """
+    path = Path(dest) / "turns.txt"
+    path.parent.mkdir(parents=True, exist_ok=True)
+    path.write_text("".join(item + "\n" for item in conv.items))
+    return path

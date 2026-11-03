@@ -15,6 +15,7 @@ repository: the data comes from `scripts/fetch_data.sh`.
 | `locomo_score.py`, `porter.py` | official LoCoMo QA metric and its Porter stemmer |
 | `eval.py` | single-shot retrieval baseline |
 | `agent.py` | agent loop with `SEARCH <query>` follow-ups |
+| `sandbox.py` | bash sandbox for agent tools |
 | `paths.py` | locations of `data/` and `out/` |
 
 ## Run
@@ -31,6 +32,22 @@ python3 -m setree.agent --llm-config chat.config.json [--per-category 4] [--budg
 `--llm-config` reads the `chat` section (`base_url`, `model`, optional `api_key`, `timeout_s`) of a
 JSON file; `chat.config.json` is gitignored. Otherwise pass `--llm-base-url`/`--llm-model` and the
 key via `SETR_LLM_API_KEY`. Outputs go to `out/` (gitignored).
+
+## Sandbox
+
+Agents get bash through `Sandbox` (needs `bubblewrap`). It shows them `/memory` read-only, a
+persistent writable `/work` and the host's `/usr`. The project (so `data/` with its gold answers,
+and `out/`), the home dir, the environment and the network are out of reach. `setree/sandbox.py`
+lists the rest of what it guarantees, and its limits.
+
+```python
+with tempfile.TemporaryDirectory() as memory, Sandbox(memory) as sandbox:
+    export_memory(conv, memory)                         # the turns only, no questions or answers
+    result = sandbox.run("grep -in paris /memory/turns.txt | head")
+    result.output, result.exit_code, result.timed_out, result.truncated
+```
+
+Output is capped, so count `result.output` against an experiment's token budget.
 
 ## Benchmark: LoCoMo
 
