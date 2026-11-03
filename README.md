@@ -14,7 +14,9 @@ repository: the data comes from `scripts/fetch_data.sh`.
 | `locomo.py` | LoCoMo items (one per turn, `[date] speaker: text`) |
 | `locomo_score.py`, `porter.py` | official LoCoMo QA metric and its Porter stemmer |
 | `eval.py` | single-shot retrieval baseline |
-| `agent.py` | agent loop with `SEARCH <query>` follow-ups |
+| `agent.py` | agent loop over a chosen tool set (`--tools`) |
+| `tools.py` | the tools: `search` (flat top-k) and bash tools over memory (`ls`, `read`, `grep`, `write`, `bash`) |
+| `ledger.py` | the experiment history in `experiments/`, and paired comparisons between runs |
 | `sandbox.py` | bash sandbox for agent tools |
 | `paths.py` | locations of `data/` and `out/` |
 
@@ -26,16 +28,26 @@ Dependencies: `numpy`, `onnxruntime`, `tokenizers` (see `pyproject.toml`).
 scripts/fetch_data.sh                     # model + LoCoMo into data/ (gitignored)
 python3 -m pytest tests                   # model-free unit tests
 python3 -m selab.eval [--conv conv-26]
-python3 -m selab.agent --llm-config chat.config.json [--per-category 4] [--budget 1024] [--steps 3]
+python3 -m selab.agent --llm-config chat.config.json [--tools search] [--per-category 4] [--budget 1024] [--steps 3]
+python3 -m selab.agent --llm-config chat.config.json --tools search,grep,read --record --note "why"
+python3 -m selab.ledger list            # or: compare <ids> vs <ids>, best
 ```
 
 `--llm-config` reads the `chat` section (`base_url`, `model`, optional `api_key`, `timeout_s`) of a
 JSON file; `chat.config.json` is gitignored. Otherwise pass `--llm-base-url`/`--llm-model` and the
 key via `SETR_LLM_API_KEY`. Outputs go to `out/` (gitignored).
 
+## Experiments
+
+`experiments/PROTOCOL.md` is how tools are tested, kept or dropped, one cycle at a time:
+`active.json` is the current best tool set, `CANDIDATES.md` the queue of ideas, `DECISIONS.md` what
+each cycle decided, and `ledger.jsonl` with `runs/` every recorded run. `scripts/setup_env.sh` prepares
+a fresh cloud session (bubblewrap, Python dependencies, data).
+
 ## Sandbox
 
-Agents get bash through `Sandbox` (needs `bubblewrap`). It shows them `/memory` read-only, a
+Agents get bash through `Sandbox` (needs `bubblewrap`). It shows them `/memory` (read-only, or
+writable with `memory_writable=True`, as the agent's tools use it on a per-question copy), a
 persistent writable `/work` and the host's `/usr`. The project (so `data/` with its gold answers,
 and `out/`), the home dir, the environment and the network are out of reach. `selab/sandbox.py`
 lists the rest of what it guarantees, and its limits.
@@ -48,6 +60,9 @@ with tempfile.TemporaryDirectory() as memory, Sandbox(memory) as sandbox:
 ```
 
 Output is capped, so count `result.output` against an experiment's token budget.
+
+Run it as a non-root user: Linux does not apply the process limit (`ulimit -u`) to root, so as root a
+fork bomb is stopped only by the timeout (`test_process_limit_stops_fork_bombs` fails as root).
 
 ## Benchmark: LoCoMo
 

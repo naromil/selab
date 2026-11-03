@@ -69,8 +69,10 @@ class SandboxTest(unittest.TestCase):
         hidden = [paths.PROJECT, paths.DATA, paths.OUT, Path.home(), self.outside]
         for path in hidden:
             self.assertNotEqual(box.run(f"ls '{path}'").exit_code, 0, path)
-        self.assertEqual(box.run("ls /").output.split(), "bin dev lib lib64 memory proc tmp usr work".split())
-        self.assertEqual(box.run("ls /home /etc /run /sys /root 2>/dev/null | wc -l").output, "0\n")
+        top = set(box.run("ls /").output.split()) - {"etc"}  # /etc only on Debian, see below
+        self.assertEqual(top, {"bin", "dev", "lib", "lib64", "memory", "proc", "tmp", "usr", "work"})
+        self.assertEqual(box.run("ls /home /run /sys /root 2>/dev/null | wc -l").output, "0\n")
+        self.assertIn(box.run("ls /etc").output, ("", "alternatives\n"))  # only Debian's symlink farm
 
     def test_environment_is_empty(self):
         with mock.patch.dict(os.environ, {"SETR_LLM_API_KEY": "canary"}):

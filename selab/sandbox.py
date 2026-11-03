@@ -2,12 +2,14 @@
 
 Built on bubblewrap. Each `run` is one fresh bash in new namespaces:
 
-  /memory   read-only, the memories to play with
+  /memory   the memories to play with: read-only, or writable with memory_writable=True (then it
+            is the caller's copy to lose: limits on /work's size do not cover it, only max_file_mb)
   /work     writable, the working dir and $HOME; persists between runs of one Sandbox
   /tmp      writable, small, emptied after every run
   /usr      read-only, the host's tools (grep, python3, ...)
 
-Hidden: the home dir, the project (so gold answers in data/ and past results in out/), /etc, /run
+Hidden: the home dir, the project (so gold answers in data/ and past results in out/), /etc (but
+/etc/alternatives, which Debian's /usr/bin links into), /run
 and the host's other processes. There is no network and the environment is empty. If bubblewrap
 cannot start, the constructor raises: commands never run unsandboxed.
 
@@ -27,6 +29,7 @@ import tempfile
 import time
 from dataclasses import dataclass
 from pathlib import Path
+from typing import Self
 
 from .paths import DATA, OUT
 
@@ -58,6 +61,7 @@ class Sandbox:
         max_file_mb: int = 64,
         max_processes: int = 256,
         max_scratch_mb: int = 256,
+        memory_writable: bool = False,
     ):
         self.memory_dir = Path(memory_dir).resolve()
         if not self.memory_dir.is_dir():
@@ -69,6 +73,7 @@ class Sandbox:
         if not self.bwrap:
             raise SandboxError("bubblewrap is not installed (bwrap not found)")
         self.timeout_s = timeout_s
+        self.memory_writable = memory_writable
         self.max_output_bytes = max_output_bytes
         self.limits = [str(max_memory_mb * 1024), str(max_file_mb * 1024), str(max_processes)]
         self.max_scratch_bytes = max_scratch_mb * 1024 * 1024
@@ -78,7 +83,7 @@ class Sandbox:
             self.close()
             raise SandboxError(f"bubblewrap failed to start: {probe.output.strip()}")
 
-    def __enter__(self) -> Sandbox:
+    def __enter__(self) -> Self:
         return self
 
     def __exit__(self, *exc: object) -> None:
@@ -135,14 +140,13 @@ class Sandbox:
             "--clearenv",
             "--hostname", "sandbox",
             "--ro-bind", "/usr", "/usr",
-            "--symlink", "usr/bin", "/bin",
-            "--symlink", "usr/lib", "/lib",
-            "--symlink", "usr/lib", "/lib64",
+            *_usr_links(),
+            "--ro-bind-try", "/etc/alternatives", "/etc/alternatives",  # Debian's /usr/bin/python3 links here
             "--proc", "/proc",
             "--dev", "/dev",
             "--remount-ro", "/dev",  # bwrap's /dev is an unbounded tmpfs that would otherwise fill RAM
             "--size", str(TMP_BYTES), "--tmpfs", "/tmp",
-            "--ro-bind", str(self.memory_dir), "/memory",
+            "--bind" if self.memory_writable else "--ro-bind", str(self.memory_dir), "/memory",
             "--bind", self.scratch.name, "/work",
             "--remount-ro", "/",
             "--chdir", "/work",
@@ -193,6 +197,18 @@ class Sandbox:
                 except OSError:
                     pass
         return total
+
+
+def _usr_links() -> list[str]:
+    """/bin, /lib, ... as the host links them into /usr (Arch: /lib64 -> usr/lib; Debian: usr/lib64)."""
+    args = []
+    for name in ("bin", "lib", "lib32", "lib64"):
+        host = Path("/") / name
+        if host.is_symlink():
+            args += ["--symlink", os.readlink(host), str(host)]
+        elif name == "bin":
+            args += ["--symlink", "usr/bin", "/bin"]
+    return args
 
 
 def _kill_group(proc: subprocess.Popen) -> None:
