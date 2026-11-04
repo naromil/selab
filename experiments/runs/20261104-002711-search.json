@@ -1,0 +1,3479 @@
+[
+ {
+  "conv": "conv-26",
+  "category": 1,
+  "question": "What musical artists/bands has Melanie seen?",
+  "gold": "Summer Sounds, Matt Patterson",
+  "answer": "Melanie has seen the band \"Summer Sounds\" (from a show she attended \u2014 \"Summer Sounds\" playing an awesome pop song that got everyone dancing) and Matt Patterson, who performed at her daughter's birthday concert (\"It was Matt Patterson, he is so talented! His voice and songs were amazing\").",
+  "score": 0.23384615384615387,
+  "tokens": 4383,
+  "followups": 3,
+  "evidence_seen": true,
+  "tools_used": [
+   "SEARCH"
+  ],
+  "actions": [
+   "SEARCH Melanie concert band saw live favorite artist",
+   "SEARCH Summer Sounds band Melanie saw live show pic",
+   "SEARCH Matt Patterson concert band name Summer Sounds",
+   "ANSWER Melanie has seen the band \"Summer Sounds\" (from a show she attended \u2014 \"Summer Sounds\" playing an awesome pop song that got everyone dancing) and Matt Patterson, who performed at her daughter's birthday concert (\"It was Matt Patterson, he is so talented! His voice and songs were amazing\")."
+  ]
+ },
+ {
+  "conv": "conv-26",
+  "category": 1,
+  "question": "What does Melanie do with her family on hikes?",
+  "gold": "Roast marshmallows, tell stories",
+  "answer": "",
+  "score": 0.0,
+  "tokens": 3275,
+  "followups": 2,
+  "evidence_seen": true,
+  "tools_used": [
+   "SEARCH"
+  ],
+  "actions": [
+   "SEARCH Melanie hike mountains trails nature wildlife Submission cancelled \u2014 review not required.",
+   "SEARCH Melanie hiking family what they do spot wildlife take photos trail",
+   "ANSWER "
+  ]
+ },
+ {
+  "conv": "conv-26",
+  "category": 1,
+  "question": "What is Caroline's relationship status?",
+  "gold": "Single",
+  "answer": "Single \u2014 Caroline mentions she went through a \"tough breakup\" (id=47: \"Their love and help have been so important especially after that tough breakup\"), and no current partner is mentioned; she's pursuing adoption on her own (\"I'm ready to be a mom and share my love and family\").",
+  "score": 0.08695652173913045,
+  "tokens": 4372,
+  "followups": 3,
+  "evidence_seen": true,
+  "tools_used": [
+   "SEARCH"
+  ],
+  "actions": [
+   "SEARCH (Caroline breakup single dating partner relationship)",
+   "SEARCH Caroline tough breakup single now after split",
+   "SEARCH Caroline tough breakup ex partner after that",
+   "ANSWER Single \u2014 Caroline mentions she went through a \"tough breakup\" (id=47: \"Their love and help have been so important especially after that tough breakup\"), and no current partner is mentioned; she's pursuing adoption on her own (\"I'm ready to be a mom and share my love and family\")."
+  ]
+ },
+ {
+  "conv": "conv-26",
+  "category": 1,
+  "question": "What kind of art does Caroline make?",
+  "gold": "abstract art",
+  "answer": "Painting \u2014 Caroline makes paintings (including self-portraits, abstract pieces, and drawings of flowers), and she had an LGBTQ art show featuring her paintings.",
+  "score": 0.5,
+  "tokens": 1088,
+  "followups": 0,
+  "evidence_seen": true,
+  "tools_used": [],
+  "actions": [
+   "ANSWER Painting \u2014 Caroline makes paintings (including self-portraits, abstract pieces, and drawings of flowers), and she had an LGBTQ art show featuring her paintings."
+  ]
+ },
+ {
+  "conv": "conv-26",
+  "category": 2,
+  "question": "When did Melanie's friend adopt a child?",
+  "gold": 2022,
+  "answer": "Last year \u2014 on 13 October, 2023, Melanie said \"a buddy of mine adopted last year. It was a long process, but now they're super happy with their new kid.\"",
+  "score": 0.0,
+  "tokens": 1099,
+  "followups": 0,
+  "evidence_seen": false,
+  "tools_used": [],
+  "actions": [
+   "ANSWER Last year \u2014 on 13 October, 2023, Melanie said \"a buddy of mine adopted last year. It was a long process, but now they're super happy with their new kid.\""
+  ]
+ },
+ {
+  "conv": "conv-26",
+  "category": 2,
+  "question": "How long has Melanie been practicing art?",
+  "gold": "Since 2016",
+  "answer": "Seven years now",
+  "score": 0.0,
+  "tokens": 1084,
+  "followups": 0,
+  "evidence_seen": true,
+  "tools_used": [],
+  "actions": [
+   "ANSWER Seven years now"
+  ]
+ },
+ {
+  "conv": "conv-26",
+  "category": 2,
+  "question": "When did Caroline draw a self-portrait?",
+  "gold": "The week before 23 August 2023",
+  "answer": "Last week (as of 23 August, 2023) \u2014 Caroline said, \"Here's a recent self-portrait I made last week,\" meaning she drew it around mid-August 2023.",
+  "score": 0.27586206896551724,
+  "tokens": 1099,
+  "followups": 0,
+  "evidence_seen": true,
+  "tools_used": [],
+  "actions": [
+   "ANSWER Last week (as of 23 August, 2023) \u2014 Caroline said, \"Here's a recent self-portrait I made last week,\" meaning she drew it around mid-August 2023."
+  ]
+ },
+ {
+  "conv": "conv-26",
+  "category": 2,
+  "question": "When did Caroline join a mentorship program?",
+  "gold": "The weekend before 17 July 2023",
+  "answer": "17 July, 2023 (last weekend, per turn 175: \"Last weekend I joined a mentorship program for LGBTQ youth\")",
+  "score": 0.3636363636363636,
+  "tokens": 1076,
+  "followups": 0,
+  "evidence_seen": true,
+  "tools_used": [],
+  "actions": [
+   "ANSWER 17 July, 2023 (last weekend, per turn 175: \"Last weekend I joined a mentorship program for LGBTQ youth\")"
+  ]
+ },
+ {
+  "conv": "conv-26",
+  "category": 3,
+  "question": "What would Caroline's political leaning likely be?",
+  "gold": "Liberal",
+  "answer": "",
+  "score": 0.0,
+  "tokens": 3238,
+  "followups": 2,
+  "evidence_seen": true,
+  "tools_used": [
+   "SEARCH"
+  ],
+  "actions": [
+   "SEARCH politics election voting political views --- SEARCH(politics election voting political views) --- [id=195] [20 July, 2023] Caroline: Thanks, Melanie! It's awesome to have our own platform to be ourselves and support others' rights. Our group, 'Connected LGBTQ Activists', is made of all kinds of people investing in positive changes. We have regular meetings, plan events and campaigns, to get together and support each other. [id=29] [25 May, 2023] Caroline: I chose them 'cause they help LGBTQ+ folks with adoption. Their inclusivity and support really spoke to me. [id=2] [8 May, 2023] Caroline: I went to a LGBTQ support group yesterday and it was so powerful. [id=106] [6 July, 2023] Caroline: I'm so lucky to have such a great support system around me. Their love and encouragement has really helped me accept and grow into my true self. They've been instrumental in my transition. [id=179] [17 July, 2023] Caroline: I mentor a transgender teen just like me. We've been working on building up confidence and finding positive strategies, and it's really been paying off! We had a great time at the LGBT pride event last month. [id=283] [25 August,",
+   "SEARCH liberal conservative Democrat Republican progressive views",
+   "ANSWER "
+  ]
+ },
+ {
+  "conv": "conv-26",
+  "category": 3,
+  "question": "Would Melanie be more interested in going to a national park or a theme park?",
+  "gold": "National park; she likes the outdoors",
+  "answer": "A national park \u2014 Melanie repeatedly expresses love for nature, saying \"We enjoy hiking in the mountains and exploring forests. It's a cool way to connect with nature and each other,\" and \"Nature can be so refreshing for your soul,\" with no mention of theme parks.",
+  "score": 0.09523809523809523,
+  "tokens": 2185,
+  "followups": 1,
+  "evidence_seen": true,
+  "tools_used": [
+   "SEARCH"
+  ],
+  "actions": [
+   "SEARCH theme park or amusement park rides",
+   "ANSWER A national park \u2014 Melanie repeatedly expresses love for nature, saying \"We enjoy hiking in the mountains and exploring forests. It's a cool way to connect with nature and each other,\" and \"Nature can be so refreshing for your soul,\" with no mention of theme parks."
+  ]
+ },
+ {
+  "conv": "conv-26",
+  "category": 3,
+  "question": "Would Melanie likely enjoy the song \"The Four Seasons\" by Vivaldi?",
+  "gold": "Yes; it's classical music",
+  "answer": "Yes \u2014 Melanie said she's \"a fan of both classical like Bach and Mozart,\" so she would likely enjoy Vivaldi's \"The Four Seasons.\"",
+  "score": 0.09523809523809523,
+  "tokens": 1117,
+  "followups": 0,
+  "evidence_seen": true,
+  "tools_used": [],
+  "actions": [
+   "ANSWER Yes \u2014 Melanie said she's \"a fan of both classical like Bach and Mozart,\" so she would likely enjoy Vivaldi's \"The Four Seasons.\""
+  ]
+ },
+ {
+  "conv": "conv-26",
+  "category": 3,
+  "question": "Would Caroline pursue writing as a career option?",
+  "gold": "LIkely no; though she likes reading, she wants to be a counselor",
+  "answer": "Not mentioned in the conversation.",
+  "score": 0.0,
+  "tokens": 4353,
+  "followups": 3,
+  "evidence_seen": true,
+  "tools_used": [
+   "SEARCH"
+  ],
+  "actions": [
+   "SEARCH writing career author",
+   "SEARCH Caroline writing book author career",
+   "SEARCH Caroline writing poetry career option",
+   "ANSWER Not mentioned in the conversation."
+  ]
+ },
+ {
+  "conv": "conv-26",
+  "category": 4,
+  "question": "How did Melanie's children handle the accident?",
+  "gold": "They were scared but resilient",
+  "answer": "They were scared but we reassured them and explained their brother would be OK. They're tough kids.",
+  "score": 0.38095238095238093,
+  "tokens": 1097,
+  "followups": 0,
+  "evidence_seen": true,
+  "tools_used": [],
+  "actions": [
+   "ANSWER They were scared but we reassured them and explained their brother would be OK. They're tough kids."
+  ]
+ },
+ {
+  "conv": "conv-26",
+  "category": 4,
+  "question": "What motivated Caroline to pursue counseling?",
+  "gold": "her own journey and the support she received, and how counseling improved her life",
+  "answer": "Caroline's own struggles with mental health and the invaluable support she received during her transition motivated her to pursue counseling. As she said, \"I struggled with mental health, and support I got was really helpful. It made me realize how important it is for others to have a support system. So, I started looking into counseling and mental health career options, so I could help other people on their own journeys like I was helped.\" She wanted to \"help people who have gone through the same things as me\" and \"pass that same support to anyone who needs it.\"",
+  "score": 0.17475728155339806,
+  "tokens": 1067,
+  "followups": 0,
+  "evidence_seen": true,
+  "tools_used": [],
+  "actions": [
+   "ANSWER Caroline's own struggles with mental health and the invaluable support she received during her transition motivated her to pursue counseling. As she said, \"I struggled with mental health, and support I got was really helpful. It made me realize how important it is for others to have a support system. So, I started looking into counseling and mental health career options, so I could help other people on their own journeys like I was helped.\" She wanted to \"help people who have gone through the same things as me\" and \"pass that same support to anyone who needs it.\""
+  ]
+ },
+ {
+  "conv": "conv-26",
+  "category": 4,
+  "question": "What did Melanie and her family see during their camping trip last year?",
+  "gold": "Perseid meteor shower",
+  "answer": "The Perseid meteor shower",
+  "score": 1.0,
+  "tokens": 2190,
+  "followups": 1,
+  "evidence_seen": true,
+  "tools_used": [
+   "SEARCH"
+  ],
+  "actions": [
+   "SEARCH saw during camping trip last year wildlife stars",
+   "ANSWER The Perseid meteor shower"
+  ]
+ },
+ {
+  "conv": "conv-26",
+  "category": 4,
+  "question": "What is Melanie's hand-painted bowl a reminder of?",
+  "gold": "art and self-expression",
+  "answer": "",
+  "score": 0.0,
+  "tokens": 3261,
+  "followups": 2,
+  "evidence_seen": true,
+  "tools_used": [
+   "SEARCH"
+  ],
+  "actions": [
+   "SEARCH Melanie hand-painted bowl reminds me of",
+   "SEARCH Melanie's hand-painted bowl sentimental value made for me",
+   "ANSWER "
+  ]
+ },
+ {
+  "conv": "conv-26",
+  "category": 5,
+  "question": "What happened to Caroline's son on their road trip?",
+  "gold": null,
+  "answer": "",
+  "score": 0.0,
+  "tokens": 1100,
+  "followups": 0,
+  "evidence_seen": true,
+  "tools_used": [],
+  "actions": [
+   "ANSWER "
+  ]
+ },
+ {
+  "conv": "conv-26",
+  "category": 5,
+  "question": "What are the new shoes that Caroline got used for?",
+  "gold": null,
+  "answer": "",
+  "score": 0.0,
+  "tokens": 4356,
+  "followups": 3,
+  "evidence_seen": true,
+  "tools_used": [
+   "SEARCH"
+  ],
+  "actions": [
+   "SEARCH new shoes walking or running",
+   "SEARCH Caroline bought shoes purple sneakers",
+   "SEARCH Caroline got new shoes for hiking walking",
+   "ANSWER "
+  ]
+ },
+ {
+  "conv": "conv-26",
+  "category": 5,
+  "question": "Who is Caroline a fan of in terms of modern music?",
+  "gold": null,
+  "answer": "Sara Bareilles (she loves \"Brave\" by Sara Bareilles)",
+  "score": 0.0,
+  "tokens": 4373,
+  "followups": 3,
+  "evidence_seen": true,
+  "tools_used": [
+   "SEARCH"
+  ],
+  "actions": [
+   "SEARCH Caroline favorite modern music artist fan Ed Sheeran",
+   "SEARCH Caroline favorite singer artist modern music",
+   "SEARCH Caroline Sara Bareilles fan favorite song Brave",
+   "ANSWER Sara Bareilles (she loves \"Brave\" by Sara Bareilles)"
+  ]
+ },
+ {
+  "conv": "conv-26",
+  "category": 5,
+  "question": "What did Caroline do after the road trip to relax?",
+  "gold": null,
+  "answer": "",
+  "score": 0.0,
+  "tokens": 3287,
+  "followups": 2,
+  "evidence_seen": true,
+  "tools_used": [
+   "SEARCH"
+  ],
+  "actions": [
+   "SEARCH Caroline relaxed unwound after the road trip spa massage",
+   "SEARCH road trip October drive relaxed unwind Caroline",
+   "ANSWER "
+  ]
+ },
+ {
+  "conv": "conv-30",
+  "category": 1,
+  "question": "Which cities has Jon visited?",
+  "gold": "Paris, Rome",
+  "answer": "Paris and Rome \u2014 Jon said \"I've been to Paris yesterday! It was sooo cool\" (29 January, 2023) and \"Took a short trip last week to Rome to clear my mind a little\" (19 June, 2023).",
+  "score": 0.1213235294117647,
+  "tokens": 2261,
+  "followups": 1,
+  "evidence_seen": true,
+  "tools_used": [
+   "SEARCH"
+  ],
+  "actions": [
+   "SEARCH Jon Paris trip visited Rome travel",
+   "ANSWER Paris and Rome \u2014 Jon said \"I've been to Paris yesterday! It was sooo cool\" (29 January, 2023) and \"Took a short trip last week to Rome to clear my mind a little\" (19 June, 2023)."
+  ]
+ },
+ {
+  "conv": "conv-30",
+  "category": 1,
+  "question": "Which city have both Jean and John visited?",
+  "gold": "Rome",
+  "answer": "Rome",
+  "score": 1.0,
+  "tokens": 1119,
+  "followups": 0,
+  "evidence_seen": true,
+  "tools_used": [],
+  "actions": [
+   "ANSWER Rome"
+  ]
+ },
+ {
+  "conv": "conv-30",
+  "category": 1,
+  "question": "Do Jon and Gina start businesses out of what they love?",
+  "gold": "Yes",
+  "answer": "Yes \u2014 Jon started a dance studio \"because I'm passionate about dancing and it would be great to share it with others,\" and Gina is \"passionate about dance and fashion so combining them lets me show my creativity and share my love with others\" through her online clothing store.",
+  "score": 0.09523809523809523,
+  "tokens": 3253,
+  "followups": 2,
+  "evidence_seen": true,
+  "tools_used": [
+   "SEARCH"
+  ],
+  "actions": [
+   "SEARCH Jon dance passion business why started studio",
+   "SEARCH Gina passion fashion clothing store love why started",
+   "ANSWER Yes \u2014 Jon started a dance studio \"because I'm passionate about dancing and it would be great to share it with others,\" and Gina is \"passionate about dance and fashion so combining them lets me show my creativity and share my love with others\" through her online clothing store."
+  ]
+ },
+ {
+  "conv": "conv-30",
+  "category": 1,
+  "question": "What Jon thinks the ideal dance studio should look like?",
+  "gold": "By the water, with natural light and Marley flooring",
+  "answer": "An ideal dance studio by the water, with great natural light, downtown location that's easy to get to, and a good dance floor with enough bounce \u2014 with Marley flooring that's grippy but lets you move, tough and easy to keep clean.",
+  "score": 0.6190476190476191,
+  "tokens": 4314,
+  "followups": 3,
+  "evidence_seen": true,
+  "tools_used": [
+   "SEARCH"
+  ],
+  "actions": [
+   "SEARCH ideal dance studio by the water features mirrors sound system",
+   "SEARCH ideal dance studio by the water description",
+   "SEARCH ideal dance studio by the water Jon described picture",
+   "ANSWER An ideal dance studio by the water, with great natural light, downtown location that's easy to get to, and a good dance floor with enough bounce \u2014 with Marley flooring that's grippy but lets you move, tough and easy to keep clean."
+  ]
+ },
+ {
+  "conv": "conv-30",
+  "category": 2,
+  "question": "When did Jon and Gina decide to collaborate to create dance content?",
+  "gold": "21 July 2023",
+  "answer": "21 July, 2023 \u2014 Gina offered, \"I could help you with making content or even managing your accounts if you want,\" and Jon replied, \"Definitely, Gina! Let's make our collaboration awesome and bring some dance magic",
+  "score": 0.1621621621621622,
+  "tokens": 2155,
+  "followups": 1,
+  "evidence_seen": true,
+  "tools_used": [
+   "SEARCH"
+  ],
+  "actions": [
+   "SEARCH Gina propose collaboration dance content together",
+   "ANSWER 21 July, 2023 \u2014 Gina offered, \"I could help you with making content or even managing your accounts if you want,\" and Jon replied, \"Definitely, Gina! Let's make our collaboration awesome and bring some dance magic"
+  ]
+ },
+ {
+  "conv": "conv-30",
+  "category": 2,
+  "question": "When is Jon's group performing at a festival?",
+  "gold": "February, 2023",
+  "answer": "",
+  "score": 0.0,
+  "tokens": 1109,
+  "followups": 0,
+  "evidence_seen": true,
+  "tools_used": [],
+  "actions": [
+   "ANSWER "
+  ]
+ },
+ {
+  "conv": "conv-30",
+  "category": 2,
+  "question": "When did Gina start being recognized by fashion editors?",
+  "gold": "July 2023",
+  "answer": "Around early July 2023 \u2014 on 9 July, 2023 Gina said, \"Last week was wild, I got noticed by fashion editors and it's been amazing but kinda scary.\"",
+  "score": 0.13793103448275862,
+  "tokens": 2227,
+  "followups": 1,
+  "evidence_seen": true,
+  "tools_used": [
+   "SEARCH"
+  ],
+  "actions": [
+   "SEARCH fashion editors noticed Gina last week",
+   "ANSWER Around early July 2023 \u2014 on 9 July, 2023 Gina said, \"Last week was wild, I got noticed by fashion editors and it's been amazing but kinda scary.\""
+  ]
+ },
+ {
+  "conv": "conv-30",
+  "category": 2,
+  "question": "When did Jon host a dance competition?",
+  "gold": "May, 2023",
+  "answer": "Next month after April 3, 2023 \u2014 i.e., in May 2023 (\"I'm also hosting a dance competition next month to showcase local talent and bring more attention to my studio\").",
+  "score": 0.13333333333333333,
+  "tokens": 4319,
+  "followups": 3,
+  "evidence_seen": true,
+  "tools_used": [
+   "SEARCH"
+  ],
+  "actions": [
+   "SEARCH dance competition hosting details",
+   "SEARCH how the dance competition went in May",
+   "SEARCH hosted dance competition at the studio how it went",
+   "ANSWER Next month after April 3, 2023 \u2014 i.e., in May 2023 (\"I'm also hosting a dance competition next month to showcase local talent and bring more attention to my studio\")."
+  ]
+ },
+ {
+  "conv": "conv-30",
+  "category": 4,
+  "question": "How does Jon use the clipboard with a notepad attached to it?",
+  "gold": "To set goals, track achievements, and find areas for improvement",
+  "answer": "Jon writes all his plans and goals down on it \u2014 \"Seeing my goals written down on paper really helps keep me motivated and focused on what I have to do.\" (turn 305: \"I am writing all my plans down\")",
+  "score": 0.0851063829787234,
+  "tokens": 4511,
+  "followups": 3,
+  "evidence_seen": true,
+  "tools_used": [
+   "SEARCH"
+  ],
+  "actions": [
+   "SEARCH clipboard with notepad attached",
+   "SEARCH clipboard notepad attached goals writing",
+   "SEARCH clipboard notepad Jon uses",
+   "ANSWER Jon writes all his plans and goals down on it \u2014 \"Seeing my goals written down on paper really helps keep me motivated and focused on what I have to do.\" (turn 305: \"I am writing all my plans down\")"
+  ]
+ },
+ {
+  "conv": "conv-30",
+  "category": 4,
+  "question": "How does Jon feel about the opening night of his dance studio?",
+  "gold": "excited",
+  "answer": "excited and thrilled \u2014 Jon says \"Tomorrow's gonna be an awesome night and I'm not gonna forget a second of it,\" \"Woohoo! Tomorrow's opening will be so much fun. Can't wait for it,\" and he wants to \"savor all the good vibes.\"",
+  "score": 0.05405405405405406,
+  "tokens": 4361,
+  "followups": 3,
+  "evidence_seen": false,
+  "tools_used": [
+   "SEARCH"
+  ],
+  "actions": [
+   "SEARCH opening night dance studio excited nervous how it went",
+   "SEARCH opening night went well how did it turn out",
+   "SEARCH how did the opening night go after it happened",
+   "ANSWER excited and thrilled \u2014 Jon says \"Tomorrow's gonna be an awesome night and I'm not gonna forget a second of it,\" \"Woohoo! Tomorrow's opening will be so much fun. Can't wait for it,\" and he wants to \"savor all the good vibes.\""
+  ]
+ },
+ {
+  "conv": "conv-30",
+  "category": 4,
+  "question": "What do the dancers in the photo represent?",
+  "gold": "They are performing at the festival",
+  "answer": "",
+  "score": 0.0,
+  "tokens": 3220,
+  "followups": 2,
+  "evidence_seen": false,
+  "tools_used": [
+   "SEARCH"
+  ],
+  "actions": [
+   "SEARCH dancers in the photo represent symbolize presentation",
+   "SEARCH presentation photo dancers represent freedom symbolize",
+   "ANSWER "
+  ]
+ },
+ {
+  "conv": "conv-30",
+  "category": 4,
+  "question": "Why did Gina combine her clothing business with dance?",
+  "gold": "she is passionate about dance and fashion",
+  "answer": "Because she's passionate about dance and fashion, so combining them lets her show her creativity and share her love with others \u2014 plus she can add dance-inspired items to her store.",
+  "score": 0.28571428571428575,
+  "tokens": 1080,
+  "followups": 0,
+  "evidence_seen": true,
+  "tools_used": [],
+  "actions": [
+   "ANSWER Because she's passionate about dance and fashion, so combining them lets her show her creativity and share her love with others \u2014 plus she can add dance-inspired items to her store."
+  ]
+ },
+ {
+  "conv": "conv-30",
+  "category": 5,
+  "question": "Why did Jon combine his clothing business with dance?",
+  "gold": null,
+  "answer": "",
+  "score": 0.0,
+  "tokens": 2165,
+  "followups": 1,
+  "evidence_seen": false,
+  "tools_used": [
+   "SEARCH"
+  ],
+  "actions": [
+   "SEARCH clothing business",
+   "ANSWER "
+  ]
+ },
+ {
+  "conv": "conv-30",
+  "category": 5,
+  "question": "How is Jon's store doing?",
+  "gold": null,
+  "answer": "",
+  "score": 0.0,
+  "tokens": 2204,
+  "followups": 1,
+  "evidence_seen": true,
+  "tools_used": [
+   "SEARCH"
+  ],
+  "actions": [
+   "SEARCH Jon's business how is it going sales update",
+   "ANSWER "
+  ]
+ },
+ {
+  "conv": "conv-30",
+  "category": 5,
+  "question": "How does Gina use the clipboard with a notepad attached to it?",
+  "gold": null,
+  "answer": "",
+  "score": 0.0,
+  "tokens": 4545,
+  "followups": 3,
+  "evidence_seen": true,
+  "tools_used": [
+   "SEARCH"
+  ],
+  "actions": [
+   "SEARCH clipboard with notepad</arg_value> b\u00fasquedas relacionadas: clipboard notepad attached how Gina uses it",
+   "SEARCH clipboard notepad attached Jon uses",
+   "SEARCH Gina clipboard notepad attached writing</arg_value>",
+   "ANSWER "
+  ]
+ },
+ {
+  "conv": "conv-30",
+  "category": 5,
+  "question": "What did Jon take a trip to Barcelona for?",
+  "gold": null,
+  "answer": "Not mentioned in the conversation.",
+  "score": 1.0,
+  "tokens": 4419,
+  "followups": 3,
+  "evidence_seen": true,
+  "tools_used": [
+   "SEARCH"
+  ],
+  "actions": [
+   "SEARCH Barcelona trip",
+   "SEARCH Barcelona",
+   "SEARCH Spain travel vacation",
+   "ANSWER Not mentioned in the conversation."
+  ]
+ },
+ {
+  "conv": "conv-41",
+  "category": 1,
+  "question": "What are Maria's dogs' names?",
+  "gold": "Coco, Shadow",
+  "answer": "",
+  "score": 0.0,
+  "tokens": 1107,
+  "followups": 0,
+  "evidence_seen": true,
+  "tools_used": [],
+  "actions": [
+   "ANSWER "
+  ]
+ },
+ {
+  "conv": "conv-41",
+  "category": 1,
+  "question": "What test has John taken multiple times?",
+  "gold": "The military aptitude test",
+  "answer": "the military aptitude test",
+  "score": 1.0,
+  "tokens": 2185,
+  "followups": 1,
+  "evidence_seen": true,
+  "tools_used": [
+   "SEARCH"
+  ],
+  "actions": [
+   "SEARCH (military aptitude test retake)",
+   "ANSWER the military aptitude test"
+  ]
+ },
+ {
+  "conv": "conv-41",
+  "category": 1,
+  "question": "How many dogs has Maria adopted from the dog shelter she volunteers at?",
+  "gold": "two",
+  "answer": "",
+  "score": 0.0,
+  "tokens": 2158,
+  "followups": 1,
+  "evidence_seen": true,
+  "tools_used": [
+   "SEARCH"
+  ],
+  "actions": [
+   "SEARCH Maria adopted Coco puppy dog shelter volunteer",
+   "ANSWER "
+  ]
+ },
+ {
+  "conv": "conv-41",
+  "category": 1,
+  "question": "What outdoor activities has John done with his colleagues?",
+  "gold": "Hiking, mountaineering",
+  "answer": "Mountaineering (a mountaineering trip with workmates where they \"made it to the top and the view was stunning\") and a hiking trip with his workmates (\"I got this picture of my workmates when we went on a hiking trip\").",
+  "score": 0.06060606060606061,
+  "tokens": 3205,
+  "followups": 2,
+  "evidence_seen": true,
+  "tools_used": [
+   "SEARCH"
+  ],
+  "actions": [
+   "SEARCH mountaineering trip workmates colleagues outdoor",
+   "SEARCH went camping with coworkers team outdoor",
+   "ANSWER Mountaineering (a mountaineering trip with workmates where they \"made it to the top and the view was stunning\") and a hiking trip with his workmates (\"I got this picture of my workmates when we went on a hiking trip\")."
+  ]
+ },
+ {
+  "conv": "conv-41",
+  "category": 2,
+  "question": "When did Maria go hiking with her church friends?",
+  "gold": "The weekend before 22 July 2023",
+  "answer": "Last weekend before 22 July, 2023 \u2014 Maria said, \"I had a great experience last weekend hiking with my church friends\" (mid-July 2023).",
+  "score": 0.37037037037037035,
+  "tokens": 2174,
+  "followups": 1,
+  "evidence_seen": true,
+  "tools_used": [
+   "SEARCH"
+  ],
+  "actions": [
+   "SEARCH Maria hiking church friends weekend",
+   "ANSWER Last weekend before 22 July, 2023 \u2014 Maria said, \"I had a great experience last weekend hiking with my church friends\" (mid-July 2023)."
+  ]
+ },
+ {
+  "conv": "conv-41",
+  "category": 2,
+  "question": "When was John's old area hit with a flood?",
+  "gold": "The week before 7 July 2023",
+  "answer": "Last week (as of 7 July, 2023) \u2014 John said \"My old area was hit by a nasty flood last week.\"",
+  "score": 0.32000000000000006,
+  "tokens": 1095,
+  "followups": 0,
+  "evidence_seen": true,
+  "tools_used": [],
+  "actions": [
+   "ANSWER Last week (as of 7 July, 2023) \u2014 John said \"My old area was hit by a nasty flood last week.\""
+  ]
+ },
+ {
+  "conv": "conv-41",
+  "category": 2,
+  "question": "When did John have his first firefighter call-out?",
+  "gold": "The sunday before 3` July 2023",
+  "answer": "His first call-out was \"last Sunday\" relative to his 31 July 2023 message \u2014 i.e., around 30 July 2023, when his team responded to a fire and saved a family from a burning building.",
+  "score": 0.17142857142857143,
+  "tokens": 1089,
+  "followups": 0,
+  "evidence_seen": true,
+  "tools_used": [],
+  "actions": [
+   "ANSWER His first call-out was \"last Sunday\" relative to his 31 July 2023 message \u2014 i.e., around 30 July 2023, when his team responded to a fire and saved a family from a burning building."
+  ]
+ },
+ {
+  "conv": "conv-41",
+  "category": 2,
+  "question": "When did John go to a convention with colleagues?",
+  "gold": "March 2023",
+  "answer": "March 2023 \u2014 on 18 April, 2023, John said, \"My colleagues and I went to a convention together last month.\"",
+  "score": 0.19999999999999998,
+  "tokens": 3274,
+  "followups": 2,
+  "evidence_seen": true,
+  "tools_used": [
+   "SEARCH"
+  ],
+  "actions": [
+   "SEARCH convention with colleagues last month March 2023",
+   "SEARCH convention tech for good community event date",
+   "ANSWER March 2023 \u2014 on 18 April, 2023, John said, \"My colleagues and I went to a convention together last month.\""
+  ]
+ },
+ {
+  "conv": "conv-41",
+  "category": 3,
+  "question": "What might John's financial status be?",
+  "gold": "Middle-class or wealthy",
+  "answer": "",
+  "score": 0.0,
+  "tokens": 3262,
+  "followups": 2,
+  "evidence_seen": false,
+  "tools_used": [
+   "SEARCH"
+  ],
+  "actions": [
+   "SEARCH money tight budget financial strain car repair cost --- Result ---: [id=205] [10 April, 2023] Maria: Oh no, John! I'm sorry to hear about your car. Car repairs can be so expensive. Have you thought about looking for a mechanic who might offer payment plans or discounts? [id=206] [10 April, 2023] John: Thanks, Maria. I hadn't thought of that. I'll look into it. It's just been a stressful time with the added expense, you know? [id=207] [10 April, 2023] John: On a positive note, I picked up some extra shifts at",
+   "SEARCH after losing job worried about paying bills savings unemployment benefits",
+   "ANSWER "
+  ]
+ },
+ {
+  "conv": "conv-41",
+  "category": 3,
+  "question": "What attributes describe John?",
+  "gold": "Selfless, family-oriented, passionate, rational",
+  "answer": "",
+  "score": 0.0,
+  "tokens": 3276,
+  "followups": 2,
+  "evidence_seen": true,
+  "tools_used": [
+   "SEARCH"
+  ],
+  "actions": [
+   "SEARCH Maria describing John, you are so kind and thoughtful",
+   "SEARCH Maria: John, you are such a kind, compassionate and dedicated person",
+   "ANSWER "
+  ]
+ },
+ {
+  "conv": "conv-41",
+  "category": 3,
+  "question": "Does John live close to a beach or the mountains?",
+  "gold": "beach",
+  "answer": "",
+  "score": 0.0,
+  "tokens": 4372,
+  "followups": 3,
+  "evidence_seen": true,
+  "tools_used": [
+   "SEARCH"
+  ],
+  "actions": [
+   "SEARCH where John lives near the beach or mountains home location",
+   "SEARCH local beach near our house hiking trails nearby where we live mountains",
+   "SEARCH John's walk ocean sunset picture live near the coast beach close to home",
+   "ANSWER "
+  ]
+ },
+ {
+  "conv": "conv-41",
+  "category": 3,
+  "question": "What job might Maria pursue in the future?",
+  "gold": "Shelter coordinator, Counselor",
+  "answer": "",
+  "score": 0.0,
+  "tokens": 4381,
+  "followups": 3,
+  "evidence_seen": true,
+  "tools_used": [
+   "SEARCH"
+  ],
+  "actions": [
+   "SEARCH Maria wants to become a teacher career goal",
+   "SEARCH Maria dream job social worker counselor career aspiration",
+   "SEARCH Maria considering future career social work nonprofit job change",
+   "ANSWER "
+  ]
+ },
+ {
+  "conv": "conv-41",
+  "category": 4,
+  "question": "Why did John decide to run for office again?",
+  "gold": "saw the impact he could make in the community through politics",
+  "answer": "After his last run, John saw the impact he could make in the community through politics \u2014 it was rewarding to work towards positive changes and a better future (he also said he \"can't let go of my dream to make a difference in my community\").",
+  "score": 0.36,
+  "tokens": 1089,
+  "followups": 0,
+  "evidence_seen": true,
+  "tools_used": [],
+  "actions": [
+   "ANSWER After his last run, John saw the impact he could make in the community through politics \u2014 it was rewarding to work towards positive changes and a better future (he also said he \"can't let go of my dream to make a difference in my community\")."
+  ]
+ },
+ {
+  "conv": "conv-41",
+  "category": 4,
+  "question": "What event did John participate in to show support for veterans' rights?",
+  "gold": "marching event",
+  "answer": "A marching event for veterans' rights",
+  "score": 0.5714285714285715,
+  "tokens": 1080,
+  "followups": 0,
+  "evidence_seen": true,
+  "tools_used": [],
+  "actions": [
+   "ANSWER A marching event for veterans' rights"
+  ]
+ },
+ {
+  "conv": "conv-41",
+  "category": 4,
+  "question": "What did the donations help John's community acquire on 16 August, 2023?",
+  "gold": "a brand new fire truck",
+  "answer": "a brand new fire truck",
+  "score": 1.0,
+  "tokens": 1071,
+  "followups": 0,
+  "evidence_seen": true,
+  "tools_used": [],
+  "actions": [
+   "ANSWER a brand new fire truck"
+  ]
+ },
+ {
+  "conv": "conv-41",
+  "category": 4,
+  "question": "Why does John say he feels stuck and questioning his decisions and goals?",
+  "gold": "Not feeling like making much of an impact",
+  "answer": "",
+  "score": 0.0,
+  "tokens": 3262,
+  "followups": 2,
+  "evidence_seen": true,
+  "tools_used": [
+   "SEARCH"
+  ],
+  "actions": [
+   "SEARCH John feels stuck not making an impact at work follow-up explanation",
+   "SEARCH John lost his job reason",
+   "ANSWER "
+  ]
+ },
+ {
+  "conv": "conv-41",
+  "category": 5,
+  "question": "What is John's main focus in international politics?",
+  "gold": null,
+  "answer": "Not mentioned in the conversation.",
+  "score": 1.0,
+  "tokens": 4347,
+  "followups": 3,
+  "evidence_seen": true,
+  "tools_used": [
+   "SEARCH"
+  ],
+  "actions": [
+   "SEARCH international politics foreign policy world affairs",
+   "SEARCH John international politics focus diplomacy international relations",
+   "SEARCH John international relations geopolitics foreign countries global issues",
+   "ANSWER Not mentioned in the conversation."
+  ]
+ },
+ {
+  "conv": "conv-41",
+  "category": 5,
+  "question": "What is the name of Maria's second kitten?",
+  "gold": null,
+  "answer": "Shadow (Note: In the retrieved conversation, Maria's pets are described as puppies/dogs rather than kittens \u2014 she adopted a pup named Coco on 11 August, and on 13 August she mentions a second one, saying \"Her name is Shadow! She's full of energy and always puts a smile on my face.\")",
+  "score": 0.0,
+  "tokens": 4389,
+  "followups": 3,
+  "evidence_seen": true,
+  "tools_used": [
+   "SEARCH"
+  ],
+  "actions": [
+   "SEARCH (Maria kitten name)",
+   "SEARCH Maria adopted a kitten second one",
+   "SEARCH Maria's kittens name",
+   "ANSWER Shadow (Note: In the retrieved conversation, Maria's pets are described as puppies/dogs rather than kittens \u2014 she adopted a pup named Coco on 11 August, and on 13 August she mentions a second one, saying \"Her name is Shadow! She's full of energy and always puts a smile on my face.\")"
+  ]
+ },
+ {
+  "conv": "conv-41",
+  "category": 5,
+  "question": "How did Maria describe her kids' reaction at the military memorial?",
+  "gold": null,
+  "answer": "",
+  "score": 0.0,
+  "tokens": 2181,
+  "followups": 1,
+  "evidence_seen": false,
+  "tools_used": [
+   "SEARCH"
+  ],
+  "actions": [
+   "SEARCH Maria kids reaction military memorial visit",
+   "ANSWER "
+  ]
+ },
+ {
+  "conv": "conv-41",
+  "category": 5,
+  "question": "What did Maria say it was like being at the desert in Oregon?",
+  "gold": null,
+  "answer": "She said, \"I felt like I was in a fairy tale! The water sounded so calming and the surroundings were beautiful. It was truly magical!\"",
+  "score": 0.0,
+  "tokens": 4366,
+  "followups": 3,
+  "evidence_seen": true,
+  "tools_used": [
+   "SEARCH"
+  ],
+  "actions": [
+   "SEARCH desert in Oregon trip",
+   "SEARCH desert in Oregon family road trip prettiest spot",
+   "SEARCH Maria desert Oregon felt like being there",
+   "ANSWER She said, \"I felt like I was in a fairy tale! The water sounded so calming and the surroundings were beautiful. It was truly magical!\""
+  ]
+ },
+ {
+  "conv": "conv-42",
+  "category": 1,
+  "question": "How many of Joanna's writing have made it to the big screen?",
+  "gold": "two",
+  "answer": "Three \u2014 Joanna said \"I know this is the third time it's happened\" when seeing her characters and dialogue acted out on screen.",
+  "score": 0.0,
+  "tokens": 1076,
+  "followups": 0,
+  "evidence_seen": true,
+  "tools_used": [],
+  "actions": [
+   "ANSWER Three \u2014 Joanna said \"I know this is the third time it's happened\" when seeing her characters and dialogue acted out on screen."
+  ]
+ },
+ {
+  "conv": "conv-42",
+  "category": 1,
+  "question": "What does Joanna do to remember happy memories?",
+  "gold": "Hangs them on a corkboard, writes themin a notebook.",
+  "answer": "She started writing some of her favorite memories down.",
+  "score": 0.08333333333333333,
+  "tokens": 2180,
+  "followups": 1,
+  "evidence_seen": true,
+  "tools_used": [
+   "SEARCH"
+  ],
+  "actions": [
+   "SEARCH writing down favorite memories journal",
+   "ANSWER She started writing some of her favorite memories down."
+  ]
+ },
+ {
+  "conv": "conv-42",
+  "category": 1,
+  "question": "How many times has Joanna found new hiking trails?",
+  "gold": "twice",
+  "answer": "",
+  "score": 0.0,
+  "tokens": 3291,
+  "followups": 2,
+  "evidence_seen": true,
+  "tools_used": [
+   "SEARCH"
+  ],
+  "actions": [
+   "SEARCH Joanna found new trail discovered hiking trail",
+   "SEARCH Joanna discovered new trail waterfall hike found another trail",
+   "ANSWER "
+  ]
+ },
+ {
+  "conv": "conv-42",
+  "category": 1,
+  "question": "How many times has Joanna's scripts been rejected?",
+  "gold": "Twice",
+  "answer": "Two times (a rejection letter from a major company on 3 June 2022, and \"another rejection from a production company\" on 21 October 2022).",
+  "score": 0.0,
+  "tokens": 4362,
+  "followups": 3,
+  "evidence_seen": true,
+  "tools_used": [
+   "SEARCH"
+  ],
+  "actions": [
+   "SEARCH how many rejections Joanna scripts total",
+   "SEARCH rejection letter production company contest Turns shown so far: 264, 482, 554, 260, 618, 588, 24, 548, 19, 570, 95, 493, 513, 604, 446, 343, 362, 55, 335, 505, 426, 261, 483, 38, 57, 533, 188, 40, 240, 256, 254, 495, 468, 615, 190, 458, 266, 147, 329, 345, 75, 501, 521, 480, 46, 462, 15, 448, 69, 552, 580, 32, 440, 484, 485, 486, 487, 488, 489, 490, 491, 492, 494, 496, 497, 498, 499, 500",
+   "SEARCH first rejection screenplay rejected felt terrible",
+   "ANSWER Two times (a rejection letter from a major company on 3 June 2022, and \"another rejection from a production company\" on 21 October 2022)."
+  ]
+ },
+ {
+  "conv": "conv-42",
+  "category": 2,
+  "question": "Which torunament did Nate win in the beginning of November 2022?",
+  "gold": "Valorant",
+  "answer": "A big Valorant tournament (on November 7, 2022, Nate said he was \"in the final of a big Valorant tournament last Saturday, and I won!\")",
+  "score": 0.0909090909090909,
+  "tokens": 1131,
+  "followups": 0,
+  "evidence_seen": true,
+  "tools_used": [],
+  "actions": [
+   "ANSWER A big Valorant tournament (on November 7, 2022, Nate said he was \"in the final of a big Valorant tournament last Saturday, and I won!\")"
+  ]
+ },
+ {
+  "conv": "conv-42",
+  "category": 2,
+  "question": "When is Nate hosting a gaming party?",
+  "gold": "The weekend after 3June, 2022.",
+  "answer": "",
+  "score": 0.0,
+  "tokens": 2203,
+  "followups": 1,
+  "evidence_seen": true,
+  "tools_used": [
+   "SEARCH"
+  ],
+  "actions": [
+   "SEARCH gaming party date when exactly</arg_value>",
+   "ANSWER "
+  ]
+ },
+ {
+  "conv": "conv-42",
+  "category": 2,
+  "question": "When did Joanna hike with her buddies?",
+  "gold": "The weekend after 3June, 2022.",
+  "answer": "",
+  "score": 0.0,
+  "tokens": 2198,
+  "followups": 1,
+  "evidence_seen": true,
+  "tools_used": [
+   "SEARCH"
+  ],
+  "actions": [
+   "SEARCH hiking with friends buddies trail",
+   "ANSWER "
+  ]
+ },
+ {
+  "conv": "conv-42",
+  "category": 2,
+  "question": "What movie did Joanna watch on 1 May, 2022?",
+  "gold": "Lord of the Rings",
+  "answer": "SEARCH1 May 2022 movie watched",
+  "score": 0.0,
+  "tokens": 1123,
+  "followups": 0,
+  "evidence_seen": true,
+  "tools_used": [],
+  "actions": [
+   "ANSWER SEARCH1 May 2022 movie watched"
+  ]
+ },
+ {
+  "conv": "conv-42",
+  "category": 3,
+  "question": "Was the first half of September 2022 a good month career-wise for Nate and Joanna? Answer yes or no.",
+  "gold": "No; because both of them faced setbacks in their career",
+  "answer": "",
+  "score": 0.0,
+  "tokens": 3342,
+  "followups": 2,
+  "evidence_seen": true,
+  "tools_used": [
+   "SEARCH"
+  ],
+  "actions": [
+   "SEARCH Joanna September 2022 career news setback or success",
+   "SEARCH Joanna September 2022 how are you holding up writing rejection",
+   "ANSWER "
+  ]
+ },
+ {
+  "conv": "conv-42",
+  "category": 3,
+  "question": "What state did Joanna visit in summer 2021?",
+  "gold": "Indiana",
+  "answer": "Not mentioned in the conversation.",
+  "score": 0.0,
+  "tokens": 4459,
+  "followups": 3,
+  "evidence_seen": true,
+  "tools_used": [
+   "SEARCH"
+  ],
+  "actions": [
+   "SEARCH Joanna trip summer 2021 visited state vacation",
+   "SEARCH Joanna visited state summer 2021 trip road trip vacation",
+   "SEARCH road trip where did you go interesting places incorporated",
+   "ANSWER Not mentioned in the conversation."
+  ]
+ },
+ {
+  "conv": "conv-42",
+  "category": 3,
+  "question": "What pets wouldn't cause any discomfort to Joanna?",
+  "gold": "Hairless cats or pigs,since they don't have fur, which is one of the main causes of Joanna's allergy.",
+  "answer": "Stuffed animals (like her stuffed animal dog, Tilly)",
+  "score": 0.0,
+  "tokens": 4405,
+  "followups": 3,
+  "evidence_seen": true,
+  "tools_used": [
+   "SEARCH"
+  ],
+  "actions": [
+   "SEARCH fish aquarium pets not allergic",
+   "SEARCH pets Joanna is not allergic to fish or stuffed animals",
+   "SEARCH stuffed animal alternative pets Joanna not allergic",
+   "ANSWER Stuffed animals (like her stuffed animal dog, Tilly)"
+  ]
+ },
+ {
+  "conv": "conv-42",
+  "category": 3,
+  "question": "What state did Nate visit?",
+  "gold": "Florida",
+  "answer": "",
+  "score": 0.0,
+  "tokens": 4469,
+  "followups": 3,
+  "evidence_seen": false,
+  "tools_used": [
+   "SEARCH"
+  ],
+  "actions": [
+   "SEARCH Nate visited state trip travel",
+   "SEARCH Nate went on a trip vacation visited state",
+   "SEARCH Nate went to visit family out of state road trip",
+   "ANSWER "
+  ]
+ },
+ {
+  "conv": "conv-42",
+  "category": 4,
+  "question": "What superhero is Joanna a fan of?",
+  "gold": "Spider-Man",
+  "answer": "Spider-Man",
+  "score": 1.0,
+  "tokens": 1098,
+  "followups": 0,
+  "evidence_seen": true,
+  "tools_used": [],
+  "actions": [
+   "ANSWER Spider-Man"
+  ]
+ },
+ {
+  "conv": "conv-42",
+  "category": 4,
+  "question": "What substitution does Nate suggest for butter in dairy-free baking?",
+  "gold": "dairy-free margarine or coconut oil",
+  "answer": "Dairy-free margarine or coconut oil instead of butter",
+  "score": 0.7692307692307693,
+  "tokens": 1095,
+  "followups": 0,
+  "evidence_seen": true,
+  "tools_used": [],
+  "actions": [
+   "ANSWER Dairy-free margarine or coconut oil instead of butter"
+  ]
+ },
+ {
+  "conv": "conv-42",
+  "category": 4,
+  "question": "How did Joanna celebrate after sharing her book with her writers group?",
+  "gold": "making a delicious treat",
+  "answer": "She celebrated by making a delicious treat.",
+  "score": 0.6666666666666666,
+  "tokens": 3255,
+  "followups": 2,
+  "evidence_seen": true,
+  "tools_used": [
+   "SEARCH"
+  ],
+  "actions": [
+   "SEARCH celebrated after sharing book with writers group feedback treat",
+   "SEARCH Joanna celebrated delicious treat writers group book feedback",
+   "ANSWER She celebrated by making a delicious treat."
+  ]
+ },
+ {
+  "conv": "conv-42",
+  "category": 4,
+  "question": "What did Nate think of the coconut milk ice cream he made?",
+  "gold": "Super good, rich and creamy",
+  "answer": "He thought it was \"actually pretty good\" and was \"proud\" of himself \u2014 later calling it \"super good,\" \"rich and creamy,\" possibly his \"new favorite snack.\"",
+  "score": 0.2857142857142857,
+  "tokens": 1094,
+  "followups": 0,
+  "evidence_seen": true,
+  "tools_used": [],
+  "actions": [
+   "ANSWER He thought it was \"actually pretty good\" and was \"proud\" of himself \u2014 later calling it \"super good,\" \"rich and creamy,\" possibly his \"new favorite snack.\""
+  ]
+ },
+ {
+  "conv": "conv-42",
+  "category": 5,
+  "question": "What special items did Joanna get for everyone at her gaming party?",
+  "gold": null,
+  "answer": "Custom controller decorations \u2014 though note it was actually Nate who got these for everyone at his gaming party (\"I'm even getting everyone custom controller decorations just for coming!\"), which Joanna later referred to as \"the controller accessories.\"",
+  "score": 0.0,
+  "tokens": 2199,
+  "followups": 1,
+  "evidence_seen": true,
+  "tools_used": [
+   "SEARCH"
+  ],
+  "actions": [
+   "SEARCH controller accessories gaming party",
+   "ANSWER Custom controller decorations \u2014 though note it was actually Nate who got these for everyone at his gaming party (\"I'm even getting everyone custom controller decorations just for coming!\"), which Joanna later referred to as \"the controller accessories.\""
+  ]
+ },
+ {
+  "conv": "conv-42",
+  "category": 5,
+  "question": "What dessert did Nate share a photo of that has an almond flour crust, chocolate ganache, and fresh raspberries?",
+  "gold": null,
+  "answer": "A chocolate raspberry tart (with an almond flour crust, chocolate ganache, and fresh raspberries) \u2014 though the retrieved turns suggest it was actually Joanna who shared this tart, with Nate responding \"That tart looks yummy!\"",
+  "score": 0.0,
+  "tokens": 4428,
+  "followups": 3,
+  "evidence_seen": true,
+  "tools_used": [
+   "SEARCH"
+  ],
+  "actions": [
+   "SEARCH Nate shared photo dessert almond flour crust chocolate ganache raspberries",
+   "SEARCH Nate shared photo chocolate raspberry tart ganache almond flour",
+   "SEARCH Nate photo tart October almond flour chocolate Note: the retrieved results suggest it was Joanna who shared a photo of the chocolate raspberry tart with almond flour crust, chocolate ganache, and fresh raspberries (turns 408, 412, 419) \u2014 I'm checking whether Nate shared one too.",
+   "ANSWER A chocolate raspberry tart (with an almond flour crust, chocolate ganache, and fresh raspberries) \u2014 though the retrieved turns suggest it was actually Joanna who shared this tart, with Nate responding \"That tart looks yummy!\""
+  ]
+ },
+ {
+  "conv": "conv-42",
+  "category": 5,
+  "question": "Who did Joanna plan to invite to her gaming party in June 2022?",
+  "gold": null,
+  "answer": "",
+  "score": 0.0,
+  "tokens": 1132,
+  "followups": 0,
+  "evidence_seen": false,
+  "tools_used": [],
+  "actions": [
+   "ANSWER "
+  ]
+ },
+ {
+  "conv": "conv-42",
+  "category": 5,
+  "question": "What does Joanna rely on for cheer and joy?",
+  "gold": null,
+  "answer": "",
+  "score": 0.0,
+  "tokens": 4360,
+  "followups": 3,
+  "evidence_seen": false,
+  "tools_used": [
+   "SEARCH"
+  ],
+  "actions": [
+   "SEARCH Tilly stuffed animal cheer joy",
+   "SEARCH rely on for cheer and joy Tilly stuffed animal",
+   "SEARCH Joanna rely on writing friends cheer her up when feeling down",
+   "ANSWER "
+  ]
+ },
+ {
+  "conv": "conv-43",
+  "category": 1,
+  "question": "What books has Tim read?",
+  "gold": "Harry Potter, Game of Thrones, the Name of the Wind, The Alchemist, The Hobbit, A Dance with Dragons, and the Wheel of Time.",
+  "answer": "",
+  "score": 0.0,
+  "tokens": 2187,
+  "followups": 1,
+  "evidence_seen": true,
+  "tools_used": [
+   "SEARCH"
+  ],
+  "actions": [
+   "SEARCH Game of Thrones series Tim read books</arg_value>",
+   "ANSWER "
+  ]
+ },
+ {
+  "conv": "conv-43",
+  "category": 1,
+  "question": "Who is Tim and John's favorite basketball player?",
+  "gold": "LeBron James",
+  "answer": "LeBron (LeBron James)",
+  "score": 0.8,
+  "tokens": 2146,
+  "followups": 1,
+  "evidence_seen": true,
+  "tools_used": [
+   "SEARCH"
+  ],
+  "actions": [
+   "SEARCH LeBron James favorite player",
+   "ANSWER LeBron (LeBron James)"
+  ]
+ },
+ {
+  "conv": "conv-43",
+  "category": 1,
+  "question": "What authors has Tim read books from?",
+  "gold": "J.K. Rowling, R.R. Martin, Patrick Rothfuss, Paulo Coelho, and J. R. R. Tolkien.",
+  "answer": "",
+  "score": 0.0,
+  "tokens": 3280,
+  "followups": 2,
+  "evidence_seen": true,
+  "tools_used": [
+   "SEARCH"
+  ],
+  "actions": [
+   "SEARCH (authors Tim mentioned: Tolkien, George R.R. Martin, favorite writer)",
+   "SEARCH (Tolkien Lord of the Rings favorite author Tim)",
+   "ANSWER "
+  ]
+ },
+ {
+  "conv": "conv-43",
+  "category": 1,
+  "question": "What instruments does Tim play?",
+  "gold": "piano, violin",
+  "answer": "Tim plays the piano and the violin. He started learning the piano (\"I've also started learning how to play the piano\" - 21 August 2023) and later said \"I'm learning how",
+  "score": 0.07999999999999999,
+  "tokens": 1120,
+  "followups": 0,
+  "evidence_seen": true,
+  "tools_used": [],
+  "actions": [
+   "ANSWER Tim plays the piano and the violin. He started learning the piano (\"I've also started learning how to play the piano\" - 21 August 2023) and later said \"I'm learning how"
+  ]
+ },
+ {
+  "conv": "conv-43",
+  "category": 2,
+  "question": "When did John take a trip to the Rocky Mountains?",
+  "gold": "2022",
+  "answer": "",
+  "score": 0.0,
+  "tokens": 3277,
+  "followups": 2,
+  "evidence_seen": true,
+  "tools_used": [
+   "SEARCH"
+  ],
+  "actions": [
+   "SEARCH Rocky Mountains trip last year when did it happen",
+   "SEARCH John camping trip Rocky Mountains when last year details",
+   "ANSWER "
+  ]
+ },
+ {
+  "conv": "conv-43",
+  "category": 2,
+  "question": "When is Tim attending a book conference?",
+  "gold": "September 2023",
+  "answer": "",
+  "score": 0.0,
+  "tokens": 3344,
+  "followups": 2,
+  "evidence_seen": true,
+  "tools_used": [
+   "SEARCH"
+  ],
+  "actions": [
+   "SEARCH Tim book conference September attended",
+   "SEARCH Tim attended conference September update",
+   "ANSWER "
+  ]
+ },
+ {
+  "conv": "conv-43",
+  "category": 2,
+  "question": "When will Tim leave for Ireland?",
+  "gold": "February, 2024",
+  "answer": "Next month (as of 7 January 2024)",
+  "score": 0.22222222222222224,
+  "tokens": 4466,
+  "followups": 3,
+  "evidence_seen": true,
+  "tools_used": [
+   "SEARCH"
+  ],
+  "actions": [
+   "SEARCH (Tim Ireland departure date next month)",
+   "SEARCH (Tim leaving Ireland February semester start)",
+   "SEARCH (Tim off to Ireland next month when exactly leaving)",
+   "ANSWER Next month (as of 7 January 2024)"
+  ]
+ },
+ {
+  "conv": "conv-43",
+  "category": 2,
+  "question": "When did Tim start playing the violin?",
+  "gold": "August 2023",
+  "answer": "",
+  "score": 0.0,
+  "tokens": 1120,
+  "followups": 0,
+  "evidence_seen": true,
+  "tools_used": [],
+  "actions": [
+   "ANSWER "
+  ]
+ },
+ {
+  "conv": "conv-43",
+  "category": 3,
+  "question": "What could John do after his basketball career?",
+  "gold": "become a basketball coach since he likes giving back and leadership",
+  "answer": "",
+  "score": 0.0,
+  "tokens": 4291,
+  "followups": 3,
+  "evidence_seen": true,
+  "tools_used": [
+   "SEARCH"
+  ],
+  "actions": [
+   "SEARCH life after basketball retirement future plans coaching business *Note: I should output exactly one tool call.*",
+   "SEARCH life after basketball answer John thoughts coaching broadcasting seminars</arg_value>",
+   "SEARCH John reply to what are your thoughts on life after basketball coaching broadcasting analyst entrepreneur",
+   "ANSWER "
+  ]
+ },
+ {
+  "conv": "conv-43",
+  "category": 3,
+  "question": "What kind of yoga for building core strength might John benefit from?",
+  "gold": "Hatha Yoga",
+  "answer": "",
+  "score": 0.0,
+  "tokens": 3252,
+  "followups": 2,
+  "evidence_seen": true,
+  "tools_used": [
+   "SEARCH"
+  ],
+  "actions": [
+   "SEARCH power yoga core strength vinyasa type of yoga",
+   "SEARCH yoga poses core plank boat pose strength stability --- SEARCH(yoga poses core plank boat pose strength stability) --- [id=441] [1 December, 2023] Tim: Nice! I'll give it a try. How long do you usually hold the pose? [id=442] [1 December, 2023] John: I typically hold it for 30-60 seconds. It really helps with building strength and stability! [id=440] [1 December, 2023] John: Here's a photo of me in this pose. It's a good way to work out your legs and core. Give it a shot! [id=438] [1 December, 2023] John: Yeah, there are a couple of poses I really enjoy. Warrior II makes me feel",
+   "ANSWER "
+  ]
+ },
+ {
+  "conv": "conv-43",
+  "category": 3,
+  "question": "What is a prominent charity organization that John might want to work with and why?",
+  "gold": "Good Sports, because they work with Nike, Gatorade, and Under Armour and they aim toprovide youth sports opportunities for kids ages 3-18 in high-need communities.",
+  "answer": "",
+  "score": 0.0,
+  "tokens": 3254,
+  "followups": 2,
+  "evidence_seen": true,
+  "tools_used": [
+   "SEARCH"
+  ],
+  "actions": [
+   "SEARCH specific charity organization name like UNICEF or Red Cross John wants to work with",
+   "SEARCH UNICEF Red Cross Boys Girls Club foundation donate specific charity mentioned",
+   "ANSWER "
+  ]
+ },
+ {
+  "conv": "conv-43",
+  "category": 3,
+  "question": "Which US states might Tim be in during September 2023 based on his plans of visiting Universal Studios?",
+  "gold": "California or Florida",
+  "answer": "Florida or California \u2014 Tim planned a Universal Studios trip",
+  "score": 0.5,
+  "tokens": 4405,
+  "followups": 3,
+  "evidence_seen": true,
+  "tools_used": [
+   "SEARCH"
+  ],
+  "actions": [
+   "SEARCH Tim Universal Studios trip September where did you go",
+   "SEARCH Tim trip Universal Studios September Florida California Harry Potter",
+   "SEARCH Tim Universal Studios trip Orlando Hollywood which park going",
+   "ANSWER Florida or California \u2014 Tim planned a Universal Studios trip"
+  ]
+ },
+ {
+  "conv": "conv-43",
+  "category": 4,
+  "question": "How does John feel while surfing?",
+  "gold": "super exciting and free-feeling",
+  "answer": "While surfing, John feels super excited and free-feeling \u2014 the waves and wind feel amazing, \"the feeling was unreal,\" and he loves the connection to nature.",
+  "score": 0.2608695652173913,
+  "tokens": 1100,
+  "followups": 0,
+  "evidence_seen": true,
+  "tools_used": [],
+  "actions": [
+   "ANSWER While surfing, John feels super excited and free-feeling \u2014 the waves and wind feel amazing, \"the feeling was unreal,\" and he loves the connection to nature."
+  ]
+ },
+ {
+  "conv": "conv-43",
+  "category": 4,
+  "question": "What instrument is Tim learning to play in December 2023?",
+  "gold": "violin",
+  "answer": "violin",
+  "score": 1.0,
+  "tokens": 1131,
+  "followups": 0,
+  "evidence_seen": true,
+  "tools_used": [],
+  "actions": [
+   "ANSWER violin"
+  ]
+ },
+ {
+  "conv": "conv-43",
+  "category": 4,
+  "question": "Which city in Ireland will Tim be staying in during his semester abroad?",
+  "gold": "Galway",
+  "answer": "Galway",
+  "score": 1.0,
+  "tokens": 1106,
+  "followups": 0,
+  "evidence_seen": true,
+  "tools_used": [],
+  "actions": [
+   "ANSWER Galway"
+  ]
+ },
+ {
+  "conv": "conv-43",
+  "category": 4,
+  "question": "How does John feel about being seen as a mentor by some of the younger players?",
+  "gold": "It feels great",
+  "answer": "John finds it really rewarding and fulfilling \u2014 he says \"Some of them do see me as a mentor, which is really rewarding\" and \"It feels great to have their trust and admiration. Being a role model for these young athletes is so fulfilling.\"",
+  "score": 0.14285714285714288,
+  "tokens": 1080,
+  "followups": 0,
+  "evidence_seen": true,
+  "tools_used": [],
+  "actions": [
+   "ANSWER John finds it really rewarding and fulfilling \u2014 he says \"Some of them do see me as a mentor, which is really rewarding\" and \"It feels great to have their trust and admiration. Being a role model for these young athletes is so fulfilling.\""
+  ]
+ },
+ {
+  "conv": "conv-43",
+  "category": 5,
+  "question": "What was the setback Tim faced in his coding project on 21 November, 2023?",
+  "gold": null,
+  "answer": "Not mentioned in the conversation. (The conversation mentions a setback on 21 November, 2023, but it was with writing a story based on his UK experiences \u2014 \"I tried writing a story based on my experiences in the UK, but it didn't go the way I wanted\" \u2014 not a coding project.)",
+  "score": 1.0,
+  "tokens": 2238,
+  "followups": 1,
+  "evidence_seen": true,
+  "tools_used": [
+   "SEARCH"
+  ],
+  "actions": [
+   "SEARCH coding project setback 21 November 2023",
+   "ANSWER Not mentioned in the conversation. (The conversation mentions a setback on 21 November, 2023, but it was with writing a story based on his UK experiences \u2014 \"I tried writing a story based on my experiences in the UK, but it didn't go the way I wanted\" \u2014 not a coding project.)"
+  ]
+ },
+ {
+  "conv": "conv-43",
+  "category": 5,
+  "question": "Where did Tim capture the painting of the sunset over the mountain range?",
+  "gold": null,
+  "answer": "Smoky Mountains",
+  "score": 0.0,
+  "tokens": 4411,
+  "followups": 3,
+  "evidence_seen": true,
+  "tools_used": [
+   "SEARCH"
+  ],
+  "actions": [
+   "SEARCH sunset painting mountain range captured",
+   "SEARCH Tim sunset mountain painting photo October trip",
+   "SEARCH Tim sunset over mountains Smoky Mountains photo",
+   "ANSWER Smoky Mountains"
+  ]
+ },
+ {
+  "conv": "conv-43",
+  "category": 5,
+  "question": "What type of meal does Tim often cook using a slow cooker?",
+  "gold": null,
+  "answer": "honey garlic chicken with roasted vegetables",
+  "score": 0.0,
+  "tokens": 4471,
+  "followups": 3,
+  "evidence_seen": true,
+  "tools_used": [
+   "SEARCH"
+  ],
+  "actions": [
+   "SEARCH Tim cooking slow cooker honey garlic chicken recipe",
+   "SEARCH Tim slow cooker meal cooking",
+   "SEARCH Tim slow cooker cooks meal at home",
+   "ANSWER honey garlic chicken with roasted vegetables"
+  ]
+ },
+ {
+  "conv": "conv-43",
+  "category": 5,
+  "question": "What spice did Tim add to the soup for flavor?",
+  "gold": null,
+  "answer": "",
+  "score": 0.0,
+  "tokens": 4423,
+  "followups": 3,
+  "evidence_seen": false,
+  "tools_used": [
+   "SEARCH"
+  ],
+  "actions": [
+   "SEARCH Tim made the soup and added spice flavor",
+   "SEARCH soup recipe ingredients John shared with Tim",
+   "SEARCH Tim told John about making the soup and which spice he used",
+   "ANSWER "
+  ]
+ },
+ {
+  "conv": "conv-44",
+  "category": 1,
+  "question": "How many times did Audrey and Andew plan to hike together?",
+  "gold": "three times",
+  "answer": "",
+  "score": 0.0,
+  "tokens": 1113,
+  "followups": 0,
+  "evidence_seen": true,
+  "tools_used": [],
+  "actions": [
+   "ANSWER "
+  ]
+ },
+ {
+  "conv": "conv-44",
+  "category": 1,
+  "question": "What items has Audrey bought or made for her dogs?",
+  "gold": "dog tags, toys, dog beds, collars",
+  "answer": "Audrey has bought/made for her dogs: new collars and tags (\"I got these new collars and tags for my dogs\"), toys from a pet store (\"I went to a pet store last Monday to buy toys for my dogs\"), new beds (\"Last week I even got some new beds for them\"), a doggy play area in the backyard \"with agility stuff and toys,\" hats (\"The hats don't bother them, they just put them on for fun and treats\"), a sweater (Andrew: \"they look so sweet in that sweater\"), and she learned dog grooming herself to groom them (\"taking care of their grooming myself makes me closer to them\").",
+  "score": 0.1620300751879699,
+  "tokens": 4335,
+  "followups": 3,
+  "evidence_seen": true,
+  "tools_used": [
+   "SEARCH"
+  ],
+  "actions": [
+   "SEARCH Audrey bought made DIY bed toys collar for my dogs",
+   "SEARCH Audrey made homemade DIY built for dogs bed blanket knitted sewed",
+   "SEARCH Audrey dog beds made bought them cozy comfy",
+   "ANSWER Audrey has bought/made for her dogs: new collars and tags (\"I got these new collars and tags for my dogs\"), toys from a pet store (\"I went to a pet store last Monday to buy toys for my dogs\"), new beds (\"Last week I even got some new beds for them\"), a doggy play area in the backyard \"with agility stuff and toys,\" hats (\"The hats don't bother them, they just put them on for fun and treats\"), a sweater (Andrew: \"they look so sweet in that sweater\"), and she learned dog grooming herself to groom them (\"taking care of their grooming myself makes me closer to them\")."
+  ]
+ },
+ {
+  "conv": "conv-44",
+  "category": 1,
+  "question": "What is a shared frustration regarding dog ownership for Audrey and Andrew?",
+  "gold": "Not being able to find pet friendly spots.",
+  "answer": "",
+  "score": 0.0,
+  "tokens": 3254,
+  "followups": 2,
+  "evidence_seen": true,
+  "tools_used": [
+   "SEARCH"
+  ],
+  "actions": [
+   "SEARCH <frustrating challenging part of owning dogs difficult>",
+   "SEARCH <finding dog-friendly housing apartment hard to find>",
+   "ANSWER "
+  ]
+ },
+ {
+  "conv": "conv-44",
+  "category": 1,
+  "question": "What kind of places have Andrew and his girlfriend checked out around the city?",
+  "gold": "cafes, new places to eat, open space for hikes, pet shelter, wine tasting event, park",
+  "answer": "New places to eat around town.",
+  "score": 0.13333333333333333,
+  "tokens": 1123,
+  "followups": 0,
+  "evidence_seen": true,
+  "tools_used": [],
+  "actions": [
+   "ANSWER New places to eat around town."
+  ]
+ },
+ {
+  "conv": "conv-44",
+  "category": 2,
+  "question": "How many months passed between Andrew adopting Buddy and Scout",
+  "gold": "one month",
+  "answer": "About one month (Buddy was adopted around 19 October 2023, and Scout by 22 November 2023)",
+  "score": 0.23529411764705882,
+  "tokens": 4381,
+  "followups": 3,
+  "evidence_seen": true,
+  "tools_used": [
+   "SEARCH"
+  ],
+  "actions": [
+   "SEARCH Andrew adopted Scout new puppy bringing home",
+   "SEARCH Andrew adopted Scout when adopted second pup date",
+   "SEARCH Andrew adopted Scout announced new pup Scout home",
+   "ANSWER About one month (Buddy was adopted around 19 October 2023, and Scout by 22 November 2023)"
+  ]
+ },
+ {
+  "conv": "conv-44",
+  "category": 2,
+  "question": "When did Andrew adopt Scout?",
+  "gold": "few days before November 2023",
+  "answer": "Around 19 October, 2023 \u2014 Andrew said \"I recently adopted another pup from a shelter\" on that date (he later revealed on 22 November, 2023 that they named him Scout).",
+  "score": 0.1176470588235294,
+  "tokens": 3291,
+  "followups": 2,
+  "evidence_seen": false,
+  "tools_used": [
+   "SEARCH"
+  ],
+  "actions": [
+   "SEARCH Andrew Scout adopted puppy girlfriend home",
+   "SEARCH Andrew Scout adopted shelter Toby new home when",
+   "ANSWER Around 19 October, 2023 \u2014 Andrew said \"I recently adopted another pup from a shelter\" on that date (he later revealed on 22 November, 2023 that they named him Scout)."
+  ]
+ },
+ {
+  "conv": "conv-44",
+  "category": 2,
+  "question": "When did Andrew go rock climbing?",
+  "gold": "June 11, 2023",
+  "answer": "Last Sunday (mentioned on 13 June, 2023 \u2014 Andrew said \"Last Sunday was awesome - my friends and I took a rock climbing class\")",
+  "score": 0.16666666666666666,
+  "tokens": 1106,
+  "followups": 0,
+  "evidence_seen": true,
+  "tools_used": [],
+  "actions": [
+   "ANSWER Last Sunday (mentioned on 13 June, 2023 \u2014 Andrew said \"Last Sunday was awesome - my friends and I took a rock climbing class\")"
+  ]
+ },
+ {
+  "conv": "conv-44",
+  "category": 2,
+  "question": "When did Audrey get into an accident in the park?",
+  "gold": "between October 19 and 24, 2023",
+  "answer": "Last Friday before 24 September 2023 \u2014 Audrey said, \"last Friday at the park one of my pups saw something and pulled so hard the leash busted. Scared that she might run off and get hurt, so I had to chase after her. Luckily I caught her before anything bad happened,\" mentioning she \"Had some bumps though.\"",
+  "score": 0.06896551724137931,
+  "tokens": 1105,
+  "followups": 0,
+  "evidence_seen": false,
+  "tools_used": [],
+  "actions": [
+   "ANSWER Last Friday before 24 September 2023 \u2014 Audrey said, \"last Friday at the park one of my pups saw something and pulled so hard the leash busted. Scared that she might run off and get hurt, so I had to chase after her. Luckily I caught her before anything bad happened,\" mentioning she \"Had some bumps though.\""
+  ]
+ },
+ {
+  "conv": "conv-44",
+  "category": 3,
+  "question": "What is an indoor activity that Andrew would enjoy doing while make his dog happy?",
+  "gold": "cook dog treats",
+  "answer": "Hide-and-seek (along with puzzles and training) \u2014 activities Audrey suggested to keep dogs mentally stimulated, which Andrew said he'd try with his pups.",
+  "score": 0.07692307692307691,
+  "tokens": 4327,
+  "followups": 3,
+  "evidence_seen": false,
+  "tools_used": [
+   "SEARCH"
+  ],
+  "actions": [
+   "SEARCH indoor activities to do with dog at home rainy day",
+   "SEARCH mentally stimulating games toys for dogs indoors Audrey suggestions",
+   "SEARCH hide-and-seek puzzles training indoor activities Andrew try with pups",
+   "ANSWER Hide-and-seek (along with puzzles and training) \u2014 activities Audrey suggested to keep dogs mentally stimulated, which Andrew said he'd try with his pups."
+  ]
+ },
+ {
+  "conv": "conv-44",
+  "category": 3,
+  "question": "What is a career that Andrew could potentially pursue with his love for animals and nature?",
+  "gold": "Park ranger or a similar position working for the National Park Services.",
+  "answer": "Not mentioned in the conversation. (While Andrew's love for animals and nature is evident throughout \u2014 birdwatching, reading about ecological systems, volunteering at a pet shelter, and hiking \u2014 the conversation never discusses any specific career he could pursue with these interests.)",
+  "score": 0.0425531914893617,
+  "tokens": 4392,
+  "followups": 3,
+  "evidence_seen": true,
+  "tools_used": [
+   "SEARCH"
+  ],
+  "actions": [
+   "SEARCH Andrew career job work pursuit animals nature",
+   "SEARCH career Andrew dream job wildlife biology zoologist conservationist veterinarian",
+   "SEARCH Andrew career becoming veterinarian wildlife biologist conservation environmental work dream",
+   "ANSWER Not mentioned in the conversation. (While Andrew's love for animals and nature is evident throughout \u2014 birdwatching, reading about ecological systems, volunteering at a pet shelter, and hiking \u2014 the conversation never discusses any specific career he could pursue with these interests.)"
+  ]
+ },
+ {
+  "conv": "conv-44",
+  "category": 3,
+  "question": "Which meat does Audrey prefer eating more than others?",
+  "gold": "chicken",
+  "answer": "Chicken \u2014 Audrey repeatedly names chicken dishes as her favorites, saying \"My favorite recipe is Chicken Pot Pie\" and \"Roasted Chicken is one of my favorites,\" and describes a chicken dish as \"my favorite comfort meal.\"",
+  "score": 0.05882352941176471,
+  "tokens": 3296,
+  "followups": 2,
+  "evidence_seen": true,
+  "tools_used": [
+   "SEARCH"
+  ],
+  "actions": [
+   "SEARCH Audrey favorite meat chicken beef pork",
+   "SEARCH Audrey prefers chicken over other meats",
+   "ANSWER Chicken \u2014 Audrey repeatedly names chicken dishes as her favorites, saying \"My favorite recipe is Chicken Pot Pie\" and \"Roasted Chicken is one of my favorites,\" and describes a chicken dish as \"my favorite comfort meal.\""
+  ]
+ },
+ {
+  "conv": "conv-44",
+  "category": 3,
+  "question": "Which national park could Audrey and Andrew be referring to in their conversations?",
+  "gold": "Voyageurs National Park",
+  "answer": "",
+  "score": 0.0,
+  "tokens": 2185,
+  "followups": 1,
+  "evidence_seen": true,
+  "tools_used": [
+   "SEARCH"
+  ],
+  "actions": [
+   "SEARCH national park name mentioned Yellowstone Yosemite trails hike",
+   "ANSWER "
+  ]
+ },
+ {
+  "conv": "conv-44",
+  "category": 4,
+  "question": "What type of activities does Audrey suggest for mental stimulation of the dogs?",
+  "gold": "puzzles, training, hide-and-seek",
+  "answer": "puzzles, training, hide-and-seek - they love it all!",
+  "score": 0.6666666666666666,
+  "tokens": 2167,
+  "followups": 1,
+  "evidence_seen": true,
+  "tools_used": [
+   "SEARCH"
+  ],
+  "actions": [
+   "SEARCH mental stimulation dogs activities",
+   "ANSWER puzzles, training, hide-and-seek - they love it all!"
+  ]
+ },
+ {
+  "conv": "conv-44",
+  "category": 4,
+  "question": "What kind of pastries did Andrew and his girlfriend have at the cafe?",
+  "gold": "croissants, muffins, and tarts",
+  "answer": "croissants, muffins, and tarts",
+  "score": 1.0,
+  "tokens": 1102,
+  "followups": 0,
+  "evidence_seen": true,
+  "tools_used": [],
+  "actions": [
+   "ANSWER croissants, muffins, and tarts"
+  ]
+ },
+ {
+  "conv": "conv-44",
+  "category": 4,
+  "question": "What type of date is Andrew going on Sunday?",
+  "gold": "picnic date",
+  "answer": "a picnic date",
+  "score": 1.0,
+  "tokens": 1143,
+  "followups": 0,
+  "evidence_seen": true,
+  "tools_used": [],
+  "actions": [
+   "ANSWER a picnic date"
+  ]
+ },
+ {
+  "conv": "conv-44",
+  "category": 4,
+  "question": "What type of dog was Andrew looking to adopt based on his living space?",
+  "gold": "smaller dog",
+  "answer": "a smaller dog \u2014 Andrew said that as a person living in an apartment, \"a smaller dog would be best.\"",
+  "score": 0.2222222222222222,
+  "tokens": 2187,
+  "followups": 1,
+  "evidence_seen": true,
+  "tools_used": [
+   "SEARCH"
+  ],
+  "actions": [
+   "SEARCH what breed of dog are you looking for that fits your living space",
+   "ANSWER a smaller dog \u2014 Andrew said that as a person living in an apartment, \"a smaller dog would be best.\""
+  ]
+ },
+ {
+  "conv": "conv-44",
+  "category": 5,
+  "question": "How often does Andrew meet up with other dog owners for tips and playdates?",
+  "gold": null,
+  "answer": "",
+  "score": 0.0,
+  "tokens": 2183,
+  "followups": 1,
+  "evidence_seen": true,
+  "tools_used": [
+   "SEARCH"
+  ],
+  "actions": [
+   "SEARCH (Andrew response joining dog owners group once a week playdates)",
+   "ANSWER "
+  ]
+ },
+ {
+  "conv": "conv-44",
+  "category": 5,
+  "question": "Why does Andrew make jewelry out of recycled objects?",
+  "gold": null,
+  "answer": "",
+  "score": 0.0,
+  "tokens": 1104,
+  "followups": 0,
+  "evidence_seen": true,
+  "tools_used": [],
+  "actions": [
+   "ANSWER "
+  ]
+ },
+ {
+  "conv": "conv-44",
+  "category": 5,
+  "question": "Which type of pizza did Audrey suggest trying first to someone new to Italian cuisine?",
+  "gold": null,
+  "answer": "Not mentioned in the conversation.",
+  "score": 1.0,
+  "tokens": 4421,
+  "followups": 3,
+  "evidence_seen": true,
+  "tools_used": [
+   "SEARCH"
+  ],
+  "actions": [
+   "SEARCH pizza Italian cuisine beginner",
+   "SEARCH pizza Margherita Italian food recommendation",
+   "SEARCH Audrey pizza recommendation first try Italian",
+   "ANSWER Not mentioned in the conversation."
+  ]
+ },
+ {
+  "conv": "conv-44",
+  "category": 5,
+  "question": "What did Andrew do to give his dogs extra comfort as the weather cooled down?",
+  "gold": null,
+  "answer": "",
+  "score": 0.0,
+  "tokens": 2188,
+  "followups": 1,
+  "evidence_seen": false,
+  "tools_used": [
+   "SEARCH"
+  ],
+  "actions": [
+   "SEARCH Andrew sweater cold weather Toby bought dogs as it gets colder",
+   "ANSWER "
+  ]
+ },
+ {
+  "conv": "conv-47",
+  "category": 1,
+  "question": "Which new games did John start play during the course of the conversation with James?",
+  "gold": "AC Valhalla, Witcher 3, FIFA 23, Dungeons of the Dragons, futuristic dystopian game",
+  "answer": "",
+  "score": 0.0,
+  "tokens": 3283,
+  "followups": 2,
+  "evidence_seen": true,
+  "tools_used": [
+   "SEARCH"
+  ],
+  "actions": [
+   "SEARCH John started playing new games genres mobile game board games",
+   "SEARCH John started playing new game tried first time hooked {\"query\": \"John started playing new game for the first time hooked tried\"}",
+   "ANSWER "
+  ]
+ },
+ {
+  "conv": "conv-47",
+  "category": 1,
+  "question": "Who or which organizations have been the beneficiaries of John's charity tournaments?",
+  "gold": "animal shelter, homeless, children's hospital",
+  "answer": "A dog shelter and the homeless (from",
+  "score": 0.24444444444444446,
+  "tokens": 2150,
+  "followups": 1,
+  "evidence_seen": true,
+  "tools_used": [
+   "SEARCH"
+  ],
+  "actions": [
+   "SEARCH where did you send the collected money charity children's hospital",
+   "ANSWER A dog shelter and the homeless (from"
+  ]
+ },
+ {
+  "conv": "conv-47",
+  "category": 1,
+  "question": "How many charity tournaments has John organized till date?",
+  "gold": "two",
+  "answer": "Two \u2014 the CS:GO tournament for the dog shelter (8 May, 2022: \"We put together a tournament for our favorite game, CS:GO... we made a bunch of money for charity!\") and the gaming tournament for the children's hospital (31 October, 2022: \"I held a gaming tourney with my buddies... We raised a decent amount for a children's hospital\").",
+  "score": 0.19999999999999998,
+  "tokens": 4346,
+  "followups": 3,
+  "evidence_seen": true,
+  "tools_used": [
+   "SEARCH"
+  ],
+  "actions": [
+   "SEARCH John charity tournament organized how many second children's hospital dog shelter",
+   "SEARCH John organized another charity tournament fundraiser raised money",
+   "SEARCH how many charity tournaments have you organized so far John total number",
+   "ANSWER Two \u2014 the CS:GO tournament for the dog shelter (8 May, 2022: \"We put together a tournament for our favorite game, CS:GO... we made a bunch of money for charity!\") and the gaming tournament for the children's hospital (31 October, 2022: \"I held a gaming tourney with my buddies... We raised a decent amount for a children's hospital\")."
+  ]
+ },
+ {
+  "conv": "conv-47",
+  "category": 1,
+  "question": "What kind of tricks do James's pets know?",
+  "gold": "swimming, catching frisbees, balancing on a skateboard, sit, stay, paw, and rollover",
+  "answer": "sit, stay, paw, and rollover",
+  "score": 0.5714285714285714,
+  "tokens": 1108,
+  "followups": 0,
+  "evidence_seen": true,
+  "tools_used": [],
+  "actions": [
+   "ANSWER sit, stay, paw, and rollover"
+  ]
+ },
+ {
+  "conv": "conv-47",
+  "category": 2,
+  "question": "When did John plan his next meeting with his siblings?",
+  "gold": "In September, 2022",
+  "answer": "",
+  "score": 0.0,
+  "tokens": 3330,
+  "followups": 2,
+  "evidence_seen": true,
+  "tools_used": [
+   "SEARCH"
+  ],
+  "actions": [
+   "SEARCH (family game night with siblings gaming night when scheduled)",
+   "SEARCH (John family game night siblings when date planned next meeting)",
+   "ANSWER "
+  ]
+ },
+ {
+  "conv": "conv-47",
+  "category": 2,
+  "question": "What was James' big moment with Samantha in October 2023?",
+  "gold": "They decided to live together and rented an apartment not far from McGee's bar.",
+  "answer": "",
+  "score": 0.0,
+  "tokens": 4518,
+  "followups": 3,
+  "evidence_seen": true,
+  "tools_used": [
+   "SEARCH"
+  ],
+  "actions": [
+   "SEARCH James Samantha October 2023 big moment",
+   "SEARCH James Samantha October 2023 proposal engagement",
+   "SEARCH October 2023 Samantha engagement wedding anniversary",
+   "ANSWER "
+  ]
+ },
+ {
+  "conv": "conv-47",
+  "category": 2,
+  "question": "How long did John practice chess for before winning the chess tournament?",
+  "gold": "nearly four months",
+  "answer": "About three and a half months (John started playing chess on 22 July 2022 and won the regional chess tournament on 5 November 2022).",
+  "score": 0.08695652173913045,
+  "tokens": 4379,
+  "followups": 3,
+  "evidence_seen": true,
+  "tools_used": [
+   "SEARCH"
+  ],
+  "actions": [
+   "SEARCH (John chess how long practicing months before winning tournament)",
+   "SEARCH (John chess started playing July November tournament months practice)",
+   "SEARCH (John started playing chess months before winning regional tournament)",
+   "ANSWER About three and a half months (John started playing chess on 22 July 2022 and won the regional chess tournament on 5 November 2022)."
+  ]
+ },
+ {
+  "conv": "conv-47",
+  "category": 2,
+  "question": "When did John start working on his 2D Adventure mobile game?",
+  "gold": "approximately summer of 2022",
+  "answer": "",
+  "score": 0.0,
+  "tokens": 2179,
+  "followups": 1,
+  "evidence_seen": true,
+  "tools_used": [
+   "SEARCH"
+  ],
+  "actions": [
+   "SEARCH John started developing mobile game secret project months ago",
+   "ANSWER "
+  ]
+ },
+ {
+  "conv": "conv-47",
+  "category": 3,
+  "question": "Does James live in Connecticut?",
+  "gold": "Likely yes",
+  "answer": "",
+  "score": 0.0,
+  "tokens": 4428,
+  "followups": 3,
+  "evidence_seen": true,
+  "tools_used": [
+   "SEARCH"
+  ],
+  "actions": [
+   "SEARCH Connecticut",
+   "SEARCH Stamford shelter adopted Ned",
+   "SEARCH McGee's bar apartment where James lives",
+   "ANSWER "
+  ]
+ },
+ {
+  "conv": "conv-47",
+  "category": 3,
+  "question": "What is the board game where you have to find the imposter that John mentions to James?",
+  "gold": "Mafia",
+  "answer": "",
+  "score": 0.0,
+  "tokens": 4359,
+  "followups": 3,
+  "evidence_seen": true,
+  "tools_used": [
+   "SEARCH"
+  ],
+  "actions": [
+   "SEARCH impostors game name Among Us board game",
+   "SEARCH impostor game Secret Hitler Werewolf name of the game",
+   "SEARCH game to figure out who the impostors are called name Mafia",
+   "ANSWER "
+  ]
+ },
+ {
+  "conv": "conv-47",
+  "category": 3,
+  "question": "Did John and James study together?",
+  "gold": "Yes",
+  "answer": "",
+  "score": 0.0,
+  "tokens": 3288,
+  "followups": 2,
+  "evidence_seen": true,
+  "tools_used": [
+   "SEARCH"
+  ],
+  "actions": [
+   "SEARCH school university classmates studied together",
+   "SEARCH remember this photo from elementary school",
+   "ANSWER "
+  ]
+ },
+ {
+  "conv": "conv-47",
+  "category": 3,
+  "question": "Why didn't John want to go to Starbucks?",
+  "gold": "Possibly because he likes to drink beer on his days off.",
+  "answer": "Because he preferred to have a beer instead of coffee \u2014 John said, \"I don't mind meeting up, but why Starbucks? Maybe we can have a beer somewhere",
+  "score": 0.21621621621621623,
+  "tokens": 2249,
+  "followups": 1,
+  "evidence_seen": true,
+  "tools_used": [
+   "SEARCH"
+  ],
+  "actions": [
+   "SEARCH John doesn't like coffee beer preference Starbucks",
+   "ANSWER Because he preferred to have a beer instead of coffee \u2014 John said, \"I don't mind meeting up, but why Starbucks? Maybe we can have a beer somewhere"
+  ]
+ },
+ {
+  "conv": "conv-47",
+  "category": 4,
+  "question": "What kind of music does John like?",
+  "gold": "electronic and rock music",
+  "answer": "electronic and rock music",
+  "score": 1.0,
+  "tokens": 1121,
+  "followups": 0,
+  "evidence_seen": true,
+  "tools_used": [],
+  "actions": [
+   "ANSWER electronic and rock music"
+  ]
+ },
+ {
+  "conv": "conv-47",
+  "category": 4,
+  "question": "What was the purpose of the gaming tournament organized by John on 31 October, 2022?",
+  "gold": "To raise money for a children's hospital",
+  "answer": "The tournament was organized for a children's hospital \u2014 a charity event combining gaming with \"a good cause.\"",
+  "score": 0.3,
+  "tokens": 1080,
+  "followups": 0,
+  "evidence_seen": false,
+  "tools_used": [],
+  "actions": [
+   "ANSWER The tournament was organized for a children's hospital \u2014 a charity event combining gaming with \"a good cause.\""
+  ]
+ },
+ {
+  "conv": "conv-47",
+  "category": 4,
+  "question": "What did John suggest James practice before playing FIFA 23 together?",
+  "gold": "Control with a gamepad and timing",
+  "answer": "John suggested James \"practice a little first, and then we can play together\" \u2014 i.e., practice FIFA 23 a bit before they play together.",
+  "score": 0.0,
+  "tokens": 4399,
+  "followups": 3,
+  "evidence_seen": false,
+  "tools_used": [
+   "SEARCH"
+  ],
+  "actions": [
+   "SEARCH FIFA 23 practice playing together",
+   "SEARCH practice a little first then we can play together FIFA 23",
+   "SEARCH John FIFA 23 practice before playing together James",
+   "ANSWER John suggested James \"practice a little first, and then we can play together\" \u2014 i.e., practice FIFA 23 a bit before they play together."
+  ]
+ },
+ {
+  "conv": "conv-47",
+  "category": 4,
+  "question": "What happened to James's puppy during the recent visit to the clinic?",
+  "gold": "routine examination and vaccination",
+  "answer": "It was just a routine examination, and the puppy was vaccinated to prevent him from catching the seasonal canine disease.",
+  "score": 0.3157894736842105,
+  "tokens": 1108,
+  "followups": 0,
+  "evidence_seen": true,
+  "tools_used": [],
+  "actions": [
+   "ANSWER It was just a routine examination, and the puppy was vaccinated to prevent him from catching the seasonal canine disease."
+  ]
+ },
+ {
+  "conv": "conv-47",
+  "category": 5,
+  "question": "How did James relax in his free time on 9 July, 2022?",
+  "gold": null,
+  "answer": "",
+  "score": 0.0,
+  "tokens": 2296,
+  "followups": 1,
+  "evidence_seen": true,
+  "tools_used": [
+   "SEARCH"
+  ],
+  "actions": [
+   "SEARCH 9 July, 2022 James free time relaxing",
+   "ANSWER "
+  ]
+ },
+ {
+  "conv": "conv-47",
+  "category": 5,
+  "question": "What made James leave his IT job?",
+  "gold": null,
+  "answer": "",
+  "score": 0.0,
+  "tokens": 2234,
+  "followups": 1,
+  "evidence_seen": false,
+  "tools_used": [
+   "SEARCH"
+  ],
+  "actions": [
+   "SEARCH James left his job quit IT work reason",
+   "ANSWER "
+  ]
+ },
+ {
+  "conv": "conv-47",
+  "category": 5,
+  "question": "What is the name of the kitten that was adopted by James?",
+  "gold": null,
+  "answer": "Not mentioned in the conversation.",
+  "score": 1.0,
+  "tokens": 4386,
+  "followups": 3,
+  "evidence_seen": true,
+  "tools_used": [
+   "SEARCH"
+  ],
+  "actions": [
+   "SEARCH kitten adopted",
+   "SEARCH kitten adopted by James cat",
+   "SEARCH kitten cat adopted name",
+   "ANSWER Not mentioned in the conversation."
+  ]
+ },
+ {
+  "conv": "conv-47",
+  "category": 5,
+  "question": "What happened to James's kitten during the recent visit to the clinic?",
+  "gold": null,
+  "answer": "Not mentioned in the conversation. The conversation only mentions James taking his puppy to the clinic for a routine examination and vaccination (\"Yesterday I took my puppy to the clinic... This was just a routine examination. Also, the puppy was vaccinated to prevent him from catching the seasonal canine disease.\"), but there is no mention of a kitten.",
+  "score": 1.0,
+  "tokens": 4418,
+  "followups": 3,
+  "evidence_seen": true,
+  "tools_used": [
+   "SEARCH"
+  ],
+  "actions": [
+   "SEARCH kitten clinic visit",
+   "SEARCH James kitten vet visit what happened",
+   "SEARCH James kitten",
+   "ANSWER Not mentioned in the conversation. The conversation only mentions James taking his puppy to the clinic for a routine examination and vaccination (\"Yesterday I took my puppy to the clinic... This was just a routine examination. Also, the puppy was vaccinated to prevent him from catching the seasonal canine disease.\"), but there is no mention of a kitten."
+  ]
+ },
+ {
+  "conv": "conv-48",
+  "category": 1,
+  "question": "What places give Deborah peace?",
+  "gold": "sitting in a spot by the window in her Mom's house, sitting by the beach, Bali, forest trail in a nearby park",
+  "answer": "The places that give Deborah peace include the spot by the window in her mom's old house (\"Sitting in that spot by the window gives me peace\"), the spot by the water near her mom's old house where she reflects, a park with a forest trail and a beach where she does yoga and reflects, her garden with roses and dahlias, and nature in general \u2014 walks outdoors help her find peace, balance, and grounding.",
+  "score": 0.27908653846153847,
+  "tokens": 2214,
+  "followups": 1,
+  "evidence_seen": true,
+  "tools_used": [
+   "SEARCH"
+  ],
+  "actions": [
+   "SEARCH nature peace outdoors walks Deborah",
+   "ANSWER The places that give Deborah peace include the spot by the window in her mom's old house (\"Sitting in that spot by the window gives me peace\"), the spot by the water near her mom's old house where she reflects, a park with a forest trail and a beach where she does yoga and reflects, her garden with roses and dahlias, and nature in general \u2014 walks outdoors help her find peace, balance, and grounding."
+  ]
+ },
+ {
+  "conv": "conv-48",
+  "category": 1,
+  "question": "What new yoga poses did Deborah try?",
+  "gold": "Warrior II, Dancer Pose (Natarajasana), Tree pose",
+  "answer": "",
+  "score": 0.0,
+  "tokens": 1105,
+  "followups": 0,
+  "evidence_seen": true,
+  "tools_used": [],
+  "actions": [
+   "ANSWER "
+  ]
+ },
+ {
+  "conv": "conv-48",
+  "category": 1,
+  "question": "Where did Jolene and her partner find a cool diving spot?",
+  "gold": "Phuket",
+  "answer": "",
+  "score": 0.0,
+  "tokens": 4457,
+  "followups": 3,
+  "evidence_seen": true,
+  "tools_used": [
+   "SEARCH"
+  ],
+  "actions": [
+   "SEARCH dive spot location scuba diving where",
+   "SEARCH scuba diving lesson Friday explore together location",
+   "SEARCH Jolene dive spot ocean reef underwater explore together",
+   "ANSWER "
+  ]
+ },
+ {
+  "conv": "conv-48",
+  "category": 1,
+  "question": "How many times has Jolene been to France?",
+  "gold": "two times",
+  "answer": "",
+  "score": 0.0,
+  "tokens": 2283,
+  "followups": 1,
+  "evidence_seen": true,
+  "tools_used": [
+   "SEARCH"
+  ],
+  "actions": [
+   "SEARCH France trip visit Jolene",
+   "ANSWER "
+  ]
+ },
+ {
+  "conv": "conv-48",
+  "category": 2,
+  "question": "When did Deborah go for a bicycle ride with Anna?",
+  "gold": "first week of April, 2023",
+  "answer": "",
+  "score": 0.0,
+  "tokens": 1136,
+  "followups": 0,
+  "evidence_seen": true,
+  "tools_used": [],
+  "actions": [
+   "ANSWER "
+  ]
+ },
+ {
+  "conv": "conv-48",
+  "category": 2,
+  "question": "When did Jolene buy a new aquarium for Seraphim?",
+  "gold": "24 June, 2023",
+  "answer": "On 24 June, 2023 \u2014 on 26 June, 2023 Jolene said, \"Here are new photos of Seraphim in the new aquarium that I bought the day before yesterday.\"",
+  "score": 0.20689655172413793,
+  "tokens": 1144,
+  "followups": 0,
+  "evidence_seen": true,
+  "tools_used": [],
+  "actions": [
+   "ANSWER On 24 June, 2023 \u2014 on 26 June, 2023 Jolene said, \"Here are new photos of Seraphim in the new aquarium that I bought the day before yesterday.\""
+  ]
+ },
+ {
+  "conv": "conv-48",
+  "category": 2,
+  "question": "When did Jolene's mom gift her a pendant?",
+  "gold": "in 2010",
+  "answer": "In 2010 in Paris",
+  "score": 0.6666666666666666,
+  "tokens": 1128,
+  "followups": 0,
+  "evidence_seen": true,
+  "tools_used": [],
+  "actions": [
+   "ANSWER In 2010 in Paris"
+  ]
+ },
+ {
+  "conv": "conv-48",
+  "category": 2,
+  "question": "When was Deborah's parents' wedding?",
+  "gold": "in 1993",
+  "answer": "1993",
+  "score": 0.6666666666666666,
+  "tokens": 1123,
+  "followups": 0,
+  "evidence_seen": true,
+  "tools_used": [],
+  "actions": [
+   "ANSWER 1993"
+  ]
+ },
+ {
+  "conv": "conv-48",
+  "category": 3,
+  "question": "In what country did Jolene buy snake Seraphim?",
+  "gold": "In France",
+  "answer": "Paris",
+  "score": 0.0,
+  "tokens": 1128,
+  "followups": 0,
+  "evidence_seen": true,
+  "tools_used": [],
+  "actions": [
+   "ANSWER Paris"
+  ]
+ },
+ {
+  "conv": "conv-48",
+  "category": 3,
+  "question": "Why did Jolene sometimes put off doing yoga?",
+  "gold": "She's more interested in playing video games",
+  "answer": "",
+  "score": 0.0,
+  "tokens": 4400,
+  "followups": 3,
+  "evidence_seen": false,
+  "tools_used": [
+   "SEARCH"
+  ],
+  "actions": [
+   "SEARCH put off yoga procrastinate too busy",
+   "SEARCH Jolene skipped yoga lately too busy with school haven't practiced",
+   "SEARCH Jolene postponed yoga haven't had time because of studying and deadlines",
+   "ANSWER "
+  ]
+ },
+ {
+  "conv": "conv-48",
+  "category": 3,
+  "question": "In what country did Jolene's mother buy her the pendant?",
+  "gold": "In France",
+  "answer": "France \u2014 Jolene said her mother \"gave it to me in 2010 in Paris.\"",
+  "score": 0.25,
+  "tokens": 2225,
+  "followups": 1,
+  "evidence_seen": true,
+  "tools_used": [
+   "SEARCH"
+  ],
+  "actions": [
+   "SEARCH France",
+   "ANSWER France \u2014 Jolene said her mother \"gave it to me in 2010 in Paris.\""
+  ]
+ },
+ {
+  "conv": "conv-48",
+  "category": 3,
+  "question": "Does Deborah live close to the beach or the mountains?",
+  "gold": "beach",
+  "answer": "The beach \u2014 Deborah mentions \"this beach nearby that I love\" and says \"I love going to this park near my house - it has a nice forest trail and a beach.\"",
+  "score": 0.07407407407407407,
+  "tokens": 2272,
+  "followups": 1,
+  "evidence_seen": false,
+  "tools_used": [
+   "SEARCH"
+  ],
+  "actions": [
+   "SEARCH mountains near where Deborah lives",
+   "ANSWER The beach \u2014 Deborah mentions \"this beach nearby that I love\" and says \"I love going to this park near my house - it has a nice forest trail and a beach.\""
+  ]
+ },
+ {
+  "conv": "conv-48",
+  "category": 4,
+  "question": "What kind of yoga routine does Deborah recommend to Jolene?",
+  "gold": "A gentle flow routine focused on breathing and grounding",
+  "answer": "A gentle flow that's all about breathing and grounding \u2014 Deborah says it helps her find her chill, and she sent Jolene a tutorial video with the poses.",
+  "score": 0.26666666666666666,
+  "tokens": 1100,
+  "followups": 0,
+  "evidence_seen": true,
+  "tools_used": [],
+  "actions": [
+   "ANSWER A gentle flow that's all about breathing and grounding \u2014 Deborah says it helps her find her chill, and she sent Jolene a tutorial video with the poses."
+  ]
+ },
+ {
+  "conv": "conv-48",
+  "category": 4,
+  "question": "What feeling does Deborah get when she thinks about the time spent with her mom at their special spot?",
+  "gold": "peace and gratitude",
+  "answer": "She feels \"so much peace and gratitude for the time I spent with her\" \u2014 every time she goes back to that spot, it brings her peace and gratitude.",
+  "score": 0.14285714285714288,
+  "tokens": 1100,
+  "followups": 0,
+  "evidence_seen": true,
+  "tools_used": [],
+  "actions": [
+   "ANSWER She feels \"so much peace and gratitude for the time I spent with her\" \u2014 every time she goes back to that spot, it brings her peace and gratitude."
+  ]
+ },
+ {
+  "conv": "conv-48",
+  "category": 4,
+  "question": "What activity did Deborah enjoy at the music festival with their pals on September 20, 2023?",
+  "gold": "Dancing and bopping around",
+  "answer": "Dancing and bopping around \u2014 Deborah said \"It was so freeing to dance and bop around\" at the music festival with her pals.",
+  "score": 0.2608695652173913,
+  "tokens": 1165,
+  "followups": 0,
+  "evidence_seen": true,
+  "tools_used": [],
+  "actions": [
+   "ANSWER Dancing and bopping around \u2014 Deborah said \"It was so freeing to dance and bop around\" at the music festival with her pals."
+  ]
+ },
+ {
+  "conv": "conv-48",
+  "category": 4,
+  "question": "What activity does Deborah do with her cats?",
+  "gold": "take them out for a run in the park every morning and evening",
+  "answer": "",
+  "score": 0.0,
+  "tokens": 3330,
+  "followups": 2,
+  "evidence_seen": false,
+  "tools_used": [
+   "SEARCH"
+  ],
+  "actions": [
+   "SEARCH Deborah activity with cats together playing",
+   "SEARCH we prefer to play detective games together cats",
+   "ANSWER "
+  ]
+ },
+ {
+  "conv": "conv-48",
+  "category": 5,
+  "question": "How did Jolene's mom support her yoga practice when she first started?",
+  "gold": null,
+  "answer": "",
+  "score": 0.0,
+  "tokens": 3296,
+  "followups": 2,
+  "evidence_seen": true,
+  "tools_used": [
+   "SEARCH"
+  ],
+  "actions": [
+   "SEARCH Jolene's mom supported her yoga practice when she first started",
+   "SEARCH Jolene first started yoga her mom came to classes with me",
+   "ANSWER "
+  ]
+ },
+ {
+  "conv": "conv-48",
+  "category": 5,
+  "question": "Where did Jolene get married?",
+  "gold": null,
+  "answer": "Jolene is not married \u2014 she said, \"We're not married yet but we've been together for three years.\"",
+  "score": 0.0,
+  "tokens": 4524,
+  "followups": 3,
+  "evidence_seen": false,
+  "tools_used": [
+   "SEARCH"
+  ],
+  "actions": [
+   "SEARCH Jolene wedding married ceremony venue",
+   "SEARCH Jolene got married wedding location",
+   "SEARCH Jolene wedding dress ceremony got married partner",
+   "ANSWER Jolene is not married \u2014 she said, \"We're not married yet but we've been together for three years.\""
+  ]
+ },
+ {
+  "conv": "conv-48",
+  "category": 5,
+  "question": "When did Deborah's parents give her first console?",
+  "gold": null,
+  "answer": "Not mentioned in the conversation. (The story of parents giving a first console at age 10 belongs to Jolene, not Deborah \u2014 [id=535]: \"When I was 10, my parents got me that and it was the start of my passion for video games.\")",
+  "score": 1.0,
+  "tokens": 4423,
+  "followups": 3,
+  "evidence_seen": true,
+  "tools_used": [
+   "SEARCH"
+  ],
+  "actions": [
+   "SEARCH first console video game parents gave me",
+   "SEARCH Deborah's parents gave her first console when she was young",
+   "SEARCH Deborah my parents gave me my first console when I was",
+   "ANSWER Not mentioned in the conversation. (The story of parents giving a first console at age 10 belongs to Jolene, not Deborah \u2014 [id=535]: \"When I was 10, my parents got me that and it was the start of my passion for video games.\")"
+  ]
+ },
+ {
+  "conv": "conv-48",
+  "category": 5,
+  "question": "What are Deborah's favorite books?",
+  "gold": null,
+  "answer": "Not mentioned in the conversation.",
+  "score": 1.0,
+  "tokens": 4546,
+  "followups": 3,
+  "evidence_seen": false,
+  "tools_used": [
+   "SEARCH"
+  ],
+  "actions": [
+   "SEARCH Deborah favorite books authors reading",
+   "SEARCH Deborah favorite book author novel genre",
+   "SEARCH Deborah's favorite book is",
+   "ANSWER Not mentioned in the conversation."
+  ]
+ },
+ {
+  "conv": "conv-49",
+  "category": 1,
+  "question": "What health issue did Sam face that motivated him to change his lifestyle?",
+  "gold": "Weight problem",
+  "answer": "Diabetes \u2014 Sam's doctor told him he has diabetes.",
+  "score": 0.0,
+  "tokens": 2160,
+  "followups": 1,
+  "evidence_seen": true,
+  "tools_used": [
+   "SEARCH"
+  ],
+  "actions": [
+   "SEARCH Sam diagnosed doctor what condition</arg_value><arg_key> [{\"id\": 55, \"sender\": \"Sam\", \"timestamp\": \"26 July 2023\", \"text\": \"Evan, I've got some rough news. The doctor told me I have diabetes. It hit me hard, but I need to face it head-on.\"}, {\"id\": 56, \"sender\": \"Evan\", \"timestamp\": \"26 July 2023\", \"text\": \"Oh no, Sam. That's a lot to take in. Are you okay?\"}, {\"id\": 57, \"sender\": \"Sam\", \"timestamp\": \"26 July 2023\", \"text\": \"I'm still processing it, to be honest. But you know what? It's a wake-up call. My diet's been terrible for years. This is exactly the push I needed to make some real changes.\"}, {\"id\": 58, \"sender\": \"Evan\", \"timestamp\": \"26 July 2023\", \"text\": \"That's a really positive way to look at it. What's the first thing you're going to change?\"}, {\"id\": 59, \"sender\": \"Sam\", \"timestamp\": \"27 July 2023\", \"text\": \"Cutting out sugary drinks for one. And I finally signed up for that gym membership I've been putting off. Getting serious about this.\"}, {\"id\": 60, \"sender\": \"Evan\", \"timestamp\": \"27 July 2023\", \"text\": \"That's great, Sam! I struggled with my health a few years ago, but stuck with it. Here's a reminder of my",
+   "ANSWER Diabetes \u2014 Sam's doctor told him he has diabetes."
+  ]
+ },
+ {
+  "conv": "conv-49",
+  "category": 1,
+  "question": "How does Evan describe the woman and his feelings for her that he met in Canada?",
+  "gold": "He says she's cool, incredible, like something out of a movie, and that he feels alive around her. Every moment with her is fun and energetic, also Evan feels really lucky to have someone who gets him.",
+  "answer": "Evan describes her as an \"awesome Canadian woman\" and says meeting her \"was like something out of a movie. She's incredible and being with her makes me feel alive.\"",
+  "score": 0.18449129011742443,
+  "tokens": 1096,
+  "followups": 0,
+  "evidence_seen": true,
+  "tools_used": [],
+  "actions": [
+   "ANSWER Evan describes her as an \"awesome Canadian woman\" and says meeting her \"was like something out of a movie. She's incredible and being with her makes me feel alive.\""
+  ]
+ },
+ {
+  "conv": "conv-49",
+  "category": 1,
+  "question": "What is a stress reliever for Sam?",
+  "gold": "Unhealthy snacks, sweets, yoga, places with beautiful views",
+  "answer": "",
+  "score": 0.0,
+  "tokens": 1091,
+  "followups": 0,
+  "evidence_seen": true,
+  "tools_used": [],
+  "actions": [
+   "ANSWER "
+  ]
+ },
+ {
+  "conv": "conv-49",
+  "category": 1,
+  "question": "What kind of hobbies does Evan pursue?",
+  "gold": "painting, hiking, reading books, biking, skiing, snowboarding, ice skating, swimming, camping, kayaking",
+  "answer": "Evan pursues watercolor painting (especially landscapes/nature), hiking, road trips, skiing and other winter activities like snowboarding, ice skating, and snowshoeing, kayaking, going to the gym, and cooking healthy recipes.",
+  "score": 0.3857142857142857,
+  "tokens": 4374,
+  "followups": 3,
+  "evidence_seen": true,
+  "tools_used": [
+   "SEARCH"
+  ],
+  "actions": [
+   "SEARCH Evan painting art classes nature",
+   "SEARCH Evan cooking recipes gym fitness hiking",
+   "SEARCH Evan hobbies watercolor skiing car rides",
+   "ANSWER Evan pursues watercolor painting (especially landscapes/nature), hiking, road trips, skiing and other winter activities like snowboarding, ice skating, and snowshoeing, kayaking, going to the gym, and cooking healthy recipes."
+  ]
+ },
+ {
+  "conv": "conv-49",
+  "category": 2,
+  "question": "When Evan did meet his future wife?",
+  "gold": "week before August 7, 2023.",
+  "answer": "Last week before 7 August, 2023, during his trip to Canada \u2014 \"Last week I went on a trip to Canada and something unreal happened - I met this awesome Canadian woman\"",
+  "score": 0.29411764705882354,
+  "tokens": 1113,
+  "followups": 0,
+  "evidence_seen": true,
+  "tools_used": [],
+  "actions": [
+   "ANSWER Last week before 7 August, 2023, during his trip to Canada \u2014 \"Last week I went on a trip to Canada and something unreal happened - I met this awesome Canadian woman\""
+  ]
+ },
+ {
+  "conv": "conv-49",
+  "category": 2,
+  "question": "When did Evan lose his job?",
+  "gold": "end of October 2023",
+  "answer": "Around 9 November, 2023 \u2014 Evan said \"The company downsized, and I was part of that.\"",
+  "score": 0.22222222222222224,
+  "tokens": 1110,
+  "followups": 0,
+  "evidence_seen": false,
+  "tools_used": [],
+  "actions": [
+   "ANSWER Around 9 November, 2023 \u2014 Evan said \"The company downsized, and I was part of that.\""
+  ]
+ },
+ {
+  "conv": "conv-49",
+  "category": 2,
+  "question": "What significant event happened in Sam's life towards the end of summer 2023?",
+  "gold": "He fell in love with a Canadian woman",
+  "answer": "Sam started a diet and began living healthier \u2014 on August 19, 2023 Sam announced \"some big news: I'm on a diet and living healthier! Been tough, but I'm determined.\"",
+  "score": 0.0,
+  "tokens": 3309,
+  "followups": 2,
+  "evidence_seen": true,
+  "tools_used": [
+   "SEARCH"
+  ],
+  "actions": [
+   "SEARCH Sam life event August 2023 news what happened to you",
+   "SEARCH Sam diet health wake-up doctor appointment August 2023 cooking class",
+   "ANSWER Sam started a diet and began living healthier \u2014 on August 19, 2023 Sam announced \"some big news: I'm on a diet and living healthier! Been tough, but I'm determined.\""
+  ]
+ },
+ {
+  "conv": "conv-49",
+  "category": 2,
+  "question": "When did Sam first go to the doctor and find out he had a weight problem?",
+  "gold": "A few days before May 24, 2023.",
+  "answer": "A few days before 24 May 2023 \u2014 Sam said on that date: \"had a check-up with my doctor a few days ago and, yikes, the weight wasn't great. It was pretty eye-opening.\"",
+  "score": 0.35294117647058826,
+  "tokens": 3270,
+  "followups": 2,
+  "evidence_seen": true,
+  "tools_used": [
+   "SEARCH"
+  ],
+  "actions": [
+   "SEARCH Sam doctor check-up weight first time May 2023",
+   "SEARCH Sam doctor visit weight check-up before May 2023",
+   "ANSWER A few days before 24 May 2023 \u2014 Sam said on that date: \"had a check-up with my doctor a few days ago and, yikes, the weight wasn't great. It was pretty eye-opening.\""
+  ]
+ },
+ {
+  "conv": "conv-49",
+  "category": 3,
+  "question": "What challenges does Sam face in his quest for a healthier lifestyle, and how does he address them?",
+  "gold": "Sam faces challenges like maintaining motivation and making dietary changes. He addresses them by enrolling in cooking classes and seeking support from friends like Evan.",
+  "answer": "",
+  "score": 0.0,
+  "tokens": 2179,
+  "followups": 1,
+  "evidence_seen": false,
+  "tools_used": [
+   "SEARCH"
+  ],
+  "actions": [
+   "SEARCH Sam cravings sugary snacks strategies overcome temptation motivation",
+   "ANSWER "
+  ]
+ },
+ {
+  "conv": "conv-49",
+  "category": 3,
+  "question": "Which country was Evan visiting in May 2023?",
+  "gold": "Canada",
+  "answer": "Canada",
+  "score": 1.0,
+  "tokens": 4416,
+  "followups": 3,
+  "evidence_seen": true,
+  "tools_used": [
+   "SEARCH"
+  ],
+  "actions": [
+   "SEARCH May 2023 trip country Evan visited family Prius",
+   "SEARCH May 2023 Rockies trip Evan family mountains cabin",
+   "SEARCH Evan road trip Jasper Icefields Parkway Canada May 2023",
+   "ANSWER Canada"
+  ]
+ },
+ {
+  "conv": "conv-49",
+  "category": 3,
+  "question": "In light of the health and dietary changes discussed, what would be an appropriate gift for both Evan and Sam to encourage their healthy lifestyles?",
+  "gold": "a cookbook with healthy recipes or a subscription to a healthy meal delivery service.",
+  "answer": "A fitness tracker (progress-tracking device) for Evan and a gym membership for Sam \u2014 items like gym membership cards and progress trackers that \"serve as a constant reminder to keep going\" with their health goals.",
+  "score": 0.0975609756097561,
+  "tokens": 1084,
+  "followups": 0,
+  "evidence_seen": true,
+  "tools_used": [],
+  "actions": [
+   "ANSWER A fitness tracker (progress-tracking device) for Evan and a gym membership for Sam \u2014 items like gym membership cards and progress trackers that \"serve as a constant reminder to keep going\" with their health goals."
+  ]
+ },
+ {
+  "conv": "conv-49",
+  "category": 3,
+  "question": "Considering their conversations and personal growth, what advice might Evan and Sam give to someone facing a major life transition or challenge?",
+  "gold": "Evan and Sam would likely advise embracing small, consistent changes\u200b\u200b, finding stress-relieving activities like hiking\u200b\u200b, painting, and road trips\u200b\u200b, and the importance of friendship and support in navigating challenges\u200b\u200b.",
+  "answer": "Drawing on their shared experiences \u2014 Sam's health scares and weight struggles, Evan's job loss and family challenges \u2014 Evan and Sam would likely advise someone facing a major life transition to: **lean on supportive people** (\"Tough times are way easier with friends we can rely on\" and family who are \"a real blessing\"); **take it one day at a time with small steps**, remembering that \"progress is more important than perfection\" and \"progress takes time\"; **believe in yourself** and not let setbacks define your worth (\"Your worth is not defined by your weight\"); **let go of unrealistic expectations and pressure** rather than fixating on quick results, which Evan found \"liberating, both physically and mentally\"; **stay adaptable when plans get derailed**, since \"sometimes these setbacks lead to new opportunities\" (as Evan stayed \"hopeful\" after being laid off); **step out of your comfort zone and try new things**, because \"trying something new and succeeding gives a great feeling of accomplishment\"; **celebrate small wins** to stay motivated; and **appreciate the little things in life** while embracing the journey, since \"it's full of surprises.\"",
+  "score": 0.11702127659574468,
+  "tokens": 3245,
+  "followups": 2,
+  "evidence_seen": true,
+  "tools_used": [
+   "SEARCH"
+  ],
+  "actions": [
+   "SEARCH advice for facing challenges mindset growth letting go of expectations",
+   "SEARCH job loss new job resilience staying hopeful moving forward The conversation is rich with both Evan and Sam facing and overcoming challenges, so I can now synthesize their advice: **ANSWER:** Based on their journey together, Evan and Sam would likely offer this advice to someone facing a major life transition: 1. **\"It's never too late to make positive changes\"** \u2014 When Sam faced his health challenges, Evan reminded him it's never too late to start, and Sam learned that \"progress is more important than perfection\" through small steps. 2. **Take it one day at a time and believe in yourself** \u2014 Evan told Sam, \"Your worth is not defined by your weight\" and to \"take it one day at a time,\" emphasizing that \"progress takes time, so keep pushing.\" 3. **Let go of unrealistic expectations and fixate on well-being, not quick results** \u2014 Evan found that \"letting go of that pressure made a huge difference,\" calling it \"liberating, both physically and mentally.\" 4. **Step out of your comfort zone** \u2014 Evan advised that \"trying something new and succeeding gives a great feeling of accomplishment... even if it's just a little thing.\" 5. **Celebrate small wins** \u2014 Sam learned that \"those little victories are what keep me motivated,\" and Evan echoed that \"it's often those little moments that make the biggest",
+   "ANSWER Drawing on their shared experiences \u2014 Sam's health scares and weight struggles, Evan's job loss and family challenges \u2014 Evan and Sam would likely advise someone facing a major life transition to: **lean on supportive people** (\"Tough times are way easier with friends we can rely on\" and family who are \"a real blessing\"); **take it one day at a time with small steps**, remembering that \"progress is more important than perfection\" and \"progress takes time\"; **believe in yourself** and not let setbacks define your worth (\"Your worth is not defined by your weight\"); **let go of unrealistic expectations and pressure** rather than fixating on quick results, which Evan found \"liberating, both physically and mentally\"; **stay adaptable when plans get derailed**, since \"sometimes these setbacks lead to new opportunities\" (as Evan stayed \"hopeful\" after being laid off); **step out of your comfort zone and try new things**, because \"trying something new and succeeding gives a great feeling of accomplishment\"; **celebrate small wins** to stay motivated; and **appreciate the little things in life** while embracing the journey, since \"it's full of surprises.\""
+  ]
+ },
+ {
+  "conv": "conv-49",
+  "category": 4,
+  "question": "According to Sam, what is more important than perfection?",
+  "gold": "progress",
+  "answer": "progress",
+  "score": 1.0,
+  "tokens": 1115,
+  "followups": 0,
+  "evidence_seen": true,
+  "tools_used": [],
+  "actions": [
+   "ANSWER progress"
+  ]
+ },
+ {
+  "conv": "conv-49",
+  "category": 4,
+  "question": "What did Evan share with Sam after their hiking trip?",
+  "gold": "a photo of a man standing on a rock looking out over a valley",
+  "answer": "",
+  "score": 0.0,
+  "tokens": 1100,
+  "followups": 0,
+  "evidence_seen": true,
+  "tools_used": [],
+  "actions": [
+   "ANSWER "
+  ]
+ },
+ {
+  "conv": "conv-49",
+  "category": 4,
+  "question": "What fun activity did Evan mention doing in July 2023?",
+  "gold": "skiing",
+  "answer": "",
+  "score": 0.0,
+  "tokens": 3349,
+  "followups": 2,
+  "evidence_seen": true,
+  "tools_used": [
+   "SEARCH"
+  ],
+  "actions": [
+   "SEARCH Evan fun activity July 2023 what I did",
+   "SEARCH July road trip Evan drove somewhere fun",
+   "ANSWER "
+  ]
+ },
+ {
+  "conv": "conv-49",
+  "category": 4,
+  "question": "What new suggestion did Evan give to Sam regarding his soda and candy consumption?",
+  "gold": "try flavored seltzer water and dark chocolate with high cocoa content",
+  "answer": "",
+  "score": 0.0,
+  "tokens": 3279,
+  "followups": 2,
+  "evidence_seen": false,
+  "tools_used": [
+   "SEARCH"
+  ],
+  "actions": [
+   "SEARCH Evan's response to Sam's cravings for sugary drinks and snacks suggestion advice",
+   "SEARCH Evan suggested Sam December 31 healthier snack sweet tooth",
+   "ANSWER "
+  ]
+ },
+ {
+  "conv": "conv-49",
+  "category": 5,
+  "question": "How did Sam get into watercolor painting?",
+  "gold": null,
+  "answer": "",
+  "score": 0.0,
+  "tokens": 1094,
+  "followups": 0,
+  "evidence_seen": false,
+  "tools_used": [],
+  "actions": [
+   "ANSWER "
+  ]
+ },
+ {
+  "conv": "conv-49",
+  "category": 5,
+  "question": "What was Sam limiting himself to on his new diet?",
+  "gold": null,
+  "answer": "",
+  "score": 0.0,
+  "tokens": 3258,
+  "followups": 2,
+  "evidence_seen": true,
+  "tools_used": [
+   "SEARCH"
+  ],
+  "actions": [
+   "SEARCH Sam limiting calories cut out sugar sweets diet restriction",
+   "SEARCH Sam allowed himself only one soda per day new diet limit",
+   "ANSWER "
+  ]
+ },
+ {
+  "conv": "conv-49",
+  "category": 5,
+  "question": "What was the main reason for Evan's frustration with his new Prius getting stolen?",
+  "gold": null,
+  "answer": "",
+  "score": 0.0,
+  "tokens": 3262,
+  "followups": 2,
+  "evidence_seen": true,
+  "tools_used": [
+   "SEARCH"
+  ],
+  "actions": [
+   "SEARCH Prius stolen theft",
+   "SEARCH stolen car police insurance",
+   "ANSWER "
+  ]
+ },
+ {
+  "conv": "conv-49",
+  "category": 5,
+  "question": "What did Sam share a photo of that was taken on a camping trip?",
+  "gold": null,
+  "answer": "a sunset (from a camping trip last summer)",
+  "score": 0.0,
+  "tokens": 4360,
+  "followups": 3,
+  "evidence_seen": true,
+  "tools_used": [
+   "SEARCH"
+  ],
+  "actions": [
+   "SEARCH Sam photo camping trip shared",
+   "SEARCH Sam photo camping trip tent or campfire",
+   "SEARCH Sam camping trip photo tent campfire countryside",
+   "ANSWER a sunset (from a camping trip last summer)"
+  ]
+ },
+ {
+  "conv": "conv-50",
+  "category": 1,
+  "question": "How many times has Calvin had to deal with insurance paperwork?",
+  "gold": "two times",
+  "answer": "",
+  "score": 0.0,
+  "tokens": 3288,
+  "followups": 2,
+  "evidence_seen": true,
+  "tools_used": [
+   "SEARCH"
+  ],
+  "actions": [
+   "SEARCH insurance claim paperwork Calvin",
+   "SEARCH Calvin insurance waiting repairs accident",
+   "ANSWER "
+  ]
+ },
+ {
+  "conv": "conv-50",
+  "category": 1,
+  "question": "What was Dave doing in San Francisco?",
+  "gold": "attending a car modification workshop",
+  "answer": "Dave attended a car workshop in San Francisco \u2014 he \"got to go to a car workshop in San Francisco,\" diving \"into the world of car restoration and see all the different techniques,\" and later came back with \"great insights and knowledge on car modification.\"",
+  "score": 0.28571428571428575,
+  "tokens": 3230,
+  "followups": 2,
+  "evidence_seen": true,
+  "tools_used": [
+   "SEARCH"
+  ],
+  "actions": [
+   "SEARCH San Francisco",
+   "SEARCH Dave car workshop San Francisco",
+   "ANSWER Dave attended a car workshop in San Francisco \u2014 he \"got to go to a car workshop in San Francisco,\" diving \"into the world of car restoration and see all the different techniques,\" and later came back with \"great insights and knowledge on car modification.\""
+  ]
+ },
+ {
+  "conv": "conv-50",
+  "category": 1,
+  "question": "What mishaps has Calvin run into?",
+  "gold": "flooding of his mansion, car accident",
+  "answer": "Calvin had a minor car accident (\"I had a lil car accident last Friday, kinda upsetting but no one was hurt\"), and his place got flooded, though he managed to save his music gear and favorite microphone.",
+  "score": 0.39285714285714285,
+  "tokens": 4358,
+  "followups": 3,
+  "evidence_seen": true,
+  "tools_used": [
+   "SEARCH"
+  ],
+  "actions": [
+   "SEARCH Calvin mishap problem went wrong accident",
+   "SEARCH Calvin broke lost stolen injured sick trouble disaster",
+   "SEARCH (car accident flood Ferrari service stress mishap Calvin)",
+   "ANSWER Calvin had a minor car accident (\"I had a lil car accident last Friday, kinda upsetting but no one was hurt\"), and his place got flooded, though he managed to save his music gear and favorite microphone."
+  ]
+ },
+ {
+  "conv": "conv-50",
+  "category": 1,
+  "question": "What kind of music does Dave listen to?",
+  "gold": "classic rock, Japanese music",
+  "answer": "Classic rock \u2014 Dave said, \"Lately, I've been getting into classic rock. The music from that era is timeless.\"",
+  "score": 0.3571428571428572,
+  "tokens": 1081,
+  "followups": 0,
+  "evidence_seen": true,
+  "tools_used": [],
+  "actions": [
+   "ANSWER Classic rock \u2014 Dave said, \"Lately, I've been getting into classic rock. The music from that era is timeless.\""
+  ]
+ },
+ {
+  "conv": "conv-50",
+  "category": 2,
+  "question": "When did Calvin's place get flooded in Tokyo?",
+  "gold": "On a week before 16 May, 2023",
+  "answer": "Around 16 May, 2023 \u2014 Calvin said his place got flooded \"last week\" (early May 2023).",
+  "score": 0.36363636363636365,
+  "tokens": 3259,
+  "followups": 2,
+  "evidence_seen": true,
+  "tools_used": [
+   "SEARCH"
+  ],
+  "actions": [
+   "SEARCH Calvin mansion flooded typhoon rain water damage",
+   "SEARCH flooded place Tokyo incident last week when",
+   "ANSWER Around 16 May, 2023 \u2014 Calvin said his place got flooded \"last week\" (early May 2023)."
+  ]
+ },
+ {
+  "conv": "conv-50",
+  "category": 2,
+  "question": "What was Dave doing in the first weekend of October 2023?",
+  "gold": "attending a car show",
+  "answer": "",
+  "score": 0.0,
+  "tokens": 2180,
+  "followups": 1,
+  "evidence_seen": false,
+  "tools_used": [
+   "SEARCH"
+  ],
+  "actions": [
+   "SEARCH Dave first weekend of October concert festival attended",
+   "ANSWER "
+  ]
+ },
+ {
+  "conv": "conv-50",
+  "category": 2,
+  "question": "When did Calvin plan on travelling to Tokyo the second time?",
+  "gold": "November 2023",
+  "answer": "Next month after the tour ends \u2014 Calvin said on 19 October, 2023, \"I'm actually going to Tokyo next month after the tour ends\" (i.e., November 2023).",
+  "score": 0.14814814814814814,
+  "tokens": 1089,
+  "followups": 0,
+  "evidence_seen": true,
+  "tools_used": [],
+  "actions": [
+   "ANSWER Next month after the tour ends \u2014 Calvin said on 19 October, 2023, \"I'm actually going to Tokyo next month after the tour ends\" (i.e., November 2023)."
+  ]
+ },
+ {
+  "conv": "conv-50",
+  "category": 2,
+  "question": "When did Dave take a photo of a Boston clock tower?",
+  "gold": "September 2023",
+  "answer": "Last month (around late September 2023) \u2014 Dave said on 29 October, 2023 that he \"took this picture last month,\" snapping the Boston clock tower at sunset.",
+  "score": 0.14285714285714288,
+  "tokens": 2184,
+  "followups": 1,
+  "evidence_seen": true,
+  "tools_used": [
+   "SEARCH"
+  ],
+  "actions": [
+   "SEARCH Dave took the Boston clock tower photo last month September",
+   "ANSWER Last month (around late September 2023) \u2014 Dave said on 29 October, 2023 that he \"took this picture last month,\" snapping the Boston clock tower at sunset."
+  ]
+ },
+ {
+  "conv": "conv-50",
+  "category": 3,
+  "question": "Does Dave's shop employ a lot of people?",
+  "gold": "Yes",
+  "answer": "Not mentioned in the conversation.",
+  "score": 0.0,
+  "tokens": 4365,
+  "followups": 3,
+  "evidence_seen": true,
+  "tools_used": [
+   "SEARCH"
+  ],
+  "actions": [
+   "SEARCH Dave's shop employees staff hired",
+   "SEARCH Dave's shop team mechanics workers hired help",
+   "SEARCH Dave's shop how many people work there hired staff small business",
+   "ANSWER Not mentioned in the conversation."
+  ]
+ },
+ {
+  "conv": "conv-50",
+  "category": 3,
+  "question": "Which country do Calvin and Dave want to meet in?",
+  "gold": "United States",
+  "answer": "",
+  "score": 0.0,
+  "tokens": 2173,
+  "followups": 1,
+  "evidence_seen": true,
+  "tools_used": [
+   "SEARCH"
+  ],
+  "actions": [
+   "SEARCH (meet up in Japan visit)",
+   "ANSWER "
+  ]
+ },
+ {
+  "conv": "conv-50",
+  "category": 3,
+  "question": "Does Calvin love music tours?",
+  "gold": "yes",
+  "answer": "Yes \u2014 Calvin loves music tours; he says \"Concerts are what I live for,\" had \"an amazing experience touring with a well-known artist,\" and describes the tour as \"incredible! Performing and connecting with the crowd has been so energizing.\"",
+  "score": 0.05882352941176471,
+  "tokens": 1070,
+  "followups": 0,
+  "evidence_seen": false,
+  "tools_used": [],
+  "actions": [
+   "ANSWER Yes \u2014 Calvin loves music tours; he says \"Concerts are what I live for,\" had \"an amazing experience touring with a well-known artist,\" and describes the tour as \"incredible! Performing and connecting with the crowd has been so energizing.\""
+  ]
+ },
+ {
+  "conv": "conv-50",
+  "category": 3,
+  "question": "Does Calvin wish to become more popular?",
+  "gold": "Yes; he want's to grow his fanbase",
+  "answer": "Yes \u2014 Calvin says \"My plan for now is to expand my brand worldwide and grow my fanbase. I want my music to reach more people and make an impact.\"",
+  "score": 0.07142857142857142,
+  "tokens": 2153,
+  "followups": 1,
+  "evidence_seen": true,
+  "tools_used": [
+   "SEARCH"
+  ],
+  "actions": [
+   "SEARCH Calvin wants to be famous more fans popularity",
+   "ANSWER Yes \u2014 Calvin says \"My plan for now is to expand my brand worldwide and grow my fanbase. I want my music to reach more people and make an impact.\""
+  ]
+ },
+ {
+  "conv": "conv-50",
+  "category": 4,
+  "question": "What type of cars does Dave work on at his shop?",
+  "gold": "all kinds of cars, from regular maintenance to full restorations of classic cars",
+  "answer": "All kinds of cars \u2014 from regular maintenance to full restorations of classic cars (with a special passion for classic cars).",
+  "score": 0.787878787878788,
+  "tokens": 2139,
+  "followups": 1,
+  "evidence_seen": true,
+  "tools_used": [
+   "SEARCH"
+  ],
+  "actions": [
+   "SEARCH Dave classic cars shop work on answer",
+   "ANSWER All kinds of cars \u2014 from regular maintenance to full restorations of classic cars (with a special passion for classic cars)."
+  ]
+ },
+ {
+  "conv": "conv-50",
+  "category": 4,
+  "question": "What tools does Calvin use to boost his motivation for music?",
+  "gold": "Writing lyrics and notes",
+  "answer": "",
+  "score": 0.0,
+  "tokens": 1072,
+  "followups": 0,
+  "evidence_seen": true,
+  "tools_used": [],
+  "actions": [
+   "ANSWER "
+  ]
+ },
+ {
+  "conv": "conv-50",
+  "category": 4,
+  "question": "What gives Dave a sense of achievement and purpose?",
+  "gold": "Fixing up things",
+  "answer": "Fixing up things \u2014 transforming something that's not working into something that runs smoothly, like giving it a second chance.",
+  "score": 0.2727272727272727,
+  "tokens": 1079,
+  "followups": 0,
+  "evidence_seen": true,
+  "tools_used": [],
+  "actions": [
+   "ANSWER Fixing up things \u2014 transforming something that's not working into something that runs smoothly, like giving it a second chance."
+  ]
+ },
+ {
+  "conv": "conv-50",
+  "category": 4,
+  "question": "What did Calvin recently get that is a \"masterpiece on wheels\"?",
+  "gold": "Ferrari",
+  "answer": "a new Ferrari",
+  "score": 0.6666666666666666,
+  "tokens": 1077,
+  "followups": 0,
+  "evidence_seen": true,
+  "tools_used": [],
+  "actions": [
+   "ANSWER a new Ferrari"
+  ]
+ },
+ {
+  "conv": "conv-50",
+  "category": 5,
+  "question": "What kind of modifications has Calvin been working on in the car mod workshop?",
+  "gold": null,
+  "answer": "",
+  "score": 0.0,
+  "tokens": 2156,
+  "followups": 1,
+  "evidence_seen": true,
+  "tools_used": [
+   "SEARCH"
+  ],
+  "actions": [
+   "SEARCH Calvin car mod workshop project modifications",
+   "ANSWER "
+  ]
+ },
+ {
+  "conv": "conv-50",
+  "category": 5,
+  "question": "What design is featured on Dave's guitar?",
+  "gold": null,
+  "answer": "An octopus (a custom design by Calvin's Japanese artist friend, on a guitar with a shiny purple finish)",
+  "score": 0.0,
+  "tokens": 4349,
+  "followups": 3,
+  "evidence_seen": true,
+  "tools_used": [
+   "SEARCH"
+  ],
+  "actions": [
+   "SEARCH Calvin guitar design unique special",
+   "SEARCH Dave's guitar photo design band",
+   "SEARCH Calvin guitar what design on it flames picture</arg_value>",
+   "ANSWER An octopus (a custom design by Calvin's Japanese artist friend, on a guitar with a shiny purple finish)"
+  ]
+ },
+ {
+  "conv": "conv-50",
+  "category": 5,
+  "question": "Which horror movie did Dave mention as one of his favorites?",
+  "gold": null,
+  "answer": "Not mentioned in the conversation.",
+  "score": 1.0,
+  "tokens": 4389,
+  "followups": 3,
+  "evidence_seen": false,
+  "tools_used": [
+   "SEARCH"
+  ],
+  "actions": [
+   "SEARCH horror movie favorite Dave",
+   "SEARCH Dave favorite horror movie scary film",
+   "SEARCH Dave Halloween movie night watching film cinema",
+   "ANSWER Not mentioned in the conversation."
+  ]
+ },
+ {
+  "conv": "conv-50",
+  "category": 5,
+  "question": "Which part of Tokyo is described as Tokyo's Times Square by Dave?",
+  "gold": null,
+  "answer": "",
+  "score": 0.0,
+  "tokens": 3271,
+  "followups": 2,
+  "evidence_seen": true,
+  "tools_used": [
+   "SEARCH"
+  ],
+  "actions": [
+   "SEARCH Times Square Shibuya Crossing Dave",
+   "SEARCH Dave Shibuya Crossing Times Square",
+   "ANSWER "
+  ]
+ }
+]

@@ -1,5 +1,13 @@
 {
-  "tools": ["search"],
-  "settings": {"model": null, "budget": 1024, "steps": 3, "per_category": 4, "max_reply_tokens": 400},
+  "tools": [
+    "search"
+  ],
+  "settings": {
+    "model": "z-ai/glm-5.3-flash",
+    "budget": 1024,
+    "steps": 3,
+    "per_category": 4,
+    "max_reply_tokens": 400
+  },
   "note": "The baseline. The model is set by the first cycle, from chat.config.json."
 }
