@@ -35,17 +35,24 @@ compare only within the series.
    answer missed, or never found), add it to the queue, and test it.
 3. **Implement** each candidate as a tool in `selab/tools.py`, with model-free tests in `tests/`.
    `python3 -m pytest tests` must pass before any LLM call.
-4. **Run** on dev, two runs per configuration (`--record --note "<cycle>: <why>"`):
-   - the active set (a fresh control: the LLM endpoint drifts, so old runs are not the control);
-   - the active set plus each candidate;
-   - for a candidate meant to replace a tool, the active set with that swap;
-   - leave-one-out: the active set minus one tool, for one active tool per cycle, rotating through the
-     set, starting with the least used (`tool_use_rate` in the ledger).
+4. **Run** on dev, to keep cost down in two stages (`--record --note "<cycle>: <why>"`):
+   - **Screen**: one run per configuration on the full dev sample (never a smaller sample: 20 questions
+     give an interval of about ±0.10, which hides every real effect). Runs: a fresh control (the LLM
+     endpoint drifts, so old runs are not the control), the active set plus each candidate, the swap for
+     a candidate meant to replace a tool, and leave-one-out (the active set minus one tool, one active
+     tool per cycle, rotating through the set, starting with the least used by `tool_use_rate`).
+   - **Confirm**: a configuration whose screening diff is `>= +0.04`, or whose `|diff| < 0.01` with at
+     least 20% fewer tokens read, gets a second run and the same for the control; a leave-one-out with
+     `diff > -0.01` also gets a second run before a tool is dropped. Decide on the pooled runs.
+   - Cheap early drops: a candidate whose evidence-ever-shown falls by 0.10 or more against the control
+     and whose diff is negative is dropped after the screening run.
+   - Aim for about 4 runs per cycle.
 5. **Decide** with paired comparisons against the fresh control,
    `python3 -m selab.ledger compare <control runs> vs <variant runs>`:
    - **Add** a candidate if `diff >= +0.02` and the 95% interval's lower bound is above 0, or if
-     `|diff| < 0.01` and it cuts context tokens read by at least 20%. Then run the new set twice on
-     holdout against the active set; the change stands only if holdout's diff is also positive.
+     `|diff| < 0.01` and it cuts context tokens read by at least 20%. Then run the new set once on
+     holdout, and the active set once as its control; the change stands only if holdout's diff is also
+     positive. Holdout is for confirming an add only, never for routine control runs.
    - **Drop** an active tool if removing it costs nothing: leave-one-out `diff > -0.01` (simpler set
      wins ties), or if it was used on fewer than 5% of questions.
    - **Cap**: at most 6 active tools. To add a seventh, drop one first: the weakest leave-one-out.
