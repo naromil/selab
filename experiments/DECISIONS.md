@@ -27,7 +27,7 @@ One entry per cycle, newest last. The template is in PROTOCOL.md.
 - conclusion: `ls,read,write` becomes the provisional active set, on simplicity and a score gap well within the noise. No tool is ruled out: GREP, SEARCH and more steps all showed intervals that include no effect or a gain, except SEARCH, which looks worse here but on only 20 questions. Next: shorter answers, then a tighter build loop (see CANDIDATES.md).
 - notes:
   - The first two runs (20261105-021434-bash, 20261105-021716-ls+read+write, memories 20261105-020807-*) are invalid. Replies with no parsed call counted as DONE, so most sessions never reached the memory. Fixed in da2a8f9.
-  - Empty answers are explained: in the first `ls,read,write` run, all 5 empty answers came with 5 cut-off replies, because reasoning shares the reply limit. At 8000 tokens answering had none, in 4 valid runs with `ls,read,write` or `bash` memory.
+  - Empty answers are explained: in the first `ls,read,write` run, all 5 empty answers came with 5 cut-off replies, because reasoning shares the reply limit. At 8000 tokens there were no empty answers in the 5 valid runs, and 1 cut-off reply in all.
   - The build loop is wasteful: almost every session used all 8 steps and the agent rarely said DONE. Empty replies were 30 of 149 calls for `ls,read,write` and 12 of 151 for `bash`, and cut-offs were 32 and 13, even at 8000 tokens. In transcripts, a reply with no call is logged under `DONE`, so counting DONE there overstates real ones.
   - Some sessions have no file of their own (for `ls,read,write`: 15, 16, 18 and 9). One or two sessions per build changed nothing at all.
   - "Evidence ever shown" was 0 on every run, because notes reword turns. It does not work on agent-built memory and needs replacing.
