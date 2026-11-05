@@ -1,0 +1,30 @@
+{
+ "id": "20261105-021846-ls+read+write",
+ "date": "2026-11-05T02:18:46+00:00",
+ "commit": "da2a8f9",
+ "dirty": false,
+ "build_tools": [
+  "ls",
+  "read",
+  "write"
+ ],
+ "model": "z-ai/glm-5.3-flash",
+ "budget": 1024,
+ "build_steps": 8,
+ "build_reply_tokens": 8000,
+ "tokens": 436604,
+ "convs": {
+  "conv-26": {
+   "tokens_in": 405426,
+   "tokens_out": 31178,
+   "llm_calls": 149,
+   "empty_replies": 30,
+   "unparsed_replies": 5,
+   "cut_off_replies": 32,
+   "sessions_unchanged": 2,
+   "files": 18,
+   "subfolders": 2,
+   "bytes": 40157
+  }
+ }
+}

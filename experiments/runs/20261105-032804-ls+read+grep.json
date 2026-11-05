@@ -1,0 +1,450 @@
+[
+ {
+  "conv": "conv-26",
+  "category": 1,
+  "question": "What musical artists/bands has Melanie seen?",
+  "gold": "Summer Sounds, Matt Patterson",
+  "answer": "Matt Patterson \u2014 Melanie saw him in concert at her daughter's birthday celebration on 13 Aug 2023 (a talented artist with an amazing voice & songs).",
+  "score": 0.08,
+  "tokens": 2171,
+  "cut_off_replies": 0,
+  "unparsed_replies": 0,
+  "followups": 3,
+  "evidence_seen": false,
+  "tools_used": [
+   "READ"
+  ],
+  "actions": [
+   "READ /memory/index.md",
+   "READ /memory/people/melanie.md",
+   "READ /memory/index.md 40 55",
+   "ANSWER Matt Patterson \u2014 Melanie saw him in concert at her daughter's birthday celebration on 13 Aug 2023 (a talented artist with an amazing voice & songs)."
+  ]
+ },
+ {
+  "conv": "conv-26",
+  "category": 1,
+  "question": "What does Melanie do with her family on hikes?",
+  "gold": "Roast marshmallows, tell stories",
+  "answer": "On their family camping trip in the mountains, Melanie went on a hike with her family and got \"an amazing view from the top\" (session-04, ~week before 27 June 2023).",
+  "score": 0.0,
+  "tokens": 1880,
+  "cut_off_replies": 0,
+  "unparsed_replies": 0,
+  "followups": 3,
+  "evidence_seen": false,
+  "tools_used": [
+   "GREP",
+   "READ"
+  ],
+  "actions": [
+   "READ /memory/index.md",
+   "READ /memory/people/melanie.md",
+   "GREP \"hike\" /memory",
+   "ANSWER On their family camping trip in the mountains, Melanie went on a hike with her family and got \"an amazing view from the top\" (session-04, ~week before 27 June 2023)."
+  ]
+ },
+ {
+  "conv": "conv-26",
+  "category": 1,
+  "question": "What is Caroline's relationship status?",
+  "gold": "Single",
+  "answer": "Single parent via LGBTQ+-inclusive agency",
+  "score": 0.33333333333333337,
+  "tokens": 1122,
+  "cut_off_replies": 0,
+  "unparsed_replies": 0,
+  "followups": 2,
+  "evidence_seen": false,
+  "tools_used": [
+   "GREP",
+   "READ"
+  ],
+  "actions": [
+   "READ /memory/index.md",
+   "GREP relationship|partner|single|dating|boyfriend|girlfriend|married people/caroline.md",
+   "ANSWER Single parent via LGBTQ+-inclusive agency"
+  ]
+ },
+ {
+  "conv": "conv-26",
+  "category": 1,
+  "question": "What kind of art does Caroline make?",
+  "gold": "abstract art",
+  "answer": "Paintings \u2014 her art expresses her trans experience (e.g., the \"Embracing Identity\" painting about self-acceptance) and helps her process her transition; her paintings were featured in an August 2023 LGBTQ art show.",
+  "score": 0.1818181818181818,
+  "tokens": 2054,
+  "cut_off_replies": 0,
+  "unparsed_replies": 0,
+  "followups": 2,
+  "evidence_seen": false,
+  "tools_used": [
+   "READ"
+  ],
+  "actions": [
+   "READ /memory/index.md",
+   "READ /memory/people/caroline.md",
+   "ANSWER Paintings \u2014 her art expresses her trans experience (e.g., the \"Embracing Identity\" painting about self-acceptance) and helps her process her transition; her paintings were featured in an August 2023 LGBTQ art show."
+  ]
+ },
+ {
+  "conv": "conv-26",
+  "category": 2,
+  "question": "When did Melanie's friend adopt a child?",
+  "gold": 2022,
+  "answer": "Last year (2022) \u2014 in session 17 (13 Oct 2023), \"Melanie's buddy adopted last year \u2014 long process, but now super happy with their kid.\"",
+  "score": 0.07692307692307693,
+  "tokens": 2790,
+  "cut_off_replies": 0,
+  "unparsed_replies": 0,
+  "followups": 3,
+  "evidence_seen": false,
+  "tools_used": [
+   "GREP",
+   "READ"
+  ],
+  "actions": [
+   "READ /memory/index.md",
+   "GREP adopt",
+   "READ /memory/sessions/session-17.md",
+   "ANSWER Last year (2022) \u2014 in session 17 (13 Oct 2023), \"Melanie's buddy adopted last year \u2014 long process, but now super happy with their kid.\""
+  ]
+ },
+ {
+  "conv": "conv-26",
+  "category": 2,
+  "question": "How long has Melanie been practicing art?",
+  "gold": "Since 2016",
+  "answer": "Not mentioned in the conversation.",
+  "score": 0.0,
+  "tokens": 1852,
+  "cut_off_replies": 0,
+  "unparsed_replies": 0,
+  "followups": 3,
+  "evidence_seen": false,
+  "tools_used": [
+   "GREP",
+   "READ"
+  ],
+  "actions": [
+   "READ /memory/index.md",
+   "READ /memory/people/melanie.md",
+   "GREP \"painting for|years|since (childhood|she was|I was)|decade|started painting|how long\" /memory/sessions",
+   "ANSWER Not mentioned in the conversation."
+  ]
+ },
+ {
+  "conv": "conv-26",
+  "category": 2,
+  "question": "When did Caroline draw a self-portrait?",
+  "gold": "The week before 23 August 2023",
+  "answer": "Last week relative to session 13 (23 Aug 2023) \u2014 i.e., mid-August 2023 (\"made a self-portrait last week (powerful use of blue)\")",
+  "score": 0.23076923076923073,
+  "tokens": 1711,
+  "cut_off_replies": 0,
+  "unparsed_replies": 0,
+  "followups": 3,
+  "evidence_seen": false,
+  "tools_used": [
+   "GREP",
+   "READ"
+  ],
+  "actions": [
+   "READ /memory/index.md",
+   "GREP \"portrait\" /memory",
+   "READ /memory/sessions/session-13.md",
+   "ANSWER Last week relative to session 13 (23 Aug 2023) \u2014 i.e., mid-August 2023 (\"made a self-portrait last week (powerful use of blue)\")"
+  ]
+ },
+ {
+  "conv": "conv-26",
+  "category": 2,
+  "question": "When did Caroline join a mentorship program?",
+  "gold": "The weekend before 17 July 2023",
+  "answer": "17 July 2023 \u2014 Caroline joined an LGBTQ youth mentorship program (mentoring a trans teen).",
+  "score": 0.33333333333333337,
+  "tokens": 1129,
+  "cut_off_replies": 0,
+  "unparsed_replies": 0,
+  "followups": 2,
+  "evidence_seen": false,
+  "tools_used": [
+   "READ"
+  ],
+  "actions": [
+   "READ /memory/index.md",
+   "READ /memory/sessions/session-09.md",
+   "ANSWER 17 July 2023 \u2014 Caroline joined an LGBTQ youth mentorship program (mentoring a trans teen)."
+  ]
+ },
+ {
+  "conv": "conv-26",
+  "category": 3,
+  "question": "What would Caroline's political leaning likely be?",
+  "gold": "Liberal",
+  "answer": "Progressive/left-leaning \u2014 a trans woman from Sweden actively \"fighting for LGBTQ rights,\" \"equality & inclusivity,\" and \"positive change\" through activism, youth mentorship, and inclusive adoption advocacy.",
+  "score": 0.0,
+  "tokens": 2057,
+  "cut_off_replies": 0,
+  "unparsed_replies": 0,
+  "followups": 3,
+  "evidence_seen": false,
+  "tools_used": [
+   "GREP",
+   "READ"
+  ],
+  "actions": [
+   "READ /memory/index.md",
+   "GREP \"politic\" /memory/people/caroline.md",
+   "READ /memory/people/caroline.md",
+   "ANSWER Progressive/left-leaning \u2014 a trans woman from Sweden actively \"fighting for LGBTQ rights,\" \"equality & inclusivity,\" and \"positive change\" through activism, youth mentorship, and inclusive adoption advocacy."
+  ]
+ },
+ {
+  "conv": "conv-26",
+  "category": 3,
+  "question": "Would Melanie be more interested in going to a national park or a theme park?",
+  "gold": "National park; she likes the outdoors",
+  "answer": "National park \u2014 Melanie's interests are all outdoors/nature-based: her \"annual family camping trip = highlight of their summer,\" beach trips, \"nature painting with the kids,\" and the Perseid meteor shower memory; no theme park interest appears anywhere in the conversation.",
+  "score": 0.1081081081081081,
+  "tokens": 1744,
+  "cut_off_replies": 0,
+  "unparsed_replies": 0,
+  "followups": 3,
+  "evidence_seen": false,
+  "tools_used": [
+   "GREP",
+   "READ"
+  ],
+  "actions": [
+   "READ /memory/index.md",
+   "READ /memory/people/melanie.md",
+   "GREP park /memory",
+   "ANSWER National park \u2014 Melanie's interests are all outdoors/nature-based: her \"annual family camping trip = highlight of their summer,\" beach trips, \"nature painting with the kids,\" and the Perseid meteor shower memory; no theme park interest appears anywhere in the conversation."
+  ]
+ },
+ {
+  "conv": "conv-26",
+  "category": 3,
+  "question": "Would Melanie likely enjoy the song \"The Four Seasons\" by Vivaldi?",
+  "gold": "Yes; it's classical music",
+  "answer": "Likely yes \u2014 Melanie plays the violin as relaxing me-time (\"running, reading, or playing violin \u2014 refreshes her\"), so a famous violin work like Vivaldi's \"The Four Seasons\" would probably appeal to her.",
+  "score": 0.06451612903225806,
+  "tokens": 1740,
+  "cut_off_replies": 0,
+  "unparsed_replies": 0,
+  "followups": 3,
+  "evidence_seen": false,
+  "tools_used": [
+   "GREP",
+   "READ"
+  ],
+  "actions": [
+   "READ /memory/index.md",
+   "READ /memory/people/melanie.md",
+   "GREP \"violin|vivaldi|classical|concerto\" /memory/sessions",
+   "ANSWER Likely yes \u2014 Melanie plays the violin as relaxing me-time (\"running, reading, or playing violin \u2014 refreshes her\"), so a famous violin work like Vivaldi's \"The Four Seasons\" would probably appeal to her."
+  ]
+ },
+ {
+  "conv": "conv-26",
+  "category": 3,
+  "question": "Would Caroline pursue writing as a career option?",
+  "gold": "LIkely no; though she likes reading, she wants to be a counselor",
+  "answer": "Not mentioned in the conversation \u2014 Caroline's stated career goal is counseling (a counseling career, motivated by her own mental-health journey), with no mention of writing.",
+  "score": 0.07692307692307693,
+  "tokens": 1114,
+  "cut_off_replies": 0,
+  "unparsed_replies": 0,
+  "followups": 2,
+  "evidence_seen": false,
+  "tools_used": [
+   "GREP",
+   "READ"
+  ],
+  "actions": [
+   "READ /memory/index.md",
+   "GREP \"writ\" /memory",
+   "ANSWER Not mentioned in the conversation \u2014 Caroline's stated career goal is counseling (a counseling career, motivated by her own mental-health journey), with no mention of writing."
+  ]
+ },
+ {
+  "conv": "conv-26",
+  "category": 4,
+  "question": "How did Melanie's children handle the accident?",
+  "gold": "They were scared but resilient",
+  "answer": "Not mentioned in the conversation.",
+  "score": 0.0,
+  "tokens": 1117,
+  "cut_off_replies": 0,
+  "unparsed_replies": 0,
+  "followups": 3,
+  "evidence_seen": false,
+  "tools_used": [
+   "GREP",
+   "READ"
+  ],
+  "actions": [
+   "GREP accident /memory/index.md",
+   "READ /memory/index.md",
+   "GREP accident /memory/sessions",
+   "ANSWER Not mentioned in the conversation."
+  ]
+ },
+ {
+  "conv": "conv-26",
+  "category": 4,
+  "question": "What motivated Caroline to pursue counseling?",
+  "gold": "her own journey and the support she received, and how counseling improved her life",
+  "answer": "Her own mental-health journey \u2014 she struggled with her mental health in the past, and the support she received was really helpful, so she wants to help others on their journeys the way she was helped.",
+  "score": 0.3255813953488372,
+  "tokens": 1457,
+  "cut_off_replies": 0,
+  "unparsed_replies": 0,
+  "followups": 2,
+  "evidence_seen": false,
+  "tools_used": [
+   "READ"
+  ],
+  "actions": [
+   "READ /memory/index.md",
+   "READ /memory/sessions/session-07.md",
+   "ANSWER Her own mental-health journey \u2014 she struggled with her mental health in the past, and the support she received was really helpful, so she wants to help others on their journeys the way she was helped."
+  ]
+ },
+ {
+  "conv": "conv-26",
+  "category": 4,
+  "question": "What did Melanie and her family see during their camping trip last year?",
+  "gold": "Perseid meteor shower",
+  "answer": "the Perseid meteor shower",
+  "score": 1.0,
+  "tokens": 1158,
+  "cut_off_replies": 0,
+  "unparsed_replies": 0,
+  "followups": 2,
+  "evidence_seen": false,
+  "tools_used": [
+   "GREP",
+   "READ"
+  ],
+  "actions": [
+   "READ /memory/index.md",
+   "GREP meteor|Perseid sessions/session-10.md",
+   "ANSWER the Perseid meteor shower"
+  ]
+ },
+ {
+  "conv": "conv-26",
+  "category": 4,
+  "question": "What is Melanie's hand-painted bowl a reminder of?",
+  "gold": "art and self-expression",
+  "answer": "art and self-expression \u2014 though the hand-painted bowl is actually Caroline's treasured item (a friend made it for her 18th birthday), not Melanie's; Melanie's bowls were pottery-class pieces (black-and-white, colorful) with no \"reminder\" mentioned.",
+  "score": 0.11764705882352941,
+  "tokens": 1407,
+  "cut_off_replies": 0,
+  "unparsed_replies": 0,
+  "followups": 2,
+  "evidence_seen": false,
+  "tools_used": [
+   "GREP",
+   "READ"
+  ],
+  "actions": [
+   "READ /memory/index.md",
+   "GREP \"bowl\" /memory",
+   "ANSWER art and self-expression \u2014 though the hand-painted bowl is actually Caroline's treasured item (a friend made it for her 18th birthday), not Melanie's; Melanie's bowls were pottery-class pieces (black-and-white, colorful) with no \"reminder\" mentioned."
+  ]
+ },
+ {
+  "conv": "conv-26",
+  "category": 5,
+  "question": "What happened to Caroline's son on their road trip?",
+  "gold": null,
+  "answer": "Not mentioned in the conversation.",
+  "score": 1.0,
+  "tokens": 1114,
+  "cut_off_replies": 0,
+  "unparsed_replies": 0,
+  "followups": 2,
+  "evidence_seen": false,
+  "tools_used": [
+   "GREP",
+   "READ"
+  ],
+  "actions": [
+   "READ /memory/index.md",
+   "GREP \"road trip|\\bson\\b\"",
+   "ANSWER Not mentioned in the conversation."
+  ]
+ },
+ {
+  "conv": "conv-26",
+  "category": 5,
+  "question": "What are the new shoes that Caroline got used for?",
+  "gold": null,
+  "answer": "Running \u2014 the new purple running shoes (Melanie's, not Caroline's) were used for running longer distances to de-stress and clear her mind, which she said was great for her mental health.",
+  "score": 0.0,
+  "tokens": 1566,
+  "cut_off_replies": 0,
+  "unparsed_replies": 0,
+  "followups": 3,
+  "evidence_seen": false,
+  "tools_used": [
+   "GREP",
+   "READ"
+  ],
+  "actions": [
+   "READ /memory/index.md",
+   "GREP shoes /memory",
+   "READ /memory/sessions/session-07.md",
+   "ANSWER Running \u2014 the new purple running shoes (Melanie's, not Caroline's) were used for running longer distances to de-stress and clear her mind, which she said was great for her mental health."
+  ]
+ },
+ {
+  "conv": "conv-26",
+  "category": 5,
+  "question": "Who is Caroline a fan of in terms of modern music?",
+  "gold": null,
+  "answer": "Sara Bareilles \u2014 her song \"Brave\" is Caroline's most meaningful song",
+  "score": 0.0,
+  "tokens": 1227,
+  "cut_off_replies": 0,
+  "unparsed_replies": 0,
+  "followups": 3,
+  "evidence_seen": false,
+  "tools_used": [
+   "GREP",
+   "READ"
+  ],
+  "actions": [
+   "READ /memory/index.md",
+   "GREP fan|music|artist|singer|band|piano people/caroline.md",
+   "READ people/caroline.md 9 12",
+   "ANSWER Sara Bareilles \u2014 her song \"Brave\" is Caroline's most meaningful song"
+  ]
+ },
+ {
+  "conv": "conv-26",
+  "category": 5,
+  "question": "What did Caroline do after the road trip to relax?",
+  "gold": null,
+  "answer": "Not mentioned in the conversation.",
+  "score": 1.0,
+  "tokens": 2089,
+  "cut_off_replies": 0,
+  "unparsed_replies": 0,
+  "followups": 3,
+  "evidence_seen": false,
+  "tools_used": [
+   "GREP",
+   "READ"
+  ],
+  "actions": [
+   "READ /memory/index.md",
+   "GREP \"road\"",
+   "GREP \"trip\"",
+   "ANSWER Not mentioned in the conversation."
+  ]
+ }
+]

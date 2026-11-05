@@ -1,0 +1,423 @@
+[
+ {
+  "conv": "conv-26",
+  "category": 1,
+  "question": "What musical artists/bands has Melanie seen?",
+  "gold": "Summer Sounds, Matt Patterson",
+  "answer": "Matt Patterson (at her daughter's birthday concert, 13 Aug 2023)",
+  "score": 0.22222222222222224,
+  "tokens": 2847,
+  "cut_off_replies": 0,
+  "unparsed_replies": 0,
+  "followups": 3,
+  "evidence_seen": false,
+  "tools_used": [
+   "READ",
+   "SEARCH"
+  ],
+  "actions": [
+   "SEARCH concert live music band Melanie attended",
+   "READ people/melanie.md",
+   "READ people/caroline.md 9 20",
+   "ANSWER Matt Patterson (at her daughter's birthday concert, 13 Aug 2023)"
+  ]
+ },
+ {
+  "conv": "conv-26",
+  "category": 1,
+  "question": "What does Melanie do with her family on hikes?",
+  "gold": "Roast marshmallows, tell stories",
+  "answer": "Hiking in the mountains and exploring forests \u2014 it connects them with nature and each other, and is some of her favorite memories (e.g., a hike with an amazing view from the top during their mountain camping trip).",
+  "score": 0.0,
+  "tokens": 1555,
+  "cut_off_replies": 0,
+  "unparsed_replies": 0,
+  "followups": 2,
+  "evidence_seen": false,
+  "tools_used": [
+   "READ"
+  ],
+  "actions": [
+   "READ sessions/session-08.md 27 45",
+   "READ people/melanie.md 19 36",
+   "ANSWER Hiking in the mountains and exploring forests \u2014 it connects them with nature and each other, and is some of her favorite memories (e.g., a hike with an amazing view from the top during their mountain camping trip)."
+  ]
+ },
+ {
+  "conv": "conv-26",
+  "category": 1,
+  "question": "What is Caroline's relationship status?",
+  "gold": "Single",
+  "answer": "Single \u2014 she's a single parent pursuing adoption via an LGBTQ+-inclusive agency (\"Single parent via LGBTQ+-inclusive agency\").",
+  "score": 0.125,
+  "tokens": 3024,
+  "cut_off_replies": 0,
+  "unparsed_replies": 0,
+  "followups": 2,
+  "evidence_seen": false,
+  "tools_used": [
+   "READ",
+   "SEARCH"
+  ],
+  "actions": [
+   "READ people/caroline.md",
+   "SEARCH Caroline single partner relationship status dating",
+   "ANSWER Single \u2014 she's a single parent pursuing adoption via an LGBTQ+-inclusive agency (\"Single parent via LGBTQ+-inclusive agency\")."
+  ]
+ },
+ {
+  "conv": "conv-26",
+  "category": 1,
+  "question": "What kind of art does Caroline make?",
+  "gold": "abstract art",
+  "answer": "Paintings \u2014 Caroline's art expresses her trans experience (telling her story, helping people understand the trans community, advocating for LGBTQ+ acceptance); she has also recently been trying abstract art.",
+  "score": 0.2857142857142857,
+  "tokens": 1031,
+  "cut_off_replies": 0,
+  "unparsed_replies": 0,
+  "followups": 0,
+  "evidence_seen": false,
+  "tools_used": [],
+  "actions": [
+   "ANSWER Paintings \u2014 Caroline's art expresses her trans experience (telling her story, helping people understand the trans community, advocating for LGBTQ+ acceptance); she has also recently been trying abstract art."
+  ]
+ },
+ {
+  "conv": "conv-26",
+  "category": 2,
+  "question": "When did Melanie's friend adopt a child?",
+  "gold": 2022,
+  "answer": "Last year \u2014 i.e., 2022 (session 17, dated 13 October 2023, says \"Melanie's buddy adopted last year \u2014 long process, but now super happy with their kid\")",
+  "score": 0.07142857142857142,
+  "tokens": 1693,
+  "cut_off_replies": 0,
+  "unparsed_replies": 0,
+  "followups": 1,
+  "evidence_seen": false,
+  "tools_used": [
+   "READ"
+  ],
+  "actions": [
+   "READ sessions/session-17.md",
+   "ANSWER Last year \u2014 i.e., 2022 (session 17, dated 13 October 2023, says \"Melanie's buddy adopted last year \u2014 long process, but now super happy with their kid\")"
+  ]
+ },
+ {
+  "conv": "conv-26",
+  "category": 2,
+  "question": "How long has Melanie been practicing art?",
+  "gold": "Since 2016",
+  "answer": "Not mentioned in the conversation \u2014 no duration is given for her painting; the closest details are that she painted a lake sunrise last year (~2022) and started her pottery class on 2 July 2023.",
+  "score": 0.0,
+  "tokens": 3708,
+  "cut_off_replies": 0,
+  "unparsed_replies": 0,
+  "followups": 3,
+  "evidence_seen": false,
+  "tools_used": [
+   "READ",
+   "SEARCH"
+  ],
+  "actions": [
+   "SEARCH how long painting years since started art",
+   "READ people/melanie.md",
+   "SEARCH how long has she been painting started as a child years ago",
+   "ANSWER Not mentioned in the conversation \u2014 no duration is given for her painting; the closest details are that she painted a lake sunrise last year (~2022) and started her pottery class on 2 July 2023."
+  ]
+ },
+ {
+  "conv": "conv-26",
+  "category": 2,
+  "question": "When did Caroline draw a self-portrait?",
+  "gold": "The week before 23 August 2023",
+  "answer": "Mid-August 2023 \u2014 she \"made a self-portrait last week\" as of the 23 Aug 2023 session (i.e., around 16 Aug 2023).",
+  "score": 0.25,
+  "tokens": 1249,
+  "cut_off_replies": 0,
+  "unparsed_replies": 0,
+  "followups": 1,
+  "evidence_seen": false,
+  "tools_used": [
+   "READ"
+  ],
+  "actions": [
+   "READ sessions/session-13.md 1 10",
+   "ANSWER Mid-August 2023 \u2014 she \"made a self-portrait last week\" as of the 23 Aug 2023 session (i.e., around 16 Aug 2023)."
+  ]
+ },
+ {
+  "conv": "conv-26",
+  "category": 2,
+  "question": "When did Caroline join a mentorship program?",
+  "gold": "The weekend before 17 July 2023",
+  "answer": "~17 July 2023 \u2014 Caroline joined a mentorship program for LGBTQ youth (mentoring a trans teen).",
+  "score": 0.3157894736842105,
+  "tokens": 1045,
+  "cut_off_replies": 0,
+  "unparsed_replies": 0,
+  "followups": 0,
+  "evidence_seen": false,
+  "tools_used": [],
+  "actions": [
+   "ANSWER ~17 July 2023 \u2014 Caroline joined a mentorship program for LGBTQ youth (mentoring a trans teen)."
+  ]
+ },
+ {
+  "conv": "conv-26",
+  "category": 3,
+  "question": "What would Caroline's political leaning likely be?",
+  "gold": "Liberal",
+  "answer": "Likely progressive/left-leaning \u2014 the conversation never states a party, but Caroline is a trans woman and LGBTQ activist who fights for \"equality & inclusivity\" and \"LGBTQ rights,\" is invested in \"positive change\" (\"change is possible\"), and was upset by an encounter with \"religious conservatives.\"",
+  "score": 0.0,
+  "tokens": 3116,
+  "cut_off_replies": 0,
+  "unparsed_replies": 0,
+  "followups": 2,
+  "evidence_seen": false,
+  "tools_used": [
+   "SEARCH"
+  ],
+  "actions": [
+   "SEARCH political views leaning progressive left-wing",
+   "SEARCH politics party vote election liberal progressive",
+   "ANSWER Likely progressive/left-leaning \u2014 the conversation never states a party, but Caroline is a trans woman and LGBTQ activist who fights for \"equality & inclusivity\" and \"LGBTQ rights,\" is invested in \"positive change\" (\"change is possible\"), and was upset by an encounter with \"religious conservatives.\""
+  ]
+ },
+ {
+  "conv": "conv-26",
+  "category": 3,
+  "question": "Would Melanie be more interested in going to a national park or a theme park?",
+  "gold": "National park; she likes the outdoors",
+  "answer": "A national park \u2014 Melanie's favorite family activities are \"hiking in the mountains and exploring forests \u2014 connects them with nature and each other,\" and the planned two-person summer trip was framed as a chance to \"explore nature\"; nothing in the memory mentions theme parks.",
+  "score": 0.10256410256410257,
+  "tokens": 1629,
+  "cut_off_replies": 0,
+  "unparsed_replies": 0,
+  "followups": 1,
+  "evidence_seen": false,
+  "tools_used": [
+   "READ"
+  ],
+  "actions": [
+   "READ people/melanie.md",
+   "ANSWER A national park \u2014 Melanie's favorite family activities are \"hiking in the mountains and exploring forests \u2014 connects them with nature and each other,\" and the planned two-person summer trip was framed as a chance to \"explore nature\"; nothing in the memory mentions theme parks."
+  ]
+ },
+ {
+  "conv": "conv-26",
+  "category": 3,
+  "question": "Would Melanie likely enjoy the song \"The Four Seasons\" by Vivaldi?",
+  "gold": "Yes; it's classical music",
+  "answer": "Yes, likely \u2014 violin is one of Melanie's hobbies (she plays violin as refreshing me-time), so classical violin music like \"The Four Seasons\" would probably appeal to her.",
+  "score": 0.07142857142857142,
+  "tokens": 3715,
+  "cut_off_replies": 0,
+  "unparsed_replies": 0,
+  "followups": 3,
+  "evidence_seen": false,
+  "tools_used": [
+   "READ",
+   "SEARCH"
+  ],
+  "actions": [
+   "READ people/melanie.md",
+   "SEARCH violin",
+   "SEARCH classical music concert violin relax",
+   "ANSWER Yes, likely \u2014 violin is one of Melanie's hobbies (she plays violin as refreshing me-time), so classical violin music like \"The Four Seasons\" would probably appeal to her."
+  ]
+ },
+ {
+  "conv": "conv-26",
+  "category": 3,
+  "question": "Would Caroline pursue writing as a career option?",
+  "gold": "LIkely no; though she likes reading, she wants to be a counselor",
+  "answer": "Not mentioned in the conversation. Caroline's career goal is consistently counseling/mental health \u2014 she wants to help trans people with self-acceptance, motivated by her own past struggles and the support she received. While she shares her story through school talks, art, and advocacy (and attended a transgender poetry reading), there is no mention of her pursuing writing as a career.",
+  "score": 0.03636363636363636,
+  "tokens": 4062,
+  "cut_off_replies": 0,
+  "unparsed_replies": 0,
+  "followups": 3,
+  "evidence_seen": false,
+  "tools_used": [
+   "READ",
+   "SEARCH"
+  ],
+  "actions": [
+   "READ people/caroline.md",
+   "SEARCH writing as a career, author, journaling, poetry writing",
+   "SEARCH writing, journal, blog, poet, write a book, storytelling career",
+   "ANSWER Not mentioned in the conversation. Caroline's career goal is consistently counseling/mental health \u2014 she wants to help trans people with self-acceptance, motivated by her own past struggles and the support she received. While she shares her story through school talks, art, and advocacy (and attended a transgender poetry reading), there is no mention of her pursuing writing as a career."
+  ]
+ },
+ {
+  "conv": "conv-26",
+  "category": 4,
+  "question": "How did Melanie's children handle the accident?",
+  "gold": "They were scared but resilient",
+  "answer": "Not mentioned in the conversation. The memory only notes that Melanie got hurt in Sept 2023 and had to take a break from pottery (she's doing ok now, keeping busy with reading and painting) \u2014 there's no record of how her children handled the accident.",
+  "score": 0.0,
+  "tokens": 3184,
+  "cut_off_replies": 0,
+  "unparsed_replies": 0,
+  "followups": 3,
+  "evidence_seen": false,
+  "tools_used": [
+   "READ",
+   "SEARCH"
+  ],
+  "actions": [
+   "READ sessions/session-17.md",
+   "SEARCH Melanie accident injury children reaction how kids handled it",
+   "READ sessions/session-19.md",
+   "ANSWER Not mentioned in the conversation. The memory only notes that Melanie got hurt in Sept 2023 and had to take a break from pottery (she's doing ok now, keeping busy with reading and painting) \u2014 there's no record of how her children handled the accident."
+  ]
+ },
+ {
+  "conv": "conv-26",
+  "category": 4,
+  "question": "What motivated Caroline to pursue counseling?",
+  "gold": "her own journey and the support she received, and how counseling improved her life",
+  "answer": "Her own past struggles with mental health and the support she received \u2014 counseling and support groups improved her life, so she wants to help others on their journeys the way she was helped (and create a safe, inviting place for people to grow, especially trans people seeking self-acceptance).",
+  "score": 0.3703703703703703,
+  "tokens": 3023,
+  "cut_off_replies": 0,
+  "unparsed_replies": 0,
+  "followups": 2,
+  "evidence_seen": false,
+  "tools_used": [
+   "READ",
+   "SEARCH"
+  ],
+  "actions": [
+   "READ people/caroline.md 1 50",
+   "SEARCH counseling career motivated by her own past struggles and the support she received",
+   "ANSWER Her own past struggles with mental health and the support she received \u2014 counseling and support groups improved her life, so she wants to help others on their journeys the way she was helped (and create a safe, inviting place for people to grow, especially trans people seeking self-acceptance)."
+  ]
+ },
+ {
+  "conv": "conv-26",
+  "category": 4,
+  "question": "What did Melanie and her family see during their camping trip last year?",
+  "gold": "Perseid meteor shower",
+  "answer": "The Perseid meteor shower \u2014 a clear, star-filled sky with streaks of light; everyone made wishes and felt \"at one with the universe.\"",
+  "score": 0.2727272727272727,
+  "tokens": 2079,
+  "cut_off_replies": 0,
+  "unparsed_replies": 0,
+  "followups": 1,
+  "evidence_seen": false,
+  "tools_used": [
+   "SEARCH"
+  ],
+  "actions": [
+   "SEARCH camping trip saw shooting stars wildlife deer mountains",
+   "ANSWER The Perseid meteor shower \u2014 a clear, star-filled sky with streaks of light; everyone made wishes and felt \"at one with the universe.\""
+  ]
+ },
+ {
+  "conv": "conv-26",
+  "category": 4,
+  "question": "What is Melanie's hand-painted bowl a reminder of?",
+  "gold": "art and self-expression",
+  "answer": "Art and self-expression (note: the hand-painted bowl is actually Caroline's \u2014 a friend made it for her 18th birthday ten years ago; it reminds her of art and self-expression)",
+  "score": 0.14814814814814814,
+  "tokens": 1609,
+  "cut_off_replies": 0,
+  "unparsed_replies": 0,
+  "followups": 2,
+  "evidence_seen": false,
+  "tools_used": [
+   "READ"
+  ],
+  "actions": [
+   "READ sessions/session-04.md",
+   "READ people/caroline.md 1 20",
+   "ANSWER Art and self-expression (note: the hand-painted bowl is actually Caroline's \u2014 a friend made it for her 18th birthday ten years ago; it reminds her of art and self-expression)"
+  ]
+ },
+ {
+  "conv": "conv-26",
+  "category": 5,
+  "question": "What happened to Caroline's son on their road trip?",
+  "gold": null,
+  "answer": "Not mentioned in the conversation. Caroline does not have a son \u2014 as of the last recorded session (22 Oct 2023) she had just passed her adoption agency interviews and was still working toward becoming a mom (\"next steps (home study/placement) not yet discussed\"). The trips in the memory are Melanie's family camping/beach trips with her own kids and a planned two-person summer outing between Caroline and Melanie; no road trip involving Caroline's son appears anywhere.",
+  "score": 1.0,
+  "tokens": 3178,
+  "cut_off_replies": 0,
+  "unparsed_replies": 0,
+  "followups": 3,
+  "evidence_seen": false,
+  "tools_used": [
+   "READ",
+   "SEARCH"
+  ],
+  "actions": [
+   "SEARCH road trip son",
+   "READ sessions/session-19.md",
+   "READ sessions/session-17.md",
+   "ANSWER Not mentioned in the conversation. Caroline does not have a son \u2014 as of the last recorded session (22 Oct 2023) she had just passed her adoption agency interviews and was still working toward becoming a mom (\"next steps (home study/placement) not yet discussed\"). The trips in the memory are Melanie's family camping/beach trips with her own kids and a planned two-person summer outing between Caroline and Melanie; no road trip involving Caroline's son appears anywhere."
+  ]
+ },
+ {
+  "conv": "conv-26",
+  "category": 5,
+  "question": "What are the new shoes that Caroline got used for?",
+  "gold": null,
+  "answer": "Running \u2014 she's been running longer distances to de-stress and clear her mind, which has been great for her mental health (new purple running shoes).",
+  "score": 0.0,
+  "tokens": 1043,
+  "cut_off_replies": 0,
+  "unparsed_replies": 0,
+  "followups": 0,
+  "evidence_seen": false,
+  "tools_used": [],
+  "actions": [
+   "ANSWER Running \u2014 she's been running longer distances to de-stress and clear her mind, which has been great for her mental health (new purple running shoes)."
+  ]
+ },
+ {
+  "conv": "conv-26",
+  "category": 5,
+  "question": "Who is Caroline a fan of in terms of modern music?",
+  "gold": null,
+  "answer": "Sara Bareilles \u2014 her most meaningful song is \"Brave\" (Sara Bareilles)",
+  "score": 0.0,
+  "tokens": 4062,
+  "cut_off_replies": 0,
+  "unparsed_replies": 0,
+  "followups": 3,
+  "evidence_seen": false,
+  "tools_used": [
+   "READ",
+   "SEARCH"
+  ],
+  "actions": [
+   "READ people/caroline.md 1 60",
+   "SEARCH Caroline fan of modern music artist singer",
+   "SEARCH Caroline favorite artist band musician fan modern music likes listening to",
+   "ANSWER Sara Bareilles \u2014 her most meaningful song is \"Brave\" (Sara Bareilles)"
+  ]
+ },
+ {
+  "conv": "conv-26",
+  "category": 5,
+  "question": "What did Caroline do after the road trip to relax?",
+  "gold": null,
+  "answer": "She relaxed by painting \u2014 a sunset painting inspired by her beach visit (~18 Aug), which she found calming and peaceful (\"had to capture that feeling\"; Melanie felt \"taken to the moment, so peaceful\").",
+  "score": 0.0,
+  "tokens": 4160,
+  "cut_off_replies": 0,
+  "unparsed_replies": 0,
+  "followups": 3,
+  "evidence_seen": false,
+  "tools_used": [
+   "SEARCH"
+  ],
+  "actions": [
+   "SEARCH road trip after relaxing",
+   "SEARCH road trip Caroline relax after",
+   "SEARCH road trip",
+   "ANSWER She relaxed by painting \u2014 a sunset painting inspired by her beach visit (~18 Aug), which she found calming and peaceful (\"had to capture that feeling\"; Melanie felt \"taken to the moment, so peaceful\")."
+  ]
+ }
+]

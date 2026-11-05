@@ -12,3 +12,11 @@
 {"date": "2026-11-05", "questions": 20, "note": "cycle 2: build with BASH"}
 {"date": "2026-11-05", "build_tokens": 85092, "memory": "20261105-020807-ls+read+write"}
 {"date": "2026-11-05", "questions": 20, "note": "cycle 2: build with whole-file WRITE"}
+{"date": "2026-11-05", "build_tokens": 489626, "memory": "20261105-021846-bash"}
+{"date": "2026-11-05", "questions": 20, "note": "cycle 2 rerun: build with BASH"}
+{"date": "2026-11-05", "build_tokens": 436604, "memory": "20261105-021846-ls+read+write"}
+{"date": "2026-11-05", "questions": 20, "note": "cycle 2 rerun: build with whole-file WRITE"}
+{"date": "2026-11-05", "questions": 20, "note": "cycle 2: add GREP when answering"}
+{"date": "2026-11-05", "questions": 20, "note": "cycle 2: add SEARCH when answering"}
+{"date": "2026-11-05", "questions": 20, "note": "cycle 2: more steps when answering"}
+{"date": "2026-11-05", "questions": 20, "note": "cycle 2: add SEARCH when answering (rerun; first attempt was terminated)"}
