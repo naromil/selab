@@ -12,6 +12,7 @@ import numpy as np
 
 from selab import build, ledger, locomo
 from selab.agent import answer_tools, run_episode
+from selab.llm import Reply
 from selab.locomo import Conversation, export_memory
 from selab.replies import parse_action
 from selab.tools import TOOLS, memory_lines, resolve, tool_set_name
@@ -200,6 +201,12 @@ class BuildTest(TempExperiments):
         manifest, _llm = self.build("", "not a call")
         self.assertEqual(manifest["convs"]["c"]["empty_replies"], 1)
         self.assertEqual(manifest["convs"]["c"]["unparsed_replies"], 1)
+
+    def test_cut_off_replies_are_counted(self):
+        cut = Reply("WRITE a.txt\nthe start of a lo")
+        cut.finish_reason = "length"
+        manifest, _llm = self.build(cut, "DONE", "DONE")
+        self.assertEqual(manifest["convs"]["c"]["cut_off_replies"], 1)
 
     def test_steps_limit_each_session(self):
         manifest, _llm = self.build("WRITE a\n1", "WRITE b\n2", steps=1)

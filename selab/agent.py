@@ -110,6 +110,7 @@ def _episode(conv: Conversation, qa: dict, ctx: dict, tools: list[Tool], box: Sa
     observe(*initial(tools, env))
     tool_lines = "\n".join(f"  {t.usage}: {t.description}" for t in tools)
     answer = ""
+    cut_off = 0
     for left in range(steps, -1, -1):
         reply = llm.complete(
             PROMPT.format(
@@ -119,8 +120,9 @@ def _episode(conv: Conversation, qa: dict, ctx: dict, tools: list[Tool], box: Sa
                 left=left,
                 or_tool=f" ({', '.join(t.name for t in tools)})" if left else " (none left: answer now)",
             ),
-            max_tokens=ctx.get("max_reply_tokens", 400),
+            max_tokens=ctx.get("max_reply_tokens", 2000),
         )
+        cut_off += getattr(reply, "finish_reason", None) == "length"
         verb, arg, _ = parse_action(reply, tools)
         ep.actions.append(f"{verb} {arg}")
         if verb == "ANSWER" or left == 0:
@@ -138,6 +140,7 @@ def _episode(conv: Conversation, qa: dict, ctx: dict, tools: list[Tool], box: Sa
         "answer": answer,
         "score": score_generation(qa, answer)["score"],
         "tokens": ep.tokens,
+        "cut_off_replies": cut_off,
         "followups": len(ep.actions) - 1,
         "evidence_seen": bool(gold & ep.shown) if gold else None,
         "tools_used": sorted({a.split(" ", 1)[0] for a in ep.actions[:-1]} - {"ANSWER"}),
@@ -179,7 +182,7 @@ def main() -> None:
     ap.add_argument("--steps", type=int, default=3, help="max follow-up tool calls")
     ap.add_argument("--tools", default="search", help=f"comma-separated tool set from: {','.join(TOOLS)}")
     ap.add_argument("--seed", type=int, default=0, help="question sample; keep it fixed to compare runs")
-    ap.add_argument("--max-reply-tokens", type=int, default=400)
+    ap.add_argument("--max-reply-tokens", type=int, default=2000, help="reasoning counts against this")
     ap.add_argument("--memory", help="reuse this built memory (see experiments/memories/) instead of building")
     ap.add_argument("--build-tools", help="tools for the build, if not the same as --tools")
     ap.add_argument("--build-steps", type=int, default=5, help="max tool calls per session while building")

@@ -6,3 +6,5 @@
 {"date": "2026-11-04", "questions": 196, "note": "cycle 1: candidate grep+read+write on dev (run 2)"}
 {"date": "2026-11-04", "questions": 196, "note": "cycle 1: control on holdout (run 1)"}
 {"date": "2026-11-04", "questions": 196, "note": "cycle 1: control on holdout (run 2)"}
+{"date": "2026-11-05", "questions": 5, "note": "cycle 2: diagnosing empty answers (raw replies)"}
+{"date": "2026-11-05", "questions": 5, "note": "cycle 2: diagnosing empty answers (same 5 questions at a higher limit)"}

@@ -11,6 +11,12 @@ import urllib.request
 from pathlib import Path
 
 
+class Reply(str):
+    """A model's reply text, which also says why it ended: "length" means it hit the token limit."""
+
+    finish_reason: str | None = None
+
+
 class Llm:
     def __init__(self, base_url: str, model: str, api_key: str | None = None, timeout: float = 120):
         self.url = base_url.rstrip("/") + "/chat/completions"
@@ -24,7 +30,7 @@ class Llm:
         chat = json.loads(Path(path).read_text())["chat"]
         return Llm(chat["base_url"], chat["model"], chat.get("api_key"), chat.get("timeout_s", 120))
 
-    def complete(self, prompt: str, max_tokens: int = 400, retries: int = 3) -> str:
+    def complete(self, prompt: str, max_tokens: int = 2000, retries: int = 3) -> Reply:
         body = json.dumps(
             {
                 "model": self.model,
@@ -40,8 +46,10 @@ class Llm:
             try:
                 req = urllib.request.Request(self.url, body, headers)
                 with urllib.request.urlopen(req, timeout=self.timeout) as resp:
-                    content = json.load(resp)["choices"][0]["message"].get("content")
-                    return (content or "").strip()
+                    choice = json.load(resp)["choices"][0]
+                    reply = Reply((choice["message"].get("content") or "").strip())
+                    reply.finish_reason = choice.get("finish_reason")
+                    return reply
             except (urllib.error.URLError, TimeoutError) as e:
                 transient = not isinstance(e, urllib.error.HTTPError) or e.code in (429, 500, 502, 503, 504)
                 if not transient or attempt == retries - 1:

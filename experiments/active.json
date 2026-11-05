@@ -4,7 +4,7 @@
     "model": "z-ai/glm-5.3-flash",
     "budget": 1024,
     "steps": 3,
-    "max_reply_tokens": 400,
+    "max_reply_tokens": 2000,
     "build_steps": 5,
     "build_reply_tokens": 2000
   },

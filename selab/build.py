@@ -62,7 +62,7 @@ def can_build(tools: list[Tool]) -> bool:
 
 def build_conversation(conv: Conversation, memory_dir: Path, llm, embedder, settings: BuildSettings) -> tuple[dict, list]:
     """Build one conversation's memory in memory_dir. Returns its token stats and transcript."""
-    stats = {"tokens_in": 0, "tokens_out": 0, "llm_calls": 0, "empty_replies": 0, "unparsed_replies": 0}
+    stats = {"tokens_in": 0, "tokens_out": 0, "llm_calls": 0, "empty_replies": 0, "unparsed_replies": 0, "cut_off_replies": 0}
     transcript = []
     by_name = {t.name: t for t in settings.tools}
     tool_lines = "\n".join(f"  {t.usage}: {t.description}" for t in settings.tools)
@@ -87,6 +87,8 @@ def build_conversation(conv: Conversation, memory_dir: Path, llm, embedder, sett
                 stats["llm_calls"] += 1
                 stats["tokens_in"] += estimate_tokens(prompt)
                 stats["tokens_out"] += estimate_tokens(reply)
+                # A cut-off WRITE still saves, so its file ends early: the count shows it happened.
+                stats["cut_off_replies"] += getattr(reply, "finish_reason", None) == "length"
                 verb, arg, parsed = parse_action(reply, settings.tools, final="DONE")
                 actions.append(f"{verb} {arg}")
                 if not reply:
