@@ -30,7 +30,7 @@ class Llm:
         chat = json.loads(Path(path).read_text())["chat"]
         return Llm(chat["base_url"], chat["model"], chat.get("api_key"), chat.get("timeout_s", 120))
 
-    def complete(self, prompt: str, max_tokens: int = 2000, retries: int = 3) -> Reply:
+    def complete(self, prompt: str, max_tokens: int = 8000, retries: int = 3) -> Reply:
         body = json.dumps(
             {
                 "model": self.model,

@@ -44,8 +44,11 @@ New session ({number} of {total}):
 
 {history}
 
-You have {left} tool call(s) left for this session. Reply with exactly one tool call, or DONE when this
-session is handled."""
+You have {left} tool call(s) left for this session. Reply with exactly one tool call, as plain text
+starting with the tool's name, or DONE when this session is handled. Only DONE ends the session."""
+
+
+NO_CALL = "It had no tool call, so nothing happened. Reply with one tool call as plain text, or DONE."
 
 
 @dataclass(frozen=True)
@@ -62,7 +65,7 @@ def can_build(tools: list[Tool]) -> bool:
 
 def build_conversation(conv: Conversation, memory_dir: Path, llm, embedder, settings: BuildSettings) -> tuple[dict, list]:
     """Build one conversation's memory in memory_dir. Returns its token stats and transcript."""
-    stats = {"tokens_in": 0, "tokens_out": 0, "llm_calls": 0, "empty_replies": 0, "unparsed_replies": 0, "cut_off_replies": 0}
+    stats = {"tokens_in": 0, "tokens_out": 0, "llm_calls": 0, "empty_replies": 0, "unparsed_replies": 0, "cut_off_replies": 0, "sessions_unchanged": 0}
     transcript = []
     by_name = {t.name: t for t in settings.tools}
     tool_lines = "\n".join(f"  {t.usage}: {t.description}" for t in settings.tools)
@@ -74,6 +77,7 @@ def build_conversation(conv: Conversation, memory_dir: Path, llm, embedder, sett
             history = [f"--- LS /memory ---\n{TOOLS['ls'].run('', env).text or '(empty)'}"]
             actions = []
             env.shown_lines.clear()
+            before = fingerprint(memory_dir)
             for left in range(settings.steps, 0, -1):
                 prompt = PROMPT.format(
                     tools=tool_lines,
@@ -91,17 +95,29 @@ def build_conversation(conv: Conversation, memory_dir: Path, llm, embedder, sett
                 stats["cut_off_replies"] += getattr(reply, "finish_reason", None) == "length"
                 verb, arg, parsed = parse_action(reply, settings.tools, final="DONE")
                 actions.append(f"{verb} {arg}")
-                if not reply:
-                    stats["empty_replies"] += 1
-                elif not parsed:
-                    stats["unparsed_replies"] += 1
+                if not parsed:
+                    stats["empty_replies" if not reply else "unparsed_replies"] += 1
+                    history.append(f"--- your last reply ---\n{NO_CALL}")
+                    continue
                 if verb == "DONE":
                     break
                 result = by_name[verb].run(arg, env).text
                 history.append(f"--- {verb} {arg.splitlines()[0] if arg else ''} ---\n{result or '(no output)'}")
-            transcript.append({"session": number, "actions": actions})
+            changed = fingerprint(memory_dir) != before
+            stats["sessions_unchanged"] += not changed
+            transcript.append({"session": number, "changed_memory": changed, "actions": actions})
     stats.update(files_and_bytes(memory_dir))
     return stats, transcript
+
+
+def fingerprint(memory_dir: Path) -> set[tuple]:
+    """Enough to tell whether a session changed the memory."""
+    out = set()
+    for root, _dirs, names in os.walk(memory_dir):
+        for name in names:
+            st = os.lstat(os.path.join(root, name))
+            out.add((root, name, st.st_size, st.st_mtime_ns))
+    return out
 
 
 def files_and_bytes(memory_dir: Path) -> dict:

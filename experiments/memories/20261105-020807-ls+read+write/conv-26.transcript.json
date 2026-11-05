@@ -1,0 +1,154 @@
+[
+ {
+  "session": 1,
+  "actions": [
+   "WRITE /memory/people/caroline.md\n# Caroline \u2014 Profile\nLast updated: Session 1 (8 May 2023)\n\n## Life situation\n- (As of 8 May 2023) Exploring her identity; recently attended an LGBTQ support group for the first time (7 May 2023).\n\n## Key events & updates\n- 7 May 2023: Attended an LGBTQ support group; found it very powerful. Transgender stories were especially inspiring; felt thankful for the support.\n- Says the group has made her feel accepted and given her courage to embrace herself.\n- Melanie praised her courage (\"You've got guts\").\n\n## Goals & plans\n- Plans to continue her education and explore career options.\n- Career interest: counseling / mental health work \u2014 wants to support people with similar issues. Melanie encouraged this, saying her empathy and understanding would make her a great counselor.\n\n## Personality / rapport\n- Warm, open, appreciative of Melanie's support; values self-care and self-expression.\n\n## Open threads (to follow up in future sessions)\n- How is her education/career research going?\n- Is she continuing with the LGBTQ support group?",
+   "READ /memory/people/caroline.md",
+   "WRITE /memory/people/melanie.md\n# Melanie \u2014 Profile\nLast updated: Session 1 (8 May 2023)\n\n## Life situation\n- (As of 8 May 2023) Busy parent \u2014 \"swamped with the kids & work.\"\n\n## Interests & hobbies\n- Painting: painted a lake sunrise last year that is special to her; uses painting to express feelings, be creative, and relax after long days.\n- Swimming: took the kids swimming (8 May 2023).\n\n## Personality / rapport\n- Warm, upbeat, encouraging; quick to praise and support Caroline (e.g., \"You've got guts,\" endorsed her counselor ambitions).\n\n## Open threads (to follow up in future sessions)\n- How are her kids and work going?\n- Any new paintings since the lake sunrise?",
+   "DONE --- WRITE /memory/people/melanie.md ---\n# Melanie \u2014 Profile\nLast updated: Session 1 (8 May 2023)\n\n## Life situation\n- (As of 8 May 2023) Busy parent \u2014 \"swamped with the kids & work.\"\n- Takes the kids swimming (was headed there at end of 8 May chat).\n\n## Hobbies & interests\n- Painting: her main creative outlet and way to relax/express feelings after a long day.\n- Painted a lake sunrise last year (~2022) that is special to her; Caroline admired the color blending.\n\n## Personality / rapport\n- Warm, encouraging, enthusiastic in tone (\"Wow, that's cool!\").\n- Very supportive of Caroline's identity journey and career plans; told Caroline she'd make a great counselor because of her empathy.\n\n## Open threads (to follow up in future sessions)\n- How are work and the kids going?\n- Any new paintings since the lake sunrise?"
+  ]
+ },
+ {
+  "session": 2,
+  "actions": [
+   "LS /memory/people",
+   "READ /memory/people/caroline.md",
+   "READ /memory/people/melanie.md",
+   "WRITE /memory/people/melanie.md\n# Melanie \u2014 Profile\nLast updated: Session 2 (25 May 2023)\n\n## Life situation\n- Busy parent \u2014 \"swamped with the kids & work\" (8 May 2023).\n- Kids excited about summer break; family thinking about going camping next month (June 2023).\n\n## Key events & updates\n- ~20 May 2023: Ran a charity race for mental health; found it really rewarding and thought-provoking \u2014 sparked reflection on taking care of one's mind.\n- Embracing self-care as an ongoing journey: when she looks after herself, she can better look after her family.\n\n## Interests & hobbies\n- Daily me-time: running, reading, or playing violin \u2014 refreshes her and helps her stay present for her family.\n- Painting: painted a lake sunrise last year that is special to her; uses painting to express feelings, be creative, and relax after long days.\n- Swimming: took the kids swimming (8 May 2023).\n\n## Personality / rapport\n- Warm, upbeat, encouraging; quick to praise and support Caroline (e.g., \"You've got guts,\" endorsed her counselor ambitions, enthusiastic about her adoption plans).\n\n## Open threads (to follow up in future sessions)\n- Did the family camping trip happen? How was summer break?\n- How is her daily self-care routine going?\n- Any new paintings since the lake sunrise?",
+   "WRITE /memory/people/caroline.md\n# Caroline \u2014 Profile\nLast updated: Session 2 (25 May 2023)\n\n## Life situation\n- Exploring her identity; attended an LGBTQ support group for the first time (7 May 2023); found it powerful and accepting.\n- (As of 25 May 2023) Planning to adopt as a single parent \u2014 actively researching adoption agencies.\n\n## Key events & updates\n- 7 May 2023: Attended LGBTQ support group; transgender stories especially inspiring; felt accepted and gained courage to embrace herself.\n- 25 May 2023: Shared she is researching adoption agencies \u2014 a longtime dream to have a family and give a loving home to kids who need it.\n- Chose an agency that specifically helps LGBTQ+ people with adoption; its inclusivity and support \"spoke to her.\"\n- Knows it will be tough as a single parent but feels hopeful, optimistic, and up for the challenge.\n- Grateful for support from friends and mentors.\n\n## Goals & plans\n- Adoption: turn her dream into reality; give kids a safe, loving, stable home.\n- Continue education and explore career options; interest in counseling / mental health work (from Session 1).\n\n## Personality / rapport\n- Warm, open, appreciative of Melanie's support; values self-care and self-expression.\n\n## Open threads (to follow up in future sessions)\n- How is the adoption process progressing (paperwork, timeline, next steps)?\n- How is her education/career research going?\n- Is she continuing with the LGBTQ support group?"
+  ]
+ },
+ {
+  "session": 3,
+  "actions": [
+   "LS /memory/people",
+   "READ /memory/people/caroline.md",
+   "READ /memory/people/melanie.md",
+   "WRITE /memory/people/caroline.md\n# Caroline \u2014 Profile\nLast updated: Session 3 (9 June 2023)\n\n## Identity & journey\n- Transgender woman; started transitioning ~3 years ago (c. 2020).\n- Moved from her home country ~4 years ago (c. 2019); has known her close friend group for 4 years, since the move.\n- Went through a tough breakup in the past; her friends supported her through it.\n- 7 May 2023: Attended an LGBTQ support group for the first time; found it powerful and accepting.\n\n## Life situation\n- (As of 25 May 2023) Planning to adopt as a single parent \u2014 researching adoption agencies; chose one that specifically helps LGBTQ+ people with adoption. Knows it will be tough but feels hopeful and up for the challenge.\n\n## Key events & updates\n- 7 May 2023: First LGBTQ support group meeting; felt accepted, gained courage to embrace herself.\n- 25 May 2023: Shared adoption plans \u2014 a longtime dream to give kids who need it a safe, loving, stable home.\n- Early June 2023 (shared 9 June): Gave a talk at a school event about her transgender journey, encouraging students to get involved in the LGBTQ community. Audience related to her story and were inspired to be better allies; she felt \"super powerful\" and reflected on how far she's come since starting her transition.\n- Met up with her friend group last week (early June 2023); shared a photo of the get-together.\n\n## Goals & plans\n- Adoption: turn her dream into reality; give kids a loving home.\n- Continue education and explore career options; interest in counseling / mental health work (Session 1).\n- Keep using her voice for the trans community \u2014 promote understanding, acceptance, and hope; build a strong, supportive community by sharing stories.\n\n## Support system\n- Friends (known 4 years), family, and mentors are her \"rocks\" \u2014 they motivate her and give her strength. Feels blessed with love and support and wants to pass it on to others.\n\n## Personality / rapport\n- Warm, open, appreciative of Melanie's support; values self-care and self-expression; passionate about advocacy and inclusion.\n\n## Open threads (to follow up in future sessions)\n- How is the adoption process progressing (paperwork, timeline, next steps)?\n- How is her education/career research going?\n- Is she continuing with the LGBTQ support group?\n- Any more speaking/advocacy events after the school talk?",
+   "DONE "
+  ]
+ },
+ {
+  "session": 4,
+  "actions": [
+   "LS /memory/people",
+   "READ /memory/people/caroline.md",
+   "READ /memory/people/melanie.md",
+   "WRITE /memory/people/caroline.md\n# Caroline \u2014 Profile\nLast updated: Session 4 (27 June 2023)\n\n## Identity & journey\n- Transgender woman; started transitioning ~3 years ago (c. 2020).\n- Home country: Sweden; moved away ~4 years ago (c. 2019). Has known her close friend group for 4 years, since the move.\n- Age ~28 (a friend made her an 18th-birthday gift ten years ago, per 27 June 2023).\n- Went through a tough breakup in the past; her friends supported her through it.\n- 7 May 2023: Attended an LGBTQ support group for the first time; found it powerful and accepting.\n\n## Life situation\n- (As of 25 May 2023) Planning to adopt as a single parent \u2014 researching adoption agencies; chose one that specifically helps LGBTQ+ people with adoption. Knows it will be tough but feels hopeful and up for the challenge.\n\n## Career direction (crystallizing)\n- 27 June 2023: Actively exploring counseling / mental",
+   "DONE "
+  ]
+ },
+ {
+  "session": 5,
+  "actions": [
+   "LS /memory/people",
+   "READ /memory/people/caroline.md",
+   "DONE I'll read Melanie's file first so I can update both profiles with this session's news.<tool_call>READ /memory/people/melanie.md"
+  ]
+ },
+ {
+  "session": 6,
+  "actions": [
+   "LS /memory/people",
+   "READ /memory/people/caroline.md",
+   "READ /memory/people/melanie.md",
+   "WRITE /memory/people/caroline.md\n# Caroline \u2014 Profile\nLast updated: Session 6 (6 July 2023)\n\n## Identity & journey\n- Transgender woman; started transitioning ~3 years ago (c. 2020).\n- Home country: Sweden; moved away ~4 years ago (c. 2019). Has known her close friend group for 4 years, since the move.\n- Age ~28 (a friend made her an 18th-birthday gift ten years ago, per 27 June 2023).\n- Went through a tough breakup in the past; her friends supported her through it.\n- 7 May 2023: Attended an LGBTQ support group for the first time; found it powerful and accepting.\n- Support network (friends & family) is central to her transition: they've given love, guidance, and acceptance \"every step of the way\"; she says she couldn't have done it without them and that they helped her accept and grow into her true self (6 July 2023).\n- ~Late June 2023: Picnic with friends & family (photo shared 6 July 2023) \u2014 lots of love around her.\n\n## Life situation\n- (As of 25 May 2023) Planning to adopt as a single parent \u2014 researching adoption agencies; chose one that specifically helps LGBTQ+ people with adoption. Knows it will be tough but feels hopeful and up for the challenge.\n- 6 July 2023: Building a children's library for when she has kids \u2014 classics, stories from different cultures, educational books; looks forward to reading to them and \"opening up their minds.\"\n\n## Career direction (crystallizing)\n- 27 June 2023: Actively exploring counseling / mental health work.\n- 6 July 2023: Still pursuing it \u2014 passionate about helping people and making a positive impact; finds it \"tough, but really rewarding too.\"",
+   "WRITE /memory/people/melanie.md\n# Melanie \u2014 Profile\nLast updated: Session 6 (6 July 2023)\n\n## Life situation\n- Busy parent \u2014 \"swamped with the kids & work\" (8 May 2023).\n- Kids were excited about summer break (as of 25 May 2023).\n\n## Key events & updates\n- ~20 May 2023: Ran a charity race for mental health; found it rewarding and thought-provoking \u2014 sparked reflection on taking care of one's mind.\n- 5 July 2023: Took the kids to a museum \u2014 the dinosaur exhibit was a big hit; kids love learning about animals. Said it \"reminds me why I love being a mom.\"\n- Family camping at the beach (photo shared 6 July 2023): \"We love it, it brings us closer!\" \u2014 the long-planned camping trip happened; camping is a cherished family bonding activity.\n- Embracing self-care as an ongoing journey: when she looks after herself, she can better look after her family.\n\n## Interests & hobbies\n- Daily me-time: running, reading, or playing violin \u2014 refreshes her and helps her stay present for her family.\n- Painting: painted a lake sunrise last year that is special to her; uses painting to express feelings, be creative, and relax after long days.\n- Swimming: took the kids swimming (8 May 2023).\n- Favorite childhood book: \"Charlotte's Web\" \u2014 loved seeing how friendship and compassion can make a difference.\n\n## Personality / rapport\n- Warm, upbeat, encouraging; quick to praise and support Caroline (e.g., \"You've got guts,\" endorsed her counselor ambitions, enthusiastic about her adoption plans, admired her picnic photo and support network).\n\n## Open threads (to follow up in future sessions)\n- How is summer break going for the family?\n- How is her daily self-care routine going?\n- Any new paintings since the lake sunrise?\n- Kids' love of animals/dinosaurs \u2014 possible future outings or conversation topics."
+  ]
+ },
+ {
+  "session": 7,
+  "actions": [
+   "WRITE /memory/people/caroline.md\n# Caroline (person)\nUpdated: session 7 (12 July 2023). Memory was empty at start of this session, so only facts from s7 are recorded.\n\n## Identity & community\n- Part of the LGBTQ community; advocates for trans rights and spreading awareness. [s7]\n- Attended an LGBTQ conference ~10 July 2023; felt totally accepted, met people with similar journeys, found it welcoming. [s7]\n\n## Mental health & career goals\n- Struggled with mental health in the past; the support she received was really helpful and shaped her direction. [s7]\n- Exploring counseling / mental health career options; wants to give others the same kind of support system she had. Still researching options. [s7]\n\n## Interests\n- Loves reading \u2014 books \"guide, motivate, and help her discover who she is.\" [s7]\n- Favorite book: \"Becoming Nicole\" by Amy Ellis Nutt \u2014 true story of a trans girl and her family; gave her hope and connection; lessons: self-acceptance, finding support, tough times don't last (hope and love exist). Recommends it. [s7]\n- Pets bring her joy. [s7]\n\n## Personality\n- Warm, grateful, motivated to help others; casual friendly tone (nicknames like \"Mell\", \"ya\").",
+   "WRITE /memory/people/melanie.md\n# Melanie (the other person in the conversation)\n\n## Pets\n- Has a dog named Luna and a cat named Oliver (shared photos, 12 July 2023)\n- Says they're sweet, playful, and brighten up the house\n\n## Running & mental health\n- Started running longer distances since the previous chat (~early July 2023) to de-stress and clear her mind\n- Bought new purple running shoes (July 2023) for running\n- Says running has really improved her mental health; mental health is a priority for her and she plans to keep it up\n\n## Reading\n- Read a book last year that reminds her to always pursue her dreams (title not given)",
+   "WRITE /memory/sessions/session-07_2023-07-12.md\n# Session 7 \u2014 12 July 2023\n\n## Highlights\n- **LGBTQ conference**: Caroline attended ~10 July 2023 (two days before this chat). Felt fully accepted, connected with people who've been through similar journeys; it strengthened her commitment to fighting for trans rights and spreading awareness.\n- **Career direction**: Caroline is researching counseling / mental health jobs. Motivation: her own past mental health struggles and the support she received showed her how vital a support system is \u2014 she wants to help others on their journeys the way she was helped.\n- **Book**: Caroline's favorite \"guide\" is *Becoming Nicole* by Amy Ellis Nutt \u2014 an inspiring true story of a trans girl and her family. Takeaways: self-acceptance, finding support, and tough times don't last (hope and love exist). Books in general guide, motivate her, and help her discover who she is.\n- **Pets**: Both agree pets bring joy and comfort. Melanie has a dog, **Luna**, and a cat, **Oliver** \u2014 sweet and playful, they liven up the house.\n- **Melanie's running**: Bought new purple running shoes (for running, not walking); has been running longer distances since their last chat to de-stress and clear her mind; says it's greatly improved her mental health and she plans to keep it up.\n\n## Tone\nWarm, mutually supportive exchange; both emphasized mental health as a priority and encouraged each other.",
+   "WRITE /memory/index.md\n# Memory Index \u2014 Caroline & Melanie conversation\nLong-term memory for an ongoing conversation (19 sessions total). Session 7 recorded below.\n\n## Structure\n- people/caroline.md \u2014 Caroline's background, identity, career goals, interests\n- people/melanie.md \u2014 Melanie's background, pets, hobbies\n- sessions/session-07_2023-07-12.md \u2014 notes from the 12 July 2023 chat\n\n## Key facts (as of session 7, 2023-07-12)\n- Caroline: trans woman; attended an LGBTQ conference (~10 July 2023), felt accepted, wants to advocate for trans rights; exploring counseling/mental health careers, motivated by her own past mental health struggles and the support she received; loves reading \u2014 favorite book \"Becoming Nicole\" by Amy Ellis Nutt (taught her self-acceptance, finding support, hope); says pets bring joy.\n- Melanie: supportive friend; has a dog named Luna and a cat named Oliver; recently bought purple running shoes and has been running longer distances since the previous session to de-stress; says it has improved her mental health.\n\n## Session log\n- Session 7 \u2014 2023-07-12: LGBTQ conference; counseling career plans; \"Becoming Nicole\"; pets (Luna & Oliver); Melanie's running.",
+   "DONE The memory is now organized with: - **/memory/index.md** \u2013 overview of the folder structure and session log - **/memory/people/caroline.md** \u2013 Caroline's profile: LGBTQ conference attendance (July 10, 2023), aspiration to pursue counseling/mental health career rooted in her own past struggles and the support she received, love of reading, favorite book \"Becoming Nicole\" by Amy Ellis Nutt (lessons on self-acceptance and finding support) - **/memory/people/melanie.md** \u2013 Melanie's profile: pets Luna (dog) and Oliver (cat), new purple running shoes, running longer distances to de-stress, focus on mental health - **/memory/sessions/session-07_2023-07-12.md** \u2013 summary of this session's conversation themes: community acceptance, career aspirations, books, pets, and running/mental health"
+  ]
+ },
+ {
+  "session": 8,
+  "actions": [
+   "READ /memory/index.md",
+   "DONE "
+  ]
+ },
+ {
+  "session": 9,
+  "actions": [
+   "READ /memory/index.md",
+   "DONE I'll rebuild the memory structure \u2014 the index references people files and a session file that don't exist, and I need to record session 9. Starting with Caroline's profile.<tool_call>WRITE /memory/people/caroline.md\n# Caroline\n\n## Identity & background\n- Trans woman (session 7; confirmed session 9 \u2014 mentors a trans teen \"just like me\")\n\n## Career / goals\n- Exploring counseling/mental health careers (session 7), motivated by her own past mental health struggles and the support she received\n- Wants to advocate for trans rights (session 7)\n\n## LGBTQ community involvement\n- Attended an LGBTQ conference (~10 July 2023), felt accepted (session 7)\n- Joined a mentorship program for LGBTQ youth (~mid-July 2023, session 9); finds it rewarding, inspired by the resilience of the young people\n  - Mentors a transgender teen; working on confidence-building and positive strategies; says it's paying off\n  - Took mentee to an LGBT pride event (June 2023); best moment: mentee's face lighting up at the surrounding love and support \u2014 special for Caroline\n\n## Art\n- Paints; upcoming LGBTQ art show featuring her paintings next month (August 2023) (session 9)\n- Shared a show painting: inspired by a visit to an LGBTQ center, meant to capture unity and strength; vivid colors, unified composition (Melanie praised it)\n\n## Interests\n- Reading; favorite book \"Becoming Nicole\" by Amy Ellis Nutt \u2014 taught her self-acceptance, finding support, hope (session 7)\n- Says pets bring joy (session 7)"
+  ]
+ },
+ {
+  "session": 10,
+  "actions": [
+   "READ /memory/index.md",
+   "DONE "
+  ]
+ },
+ {
+  "session": 11,
+  "actions": [
+   "READ /memory/index.md",
+   "DONE "
+  ]
+ },
+ {
+  "session": 12,
+  "actions": [
+   "READ /memory/index.md",
+   "DONE "
+  ]
+ },
+ {
+  "session": 13,
+  "actions": [
+   "READ /memory/index.md",
+   "DONE "
+  ]
+ },
+ {
+  "session": 14,
+  "actions": [
+   "READ /memory/index.md",
+   "DONE "
+  ]
+ },
+ {
+  "session": 15,
+  "actions": [
+   "READ /memory/index.md",
+   "DONE "
+  ]
+ },
+ {
+  "session": 16,
+  "actions": [
+   "READ /memory/index.md",
+   "DONE "
+  ]
+ },
+ {
+  "session": 17,
+  "actions": [
+   "READ /memory/index.md",
+   "DONE "
+  ]
+ },
+ {
+  "session": 18,
+  "actions": [
+   "READ /memory/index.md",
+   "DONE "
+  ]
+ },
+ {
+  "session": 19,
+  "actions": [
+   "READ /memory/index.md",
+   "WRITE /memory/people/caroline.md\n# Caroline\n\n## Identity & background\n- Trans woman. Transitioning \"wasn't easy\" and self-acceptance was a long process, but friends, family, and people she looked up to helped her through tough times and discover who she really is (session 19, 2023-10-22).\n- Says being herself and living honestly is freeing; values the encouragement of those close to her \u2014 \"their encouragement made me who I am.\"\n- Believes love and acceptance should be everyone's right.\n\n## Family & adoption goal (session 19, 2023-10-22)\n- PASSED the adoption agency interviews (announced 22 Oct 2023; interviews were the previous Friday) \u2014 a big step toward her goal of having a family.\n- Vision: build a safe, loving home for kids who haven't had that before; sees adoption as giving back and showing love and acceptance, both for blood family and \"the ones we choose.\"\n\n## Career aspirations (as of session 7, 2023-07-12)\n- Exploring counseling/mental health careers, motivated by her own past mental health struggles and the support she received.\n- Attended an LGBTQ conference (~10 July 2023), felt accepted, wants to advocate for trans rights.\n\n## Interests & values\n- Loves reading; favorite book \"Becoming Nicole\" by Amy Ellis Nutt (taught her self-acceptance, finding support, hope).\n- Says pets bring joy.\n- Finds joy in bringing others comfort and helping them grow; wants to pass on the same support she received.",
+   "DONE "
+  ]
+ }
+]

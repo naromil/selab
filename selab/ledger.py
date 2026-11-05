@@ -102,6 +102,7 @@ def metrics(rows: list[dict]) -> dict:
     out["tool_use_rate"] = {t: round(n / len(rows), 3) for t, n in sorted(used.items())}
     out["empty_answers"] = sum(not r.get("answer") for r in rows)
     out["cut_off_replies"] = sum(r.get("cut_off_replies", 0) for r in rows)
+    out["unparsed_replies"] = sum(r.get("unparsed_replies", 0) for r in rows)
     out["n"] = len(rows)
     return out
 

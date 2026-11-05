@@ -47,6 +47,10 @@ class ParseTest(unittest.TestCase):
             parse_action("BASH\n```\nwc -l /memory/turns.txt\n```", tools)[1], "```\nwc -l /memory/turns.txt"
         )
 
+    def test_tool_call_tags(self):
+        tools = resolve("read")
+        self.assertEqual(parse_action("I'll look.<tool_call>READ a.md</tool_call>", tools), ("READ", "a.md", True))
+
     def test_resolve(self):
         self.assertEqual(tool_set_name(resolve("search, grep")), "search+grep")
         with self.assertRaises(ValueError):
@@ -81,6 +85,11 @@ class BashToolsTest(unittest.TestCase):
         self.assertEqual([t.name for t in answer_tools(resolve("grep,write,bash"))], ["GREP", "BASH"])
         _row, llm = self.episode("grep,write", "ANSWER: Paris")
         self.assertNotIn("WRITE", llm.prompts[0])
+
+    def test_a_reply_without_a_call_gets_another_try(self):
+        row, llm = self.episode("grep", "let me check", "ANSWER: Paris")
+        self.assertEqual((row["answer"], row["unparsed_replies"]), ("Paris", 1))
+        self.assertIn("no tool call", llm.prompts[1])
 
     def test_output_counts_against_the_budget(self):
         row, llm = self.episode("bash", "BASH yes | head -c 100000", "ANSWER: y")
@@ -197,10 +206,19 @@ class BuildTest(TempExperiments):
         self.assertEqual((today["questions"], today["build_tokens"]), (0, manifest["tokens"]))
         self.assertEqual(build.load_manifest(manifest["id"])["build_tools"], ["write", "read"])
 
-    def test_empty_replies_are_counted(self):
-        manifest, _llm = self.build("", "not a call")
-        self.assertEqual(manifest["convs"]["c"]["empty_replies"], 1)
-        self.assertEqual(manifest["convs"]["c"]["unparsed_replies"], 1)
+    def test_a_reply_without_a_call_does_not_end_the_session(self):
+        manifest, llm = self.build("", "cat notes.txt", "WRITE a.txt\nnote", "DONE", "DONE")
+        stats = manifest["convs"]["c"]
+        self.assertEqual((stats["empty_replies"], stats["unparsed_replies"]), (1, 1))
+        self.assertTrue((build.memory_path(manifest["id"], "c") / "a.txt").exists())
+        self.assertIn("no tool call", llm.prompts[1])
+        self.assertIn("session (1 of 2)", llm.prompts[2])
+
+    def test_sessions_that_change_nothing_are_counted(self):
+        manifest, _llm = self.build("WRITE a.txt\nnote", "DONE", "DONE")
+        self.assertEqual(manifest["convs"]["c"]["sessions_unchanged"], 1)
+        transcript = json.loads((build.MEMORIES / manifest["id"] / "c.transcript.json").read_text())
+        self.assertEqual([s["changed_memory"] for s in transcript], [True, False])
 
     def test_cut_off_replies_are_counted(self):
         cut = Reply("WRITE a.txt\nthe start of a lo")

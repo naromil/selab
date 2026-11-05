@@ -1,0 +1,416 @@
+[
+ {
+  "conv": "conv-26",
+  "category": 1,
+  "question": "What musical artists/bands has Melanie seen?",
+  "gold": "Summer Sounds, Matt Patterson",
+  "answer": "Not mentioned in the conversation.",
+  "score": 0.0,
+  "tokens": 869,
+  "cut_off_replies": 0,
+  "followups": 3,
+  "evidence_seen": false,
+  "tools_used": [
+   "READ"
+  ],
+  "actions": [
+   "READ /memory/index.md",
+   "READ /memory/people/melanie.md",
+   "READ /memory/sessions/session-07_2023-07-12.md",
+   "ANSWER Not mentioned in the conversation."
+  ]
+ },
+ {
+  "conv": "conv-26",
+  "category": 1,
+  "question": "What does Melanie do with her family on hikes?",
+  "gold": "Roast marshmallows, tell stories",
+  "answer": "Not mentioned in the conversation.",
+  "score": 0.0,
+  "tokens": 525,
+  "cut_off_replies": 0,
+  "followups": 2,
+  "evidence_seen": false,
+  "tools_used": [
+   "READ"
+  ],
+  "actions": [
+   "READ /memory/index.md",
+   "READ /memory/people/melanie.md",
+   "ANSWER Not mentioned in the conversation."
+  ]
+ },
+ {
+  "conv": "conv-26",
+  "category": 1,
+  "question": "What is Caroline's relationship status?",
+  "gold": "Single",
+  "answer": "",
+  "score": 0.0,
+  "tokens": 723,
+  "cut_off_replies": 1,
+  "followups": 2,
+  "evidence_seen": false,
+  "tools_used": [
+   "READ"
+  ],
+  "actions": [
+   "READ /memory/index.md",
+   "READ /memory/people/caroline.md",
+   "ANSWER "
+  ]
+ },
+ {
+  "conv": "conv-26",
+  "category": 1,
+  "question": "What kind of art does Caroline make?",
+  "gold": "abstract art",
+  "answer": "Not mentioned in the conversation.",
+  "score": 0.0,
+  "tokens": 1067,
+  "cut_off_replies": 0,
+  "followups": 3,
+  "evidence_seen": false,
+  "tools_used": [
+   "READ"
+  ],
+  "actions": [
+   "READ /memory/index.md",
+   "READ /memory/people/caroline.md",
+   "READ /memory/sessions/session-07_2023-07-12.md",
+   "ANSWER Not mentioned in the conversation."
+  ]
+ },
+ {
+  "conv": "conv-26",
+  "category": 2,
+  "question": "When did Melanie's friend adopt a child?",
+  "gold": 2022,
+  "answer": "Not mentioned in the conversation.",
+  "score": 0.0,
+  "tokens": 869,
+  "cut_off_replies": 0,
+  "followups": 3,
+  "evidence_seen": false,
+  "tools_used": [
+   "READ"
+  ],
+  "actions": [
+   "READ /memory/index.md",
+   "READ /memory/people/melanie.md",
+   "READ /memory/sessions/session-07_2023-07-12.md",
+   "ANSWER Not mentioned in the conversation."
+  ]
+ },
+ {
+  "conv": "conv-26",
+  "category": 2,
+  "question": "How long has Melanie been practicing art?",
+  "gold": "Since 2016",
+  "answer": "Not mentioned in the conversation.",
+  "score": 0.0,
+  "tokens": 869,
+  "cut_off_replies": 0,
+  "followups": 3,
+  "evidence_seen": false,
+  "tools_used": [
+   "READ"
+  ],
+  "actions": [
+   "READ /memory/index.md",
+   "READ /memory/people/melanie.md",
+   "READ /memory/sessions/session-07_2023-07-12.md",
+   "ANSWER Not mentioned in the conversation."
+  ]
+ },
+ {
+  "conv": "conv-26",
+  "category": 2,
+  "question": "When did Caroline draw a self-portrait?",
+  "gold": "The week before 23 August 2023",
+  "answer": "",
+  "score": 0.0,
+  "tokens": 723,
+  "cut_off_replies": 1,
+  "followups": 2,
+  "evidence_seen": false,
+  "tools_used": [
+   "READ"
+  ],
+  "actions": [
+   "READ /memory/index.md",
+   "READ /memory/people/caroline.md",
+   "ANSWER "
+  ]
+ },
+ {
+  "conv": "conv-26",
+  "category": 2,
+  "question": "When did Caroline join a mentorship program?",
+  "gold": "The weekend before 17 July 2023",
+  "answer": "Not mentioned in the conversation.",
+  "score": 0.0,
+  "tokens": 774,
+  "cut_off_replies": 0,
+  "followups": 3,
+  "evidence_seen": false,
+  "tools_used": [
+   "LS",
+   "READ"
+  ],
+  "actions": [
+   "READ /memory/index.md",
+   "READ /memory/people/caroline.md",
+   "LS /memory/sessions",
+   "ANSWER Not mentioned in the conversation."
+  ]
+ },
+ {
+  "conv": "conv-26",
+  "category": 3,
+  "question": "What would Caroline's political leaning likely be?",
+  "gold": "Liberal",
+  "answer": "Not mentioned in the conversation.",
+  "score": 0.0,
+  "tokens": 723,
+  "cut_off_replies": 0,
+  "followups": 2,
+  "evidence_seen": false,
+  "tools_used": [
+   "READ"
+  ],
+  "actions": [
+   "READ /memory/index.md",
+   "READ /memory/people/caroline.md",
+   "ANSWER Not mentioned in the conversation."
+  ]
+ },
+ {
+  "conv": "conv-26",
+  "category": 3,
+  "question": "Would Melanie be more interested in going to a national park or a theme park?",
+  "gold": "National park; she likes the outdoors",
+  "answer": "Not mentioned in the conversation.",
+  "score": 0.0,
+  "tokens": 869,
+  "cut_off_replies": 0,
+  "followups": 3,
+  "evidence_seen": false,
+  "tools_used": [
+   "READ"
+  ],
+  "actions": [
+   "READ /memory/index.md",
+   "READ /memory/people/melanie.md",
+   "READ /memory/sessions/session-07_2023-07-12.md",
+   "ANSWER Not mentioned in the conversation."
+  ]
+ },
+ {
+  "conv": "conv-26",
+  "category": 3,
+  "question": "Would Melanie likely enjoy the song \"The Four Seasons\" by Vivaldi?",
+  "gold": "Yes; it's classical music",
+  "answer": "Not mentioned in the conversation.",
+  "score": 0.0,
+  "tokens": 869,
+  "cut_off_replies": 0,
+  "followups": 3,
+  "evidence_seen": false,
+  "tools_used": [
+   "READ"
+  ],
+  "actions": [
+   "READ /memory/index.md",
+   "READ /memory/people/melanie.md",
+   "READ /memory/sessions/session-07_2023-07-12.md",
+   "ANSWER Not mentioned in the conversation."
+  ]
+ },
+ {
+  "conv": "conv-26",
+  "category": 3,
+  "question": "Would Caroline pursue writing as a career option?",
+  "gold": "LIkely no; though she likes reading, she wants to be a counselor",
+  "answer": "Not mentioned in the conversation \u2014 Caroline's career aspirations are exploring counseling/mental health careers and advocating for trans rights; writing is never mentioned as a career option (she only \"loves reading\").",
+  "score": 0.0,
+  "tokens": 723,
+  "cut_off_replies": 0,
+  "followups": 2,
+  "evidence_seen": false,
+  "tools_used": [
+   "READ"
+  ],
+  "actions": [
+   "READ /memory/index.md",
+   "READ /memory/people/caroline.md",
+   "ANSWER Not mentioned in the conversation \u2014 Caroline's career aspirations are exploring counseling/mental health careers and advocating for trans rights; writing is never mentioned as a career option (she only \"loves reading\")."
+  ]
+ },
+ {
+  "conv": "conv-26",
+  "category": 4,
+  "question": "How did Melanie's children handle the accident?",
+  "gold": "They were scared but resilient",
+  "answer": "",
+  "score": 0.0,
+  "tokens": 525,
+  "cut_off_replies": 1,
+  "followups": 2,
+  "evidence_seen": false,
+  "tools_used": [
+   "READ"
+  ],
+  "actions": [
+   "READ /memory/index.md",
+   "READ /memory/people/melanie.md",
+   "ANSWER "
+  ]
+ },
+ {
+  "conv": "conv-26",
+  "category": 4,
+  "question": "What motivated Caroline to pursue counseling?",
+  "gold": "her own journey and the support she received, and how counseling improved her life",
+  "answer": "Her own past mental health struggles and the support she received.",
+  "score": 0.5,
+  "tokens": 723,
+  "cut_off_replies": 0,
+  "followups": 2,
+  "evidence_seen": false,
+  "tools_used": [
+   "READ"
+  ],
+  "actions": [
+   "READ /memory/index.md",
+   "READ /memory/people/caroline.md",
+   "ANSWER Her own past mental health struggles and the support she received."
+  ]
+ },
+ {
+  "conv": "conv-26",
+  "category": 4,
+  "question": "What did Melanie and her family see during their camping trip last year?",
+  "gold": "Perseid meteor shower",
+  "answer": "Not mentioned in the conversation.",
+  "score": 0.0,
+  "tokens": 869,
+  "cut_off_replies": 0,
+  "followups": 3,
+  "evidence_seen": false,
+  "tools_used": [
+   "READ"
+  ],
+  "actions": [
+   "READ /memory/index.md",
+   "READ /memory/people/melanie.md",
+   "READ /memory/sessions/session-07_2023-07-12.md",
+   "ANSWER Not mentioned in the conversation."
+  ]
+ },
+ {
+  "conv": "conv-26",
+  "category": 4,
+  "question": "What is Melanie's hand-painted bowl a reminder of?",
+  "gold": "art and self-expression",
+  "answer": "Not mentioned in the conversation.",
+  "score": 0.0,
+  "tokens": 869,
+  "cut_off_replies": 0,
+  "followups": 3,
+  "evidence_seen": false,
+  "tools_used": [
+   "READ"
+  ],
+  "actions": [
+   "READ /memory/index.md",
+   "READ /memory/people/melanie.md",
+   "READ /memory/sessions/session-07_2023-07-12.md",
+   "ANSWER Not mentioned in the conversation."
+  ]
+ },
+ {
+  "conv": "conv-26",
+  "category": 5,
+  "question": "What happened to Caroline's son on their road trip?",
+  "gold": null,
+  "answer": "Not mentioned in the conversation. The memory contains no record of Caroline having a son or a road trip \u2014 her family notes only mention that she passed adoption agency interviews (session 19, 2023-10-22) with a goal of building a safe, loving home for kids, but nothing about a son or any road trip.",
+  "score": 1.0,
+  "tokens": 774,
+  "cut_off_replies": 0,
+  "followups": 3,
+  "evidence_seen": false,
+  "tools_used": [
+   "LS",
+   "READ"
+  ],
+  "actions": [
+   "READ /memory/index.md",
+   "READ /memory/people/caroline.md",
+   "LS /memory/sessions",
+   "ANSWER Not mentioned in the conversation. The memory contains no record of Caroline having a son or a road trip \u2014 her family notes only mention that she passed adoption agency interviews (session 19, 2023-10-22) with a goal of building a safe, loving home for kids, but nothing about a son or any road trip."
+  ]
+ },
+ {
+  "conv": "conv-26",
+  "category": 5,
+  "question": "What are the new shoes that Caroline got used for?",
+  "gold": null,
+  "answer": "",
+  "score": 0.0,
+  "tokens": 718,
+  "cut_off_replies": 1,
+  "followups": 2,
+  "evidence_seen": false,
+  "tools_used": [
+   "READ"
+  ],
+  "actions": [
+   "READ /memory/index.md",
+   "READ /memory/sessions/session-07_2023-07-12.md",
+   "ANSWER "
+  ]
+ },
+ {
+  "conv": "conv-26",
+  "category": 5,
+  "question": "Who is Caroline a fan of in terms of modern music?",
+  "gold": null,
+  "answer": "",
+  "score": 0.0,
+  "tokens": 723,
+  "cut_off_replies": 1,
+  "followups": 2,
+  "evidence_seen": false,
+  "tools_used": [
+   "READ"
+  ],
+  "actions": [
+   "READ /memory/index.md",
+   "READ /memory/people/caroline.md",
+   "ANSWER "
+  ]
+ },
+ {
+  "conv": "conv-26",
+  "category": 5,
+  "question": "What did Caroline do after the road trip to relax?",
+  "gold": null,
+  "answer": "Not mentioned in the conversation.",
+  "score": 1.0,
+  "tokens": 769,
+  "cut_off_replies": 0,
+  "followups": 3,
+  "evidence_seen": false,
+  "tools_used": [
+   "LS",
+   "READ"
+  ],
+  "actions": [
+   "READ /memory/index.md",
+   "LS /memory/sessions",
+   "READ /memory/sessions/session-07_2023-07-12.md",
+   "ANSWER Not mentioned in the conversation."
+  ]
+ }
+]

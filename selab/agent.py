@@ -15,7 +15,7 @@ Build tokens are recorded separately. `--record` adds the run to experiments/ (s
 Questions count against the daily limit in experiments/PROTOCOL.md. Only `--release` may go over it.
 
     python -m selab.agent --llm-config chat.config.json --tools search,write [--record --note "..."]
-                           [--memory <id>] [--build-tools ...] [--build-steps 5]
+                           [--memory <id>] [--build-tools ...] [--build-steps 8]
                            [--conv ...] [--per-category 1] [--budget 1024] [--steps 3] [--seed 0]
 """
 
@@ -53,9 +53,13 @@ Question: {question}
 
 {history}
 
-You have {left} tool call(s) left. Reply with exactly one tool call{or_tool}, or
+You have {left} tool call(s) left. Reply with exactly one tool call{or_tool} as plain text starting
+with the tool's name, or
 ANSWER: <short phrase, using exact words from the retrieved text where possible>
 If you are confident the conversation does not contain the answer, reply: ANSWER: Not mentioned in the conversation."""
+
+NO_CALL = "It had no tool call or ANSWER:, so nothing happened. Reply with one tool call as plain text, or ANSWER: ..."
+
 
 @dataclass
 class Episode:
@@ -111,6 +115,7 @@ def _episode(conv: Conversation, qa: dict, ctx: dict, tools: list[Tool], box: Sa
     tool_lines = "\n".join(f"  {t.usage}: {t.description}" for t in tools)
     answer = ""
     cut_off = 0
+    unparsed = 0
     for left in range(steps, -1, -1):
         reply = llm.complete(
             PROMPT.format(
@@ -120,11 +125,15 @@ def _episode(conv: Conversation, qa: dict, ctx: dict, tools: list[Tool], box: Sa
                 left=left,
                 or_tool=f" ({', '.join(t.name for t in tools)})" if left else " (none left: answer now)",
             ),
-            max_tokens=ctx.get("max_reply_tokens", 2000),
+            max_tokens=ctx.get("max_reply_tokens", 8000),
         )
         cut_off += getattr(reply, "finish_reason", None) == "length"
-        verb, arg, _ = parse_action(reply, tools)
+        verb, arg, parsed = parse_action(reply, tools)
         ep.actions.append(f"{verb} {arg}")
+        if not parsed and left:  # usually a call in some other form, so let the agent try again
+            unparsed += 1
+            ep.history.append(f"--- your last reply ---\n{NO_CALL}")
+            continue
         if verb == "ANSWER" or left == 0:
             answer = arg if verb == "ANSWER" else reply
             break
@@ -141,6 +150,7 @@ def _episode(conv: Conversation, qa: dict, ctx: dict, tools: list[Tool], box: Sa
         "score": score_generation(qa, answer)["score"],
         "tokens": ep.tokens,
         "cut_off_replies": cut_off,
+        "unparsed_replies": unparsed,
         "followups": len(ep.actions) - 1,
         "evidence_seen": bool(gold & ep.shown) if gold else None,
         "tools_used": sorted({a.split(" ", 1)[0] for a in ep.actions[:-1]} - {"ANSWER"}),
@@ -182,11 +192,11 @@ def main() -> None:
     ap.add_argument("--steps", type=int, default=3, help="max follow-up tool calls")
     ap.add_argument("--tools", default="search", help=f"comma-separated tool set from: {','.join(TOOLS)}")
     ap.add_argument("--seed", type=int, default=0, help="question sample; keep it fixed to compare runs")
-    ap.add_argument("--max-reply-tokens", type=int, default=2000, help="reasoning counts against this")
+    ap.add_argument("--max-reply-tokens", type=int, default=8000, help="reasoning counts against this")
     ap.add_argument("--memory", help="reuse this built memory (see experiments/memories/) instead of building")
     ap.add_argument("--build-tools", help="tools for the build, if not the same as --tools")
-    ap.add_argument("--build-steps", type=int, default=5, help="max tool calls per session while building")
-    ap.add_argument("--build-reply-tokens", type=int, default=2000, help="reply limit while building")
+    ap.add_argument("--build-steps", type=int, default=8, help="max tool calls per session while building")
+    ap.add_argument("--build-reply-tokens", type=int, default=8000, help="reply limit while building")
     ap.add_argument("--release", action="store_true", help="a release's full-set run: may pass the daily limit")
     ap.add_argument("--workers", type=int, default=8)
     ap.add_argument("--record", action="store_true", help="add the run to experiments/ (ledger + rows)")
