@@ -2,6 +2,7 @@
 
   experiments/ledger.jsonl     one line per run: id, date, commit, tool set, model, config, metrics
   experiments/runs/<id>.json   its per-question rows, so later runs can be compared question by question
+  experiments/usage.jsonl      questions and build tokens spent, for the daily limit in PROTOCOL.md
 
 Runs are comparable only with the same model, budget, steps, question sample (conv, per_category,
 seed) and harness; `compare` refuses otherwise unless --force.
@@ -9,6 +10,7 @@ seed) and harness; `compare` refuses otherwise unless --force.
     python -m selab.ledger list
     python -m selab.ledger compare <run-id> <run-id> [...]   # paired: first run(s) vs the rest
     python -m selab.ledger best                               # mean score per tool set
+    python -m selab.ledger usage                              # spent today, against the daily limit
 """
 
 from __future__ import annotations
@@ -25,6 +27,9 @@ from .paths import PROJECT
 EXPERIMENTS = PROJECT / "experiments"
 LEDGER = EXPERIMENTS / "ledger.jsonl"
 RUNS = EXPERIMENTS / "runs"
+USAGE = EXPERIMENTS / "usage.jsonl"
+FULL_SET = 1986  # LoCoMo questions
+DAILY_LIMIT = 198  # the most questions below 1/10 of the full set
 # What must match for two runs' scores to be compared.
 COMPARABLE = ("model", "budget", "steps", "conv", "per_category", "seed", "max_reply_tokens")
 
@@ -34,6 +39,52 @@ def _git(*args: str) -> str:
         return subprocess.run(["git", *args], cwd=PROJECT, capture_output=True, text=True, check=False).stdout.strip()
     except OSError:
         return ""
+
+
+def code_version() -> dict:
+    return {
+        "commit": _git("rev-parse", "--short", "HEAD"),
+        "dirty": bool(_git("status", "--porcelain", "--", "selab")),
+    }
+
+
+def _today() -> str:
+    return f"{datetime.now(UTC):%Y-%m-%d}"
+
+
+def usage_today() -> dict:
+    """Questions and build tokens spent today (UTC), recorded or not."""
+    today = {"questions": 0, "build_tokens": 0}
+    if USAGE.exists():
+        for line in USAGE.read_text().splitlines():
+            entry = json.loads(line)
+            if entry["date"] == _today():
+                today["questions"] += entry.get("questions", 0)
+                today["build_tokens"] += entry.get("build_tokens", 0)
+    return today
+
+
+def _log_usage(entry: dict) -> None:
+    USAGE.parent.mkdir(parents=True, exist_ok=True)
+    with USAGE.open("a") as f:
+        f.write(json.dumps({"date": _today(), **entry}) + "\n")
+
+
+def over_daily_limit(questions: int) -> str | None:
+    """Why `questions` more would break the daily limit, if they would."""
+    spent = usage_today()["questions"]
+    if spent + questions <= DAILY_LIMIT:
+        return None
+    return f"{questions} questions would make {spent + questions} today (UTC), over the daily limit of {DAILY_LIMIT}"
+
+
+def charge_questions(questions: int, note: str = "") -> None:
+    """Spend questions before asking them, so that a run that crashes still counts."""
+    _log_usage({"questions": questions, "note": note})
+
+
+def charge_build(memory_id: str, tokens: int) -> None:
+    _log_usage({"build_tokens": tokens, "memory": memory_id})
 
 
 def metrics(rows: list[dict]) -> dict:
@@ -63,8 +114,7 @@ def record(rows: list[dict], tools: list[str], model: str, config: dict, note: s
     entry = {
         "id": run_id,
         "date": now.isoformat(timespec="seconds"),
-        "commit": _git("rev-parse", "--short", "HEAD"),
-        "dirty": bool(_git("status", "--porcelain", "--", "selab")),
+        **code_version(),
         "tools": tools,
         "model": model,
         **config,
@@ -118,7 +168,11 @@ def paired(a_ids: list[str], b_ids: list[str], resamples: int = 2000, seed: int 
 
 
 def check_comparable(runs: list[dict]) -> list[str]:
-    return [k for k in COMPARABLE if len({json.dumps(r.get(k)) for r in runs}) > 1]
+    mismatched = [k for k in COMPARABLE if len({json.dumps(r.get(k)) for r in runs}) > 1]
+    # Runs from before the build phase started from a prepared turns.txt: a different test.
+    if len({bool(r.get("memory")) for r in runs}) > 1:
+        mismatched.append("memory (agent-built or prepared)")
+    return mismatched
 
 
 def main() -> None:
@@ -129,6 +183,7 @@ def main() -> None:
     c.add_argument("ids", nargs="+", help="A1 [A2 ...] vs B1 [B2 ...]")
     c.add_argument("--force", action="store_true")
     sub.add_parser("best")
+    sub.add_parser("usage")
     args = ap.parse_args()
     runs = {e["id"]: e for e in entries()}
 
@@ -137,7 +192,8 @@ def main() -> None:
             m = e["metrics"]
             print(
                 f"{e['id']}  {'+'.join(e['tools']):28} {e['model']:20} b{e['budget']} s{e['steps']} "
-                f"score={m['score']} evidence={m['evidence_seen']} tokens={m['tokens']}  {e['note']}"
+                f"score={m['score']} evidence={m['evidence_seen']} tokens={m['tokens']} "
+                f"memory={e.get('memory', 'prepared')} build_tokens={e.get('build_tokens', '-')}  {e['note']}"
             )
     elif args.cmd == "compare":
         if "vs" not in args.ids:
@@ -147,14 +203,20 @@ def main() -> None:
         mismatched = check_comparable([runs[r] for r in a_ids + b_ids])
         if mismatched and not args.force:
             ap.error(f"runs differ in {mismatched}; not comparable (--force to compare anyway)")
-        print(json.dumps(paired(a_ids, b_ids)))
+        result = paired(a_ids, b_ids)
+        for side, ids in (("a", a_ids), ("b", b_ids)):
+            result[f"{side}_memory"] = sorted({runs[r].get("memory", "prepared") for r in ids})
+        print(json.dumps(result))
     elif args.cmd == "best":
         groups: dict[tuple, list[float]] = {}
         for e in runs.values():
-            key = ("+".join(e["tools"]), *(json.dumps(e.get(k)) for k in COMPARABLE))
+            key = ("+".join(e["tools"]), *(json.dumps(e.get(k)) for k in COMPARABLE), e.get("memory", "prepared"))
             groups.setdefault(key, []).append(e["metrics"]["score"])
         for key, scores in sorted(groups.items(), key=lambda kv: -statistics.mean(kv[1])):
             print(f"{statistics.mean(scores):.4f}  runs={len(scores)}  {key[0]}  {' '.join(key[1:])}")
+    elif args.cmd == "usage":
+        today = usage_today()
+        print(f"questions today (UTC): {today['questions']} of {DAILY_LIMIT}; build tokens: {today['build_tokens']}")
 
 
 if __name__ == "__main__":

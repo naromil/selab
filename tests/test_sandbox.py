@@ -72,7 +72,7 @@ class SandboxTest(unittest.TestCase):
         top = set(box.run("ls /").output.split()) - {"etc"}  # /etc only on Debian, see below
         self.assertEqual(top, {"bin", "dev", "lib", "lib64", "memory", "proc", "tmp", "usr", "work"})
         self.assertEqual(box.run("ls /home /run /sys /root 2>/dev/null | wc -l").output, "0\n")
-        self.assertIn(box.run("ls /etc").output, ("", "alternatives\n"))  # only Debian's symlink farm
+        self.assertIn(box.run("ls /etc 2>/dev/null").output, ("", "alternatives\n"))  # only Debian's symlink farm
 
     def test_environment_is_empty(self):
         with mock.patch.dict(os.environ, {"SETR_LLM_API_KEY": "canary"}):

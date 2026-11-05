@@ -1,13 +1,12 @@
 {
-  "tools": [
-    "search"
-  ],
+  "tools": [],
   "settings": {
     "model": "z-ai/glm-5.3-flash",
     "budget": 1024,
     "steps": 3,
-    "per_category": 4,
-    "max_reply_tokens": 400
+    "max_reply_tokens": 400,
+    "build_steps": 5,
+    "build_reply_tokens": 2000
   },
-  "note": "The baseline. The model is set by the first cycle, from chat.config.json."
+  "note": "No active set yet. Cycle 1's `search` used a prepared turns.txt and cannot build its own memory, so the next cycle sets the first one."
 }

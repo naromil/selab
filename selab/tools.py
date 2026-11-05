@@ -2,16 +2,18 @@
 
 Every tool is one verb the agent replies with (`GREP <pattern>`), and returns text that counts
 against the token budget of one call. To add a tool: write a function `(arg, Env) -> Observation`
-and register it in TOOLS. Tools over /memory run in the bash sandbox, where /memory is a per-episode
-copy of the conversation that the agent may change freely: `turns.txt`, one turn per line
-(line n is item id n-1), as `[date] speaker: text`.
+and register it in TOOLS. All of them work on /memory, the folder the agent builds itself (build.py).
+It is writable while building and read-only while answering.
 """
 
 from __future__ import annotations
 
+import os
 import shlex
+import stat
 from collections.abc import Callable
 from dataclasses import dataclass, field
+from pathlib import Path
 
 import numpy as np
 
@@ -33,11 +35,12 @@ class Env:
     conv: Conversation
     question: str
     budget: int  # tokens per tool call
-    item_embs: np.ndarray | None = None
-    embedder: object | None = None  # has embed_one(text) -> vector
+    embedder: object | None = None  # has embed(texts) -> vectors
     sandbox: Sandbox | None = None
+    memory_dir: Path | None = None  # the host's path of /memory
     shown: set[int] = field(default_factory=set)  # every turn shown so far in the episode
-    q: np.ndarray | None = None  # the question's embedding
+    shown_lines: set[str] = field(default_factory=set)  # every memory line SEARCH has shown
+    embeddings: dict[str, np.ndarray] = field(default_factory=dict)  # a cache, by line text
 
 
 @dataclass(frozen=True)
@@ -48,6 +51,8 @@ class Tool:
     run: Callable[[str, Env], Observation]
     multiline: bool = False  # the argument may span lines (file contents, scripts)
     sandboxed: bool = True
+    writes: bool = False  # can change /memory, so an agent can build with it
+    build_only: bool = False  # useless on the read-only memory, so left out while answering
 
 
 def items_in(conv: Conversation, text: str) -> set[int]:
@@ -73,14 +78,43 @@ def _path(arg: str, default: str = "/memory") -> str:
 # The tools
 
 
+MAX_SEARCH_FILE_BYTES = 4 * 1024 * 1024
+
+
+def memory_lines(memory_dir: Path) -> list[str]:
+    """Every non-empty line of the memory's files, as `path:line: text`. This runs outside the sandbox on
+    a folder the agent made, so it reads regular files only: a symlink could point at the gold answers,
+    and a FIFO would hang."""
+    out = []
+    for root, dirs, names in os.walk(memory_dir):
+        dirs.sort()
+        for name in sorted(names):
+            path = Path(root) / name
+            st = os.lstat(path)
+            if not stat.S_ISREG(st.st_mode) or st.st_size > MAX_SEARCH_FILE_BYTES:
+                continue
+            rel = path.relative_to(memory_dir)
+            for n, line in enumerate(path.read_text(errors="replace").splitlines(), 1):
+                if line.strip():
+                    out.append(f"{rel}:{n}: {line.strip()}")
+    return out
+
+
 def search(arg: str, env: Env) -> Observation:
-    """Flat top-k: the most similar turns not yet shown, within the budget."""
-    q = env.embedder.embed_one(arg) if arg.strip() else env.q
-    if q is None:
-        q = env.embedder.embed_one(env.question)
-    ids = flat_topk(env.item_embs, env.conv.items, q, env.budget * 4)
-    ids = pack(env.conv.items, [i for i in ids if i not in env.shown], env.budget)
-    return Observation("\n".join(f"[id={i}] {env.conv.items[i]}" for i in ids), set(ids))
+    """Flat top-k over the lines of the agent's memory: the most similar not yet shown, within the budget."""
+    lines = memory_lines(env.memory_dir)
+    lines = [line for line in lines if line not in env.shown_lines]
+    if not lines:
+        return Observation("(no lines in /memory to search)")
+    missing = [line for line in lines if line not in env.embeddings]
+    if missing:
+        env.embeddings.update(zip(missing, env.embedder.embed(missing)))
+    q = env.embedder.embed([arg.strip() or env.question])[0]
+    embs = np.stack([env.embeddings[line] for line in lines])
+    ids = flat_topk(embs, lines, q, env.budget)
+    env.shown_lines.update(lines[i] for i in ids)
+    text = "\n".join(lines[i] for i in ids)
+    return Observation(text, items_in(env.conv, text))
 
 
 def ls(arg: str, env: Env) -> Observation:
@@ -131,16 +165,17 @@ def bash(arg: str, env: Env) -> Observation:
 TOOLS: dict[str, Tool] = {
     t.name.lower(): t
     for t in (
-        Tool("SEARCH", "SEARCH <query>", "the conversation turns most similar to the query "
-             "(turns not shown may still exist); each call skips turns already shown", search, sandboxed=False),
+        Tool("SEARCH", "SEARCH <query>", "the lines of your /memory files most similar to the query "
+             "(other lines may still matter); each call skips lines already shown", search, sandboxed=False),
         Tool("LS", "LS [dir]", "list a directory in /memory with line counts", ls),
         Tool("READ", "READ <file> [first_line [last_line]]", "print lines of a file (default 100 lines)", read),
         Tool("GREP", "GREP <regex> [file]", "case-insensitive extended-regex search with line numbers; "
              "quote a pattern with spaces", grep),
-        Tool("WRITE", "WRITE <file>\\n<contents>", "create or replace a file in /memory (e.g. notes); "
-             "the contents go on the lines after the command", write, multiline=True),
-        Tool("BASH", "BASH <command>", "run any bash command (grep, sed, awk, python3, ...); /memory is "
-             "yours to reorganize, /work is scratch", bash, multiline=True),
+        Tool("WRITE", "WRITE <file>\\n<contents>", "create or replace a file in /memory, making any folders "
+             "it needs; the contents go on the lines after the command", write, multiline=True, writes=True,
+             build_only=True),
+        Tool("BASH", "BASH <command>", "run any bash command (grep, sed, awk, python3, ...); /work is scratch",
+             bash, multiline=True, writes=True),
     )
 }  # fmt: skip
 

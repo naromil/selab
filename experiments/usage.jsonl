@@ -1,0 +1,8 @@
+{"date": "2026-11-04", "questions": 196, "note": "cycle 1: control on dev (run 1)"}
+{"date": "2026-11-04", "questions": 196, "note": "cycle 1: control on dev (run 2)"}
+{"date": "2026-11-04", "questions": 196, "note": "cycle 1: candidate search+grep+read on dev (run 1)"}
+{"date": "2026-11-04", "questions": 196, "note": "cycle 1: candidate search+grep+read on dev (run 2)"}
+{"date": "2026-11-04", "questions": 196, "note": "cycle 1: candidate grep+read+write on dev (run 1)"}
+{"date": "2026-11-04", "questions": 196, "note": "cycle 1: candidate grep+read+write on dev (run 2)"}
+{"date": "2026-11-04", "questions": 196, "note": "cycle 1: control on holdout (run 1)"}
+{"date": "2026-11-04", "questions": 196, "note": "cycle 1: control on holdout (run 2)"}

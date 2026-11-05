@@ -1,16 +1,22 @@
-"""The agent loop on LoCoMo: an LLM agent answers each question through a chosen tool set.
+"""The test on LoCoMo: an LLM agent builds its own memory, then answers each question from it.
 
-Tools live in tools.py (`--tools search,grep,read`). With `search` the agent starts from the flat
-top-k turns for the question (the baseline); with bash tools only, it starts from a listing of
-/memory, its own writable copy of the conversation. Each call returns at most --budget tokens.
+Build (build.py): the agent gets the conversation one session at a time, starting from an empty
+/memory. `--memory <id>` reuses an earlier build instead, for when the build tools are not what is being
+tested. Answer: each question gets a new episode over the same memory, mounted read-only, so answers
+cannot affect each other. Tools live in tools.py (`--tools search,grep,read`). `--build-tools` sets the
+build's tools when they differ from `--tools`. Each call returns at most --budget tokens.
 
 Scored with the official LoCoMo metrics (locomo_score.py): F1 for categories 1-4; for category 5
 (adversarial: the asked-about thing is NOT in the conversation) a point for answering "not
 mentioned". Also recorded: context tokens read, follow-ups used, tools used, and whether any gold
-evidence turn was ever shown. `--record` adds the run to experiments/ (see ledger.py).
+evidence turn was ever shown verbatim (notes that reword a turn do not count, so this undercounts).
+Build tokens are recorded separately. `--record` adds the run to experiments/ (see ledger.py).
 
-    python -m selab.agent --llm-config chat.config.json [--tools search] [--record --note "..."]
-                           [--conv ...] [--per-category 4] [--budget 1024] [--steps 3] [--seed 0]
+Questions count against the daily limit in experiments/PROTOCOL.md. Only `--release` may go over it.
+
+    python -m selab.agent --llm-config chat.config.json --tools search,write [--record --note "..."]
+                           [--memory <id>] [--build-tools ...] [--build-steps 5]
+                           [--conv ...] [--per-category 1] [--budget 1024] [--steps 3] [--seed 0]
 """
 
 from __future__ import annotations
@@ -18,30 +24,28 @@ from __future__ import annotations
 import argparse
 import json
 import random
-import re
 import statistics
-import tempfile
 from concurrent.futures import ThreadPoolExecutor
 from dataclasses import dataclass, field
 
-import numpy as np
-
-from . import ledger
+from . import build, ledger
 from .embed import Embedder
 from .flat import estimate_tokens
 from .llm import Llm, add_llm_args, llm_from_args
-from .locomo import Conversation, export_memory, load_conversations
+from .locomo import Conversation, load_conversations
 from .locomo_score import score_generation
 from .paths import OUT
 from .sandbox import Sandbox
 from .tools import TOOLS, Env, Observation, Tool, budget_bytes, resolve, tool_set_name
+from .replies import parse_action
 
 # Labels checked against the data (246/321 category-2 questions start with "When").
 CATEGORIES = {1: "multi-hop", 2: "temporal", 3: "open-domain", 4: "single-hop", 5: "adversarial"}
 
 PROMPT = """You are answering a question about a long, multi-session conversation between two people.
-You cannot read the conversation directly, only through your tools.
-{memory}
+The conversation is gone. /memory is the folder you built while it went on, and it is now read-only.
+Your tools are the only way to read it.
+
 Tools, one call per reply:
 {tools}
 
@@ -52,11 +56,6 @@ Question: {question}
 You have {left} tool call(s) left. Reply with exactly one tool call{or_tool}, or
 ANSWER: <short phrase, using exact words from the retrieved text where possible>
 If you are confident the conversation does not contain the answer, reply: ANSWER: Not mentioned in the conversation."""
-
-MEMORY = """/memory holds the conversation as turns.txt, one turn per line: `[date] speaker: text`. It is your
-own copy for this question: you may add notes, indexes or reorganized files there.
-"""
-
 
 @dataclass
 class Episode:
@@ -71,33 +70,6 @@ class Episode:
         self.shown |= items
 
 
-def parse_action(reply: str, tools: list[Tool] | None = None) -> tuple[str, str]:
-    """The last `VERB[:] arg` in the reply. The argument may continue on later lines: joined into one
-    line, except for multiline tools (file contents, scripts), whose text is kept as written."""
-    tools = tools if tools is not None else [TOOLS["search"]]
-    verbs = ["ANSWER", *(t.name for t in tools)]
-    action_re = re.compile(rf"^[ \t`]*({'|'.join(verbs)})\b[ \t]*:?", re.IGNORECASE | re.MULTILINE)
-    matches = list(action_re.finditer(reply))
-    multiline = {t.name for t in tools if t.multiline}
-    # the first multiline call wins: its text may itself contain lines that look like calls
-    for m in matches:
-        if m.group(1).upper() in multiline:
-            return m.group(1).upper(), _strip_fence(reply[m.end() :])
-    if not matches:
-        return "ANSWER", reply.strip()
-    m = matches[-1]
-    return m.group(1).upper(), " ".join(reply[m.end() :].split()).strip("`").strip()
-
-
-def _strip_fence(text: str) -> str:
-    text = text.strip("\n").rstrip()
-    lines = text.split("\n")
-    if len(lines) > 1 and lines[-1].strip() == "```":
-        lines = lines[:-1]
-    text = "\n".join(lines)
-    return text[1:-1] if text.startswith("`") and text.endswith("`") and "\n" not in text else text
-
-
 def initial(tools: list[Tool], env: Env) -> tuple[str, Observation]:
     """What the agent sees before its first call: a search for the question, else the memory listing."""
     names = {t.name for t in tools}
@@ -108,21 +80,27 @@ def initial(tools: list[Tool], env: Env) -> tuple[str, Observation]:
     return "start", Observation("")
 
 
-def run_episode(conv: Conversation, qa: dict, q: np.ndarray, ctx: dict) -> dict:
-    tools: list[Tool] = ctx.get("tools") or [TOOLS["search"]]
+def answer_tools(tools: list[Tool]) -> list[Tool]:
+    return [t for t in tools if not t.build_only]
+
+
+def run_episode(conv: Conversation, qa: dict, ctx: dict) -> dict:
+    """Answer one question from the memory in ctx["memory_dir"], which the agent cannot change."""
+    tools = answer_tools(ctx.get("tools") or [TOOLS["search"]])
     if any(t.sandboxed for t in tools):
-        with tempfile.TemporaryDirectory(prefix="memory-") as memory:
-            export_memory(conv, memory)
-            with Sandbox(memory, max_output_bytes=budget_bytes(ctx["budget"]), memory_writable=True) as box:
-                return _episode(conv, qa, {**ctx, "q": q}, tools, box)
-    return _episode(conv, qa, {**ctx, "q": q}, tools, None)
+        with Sandbox(ctx["memory_dir"], max_output_bytes=budget_bytes(ctx["budget"])) as box:
+            return _episode(conv, qa, ctx, tools, box)
+    return _episode(conv, qa, ctx, tools, None)
 
 
 def _episode(conv: Conversation, qa: dict, ctx: dict, tools: list[Tool], box: Sandbox | None) -> dict:
     llm: Llm = ctx["llm"]
     steps = ctx["steps"]
     by_name = {t.name: t for t in tools}
-    env = Env(conv, qa["question"], ctx["budget"], ctx.get("item_embs"), ctx.get("embedder"), box, q=ctx.get("q"))
+    env = Env(
+        conv, qa["question"], ctx["budget"], ctx.get("embedder"), box, ctx["memory_dir"],
+        embeddings=ctx.setdefault("embeddings", {}),
+    )  # fmt: skip
     ep = Episode()
 
     def observe(label: str, obs: Observation) -> None:
@@ -135,7 +113,6 @@ def _episode(conv: Conversation, qa: dict, ctx: dict, tools: list[Tool], box: Sa
     for left in range(steps, -1, -1):
         reply = llm.complete(
             PROMPT.format(
-                memory=MEMORY if box is not None else "",
                 tools=tool_lines,
                 question=qa["question"],
                 history="\n\n".join(ep.history),
@@ -144,7 +121,7 @@ def _episode(conv: Conversation, qa: dict, ctx: dict, tools: list[Tool], box: Sa
             ),
             max_tokens=ctx.get("max_reply_tokens", 400),
         )
-        verb, arg = parse_action(reply, tools)
+        verb, arg, _ = parse_action(reply, tools)
         ep.actions.append(f"{verb} {arg}")
         if verb == "ANSWER" or left == 0:
             answer = arg if verb == "ANSWER" else reply
@@ -197,12 +174,17 @@ def report(rows: list[dict], name: str = "flat") -> str:
 def main() -> None:
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     ap.add_argument("--conv", nargs="*")
-    ap.add_argument("--per-category", type=int, default=4, help="questions per category per conversation")
+    ap.add_argument("--per-category", type=int, default=1, help="questions per category per conversation")
     ap.add_argument("--budget", type=int, default=1024, help="token budget per tool call")
     ap.add_argument("--steps", type=int, default=3, help="max follow-up tool calls")
     ap.add_argument("--tools", default="search", help=f"comma-separated tool set from: {','.join(TOOLS)}")
     ap.add_argument("--seed", type=int, default=0, help="question sample; keep it fixed to compare runs")
     ap.add_argument("--max-reply-tokens", type=int, default=400)
+    ap.add_argument("--memory", help="reuse this built memory (see experiments/memories/) instead of building")
+    ap.add_argument("--build-tools", help="tools for the build, if not the same as --tools")
+    ap.add_argument("--build-steps", type=int, default=5, help="max tool calls per session while building")
+    ap.add_argument("--build-reply-tokens", type=int, default=2000, help="reply limit while building")
+    ap.add_argument("--release", action="store_true", help="a release's full-set run: may pass the daily limit")
     ap.add_argument("--workers", type=int, default=8)
     ap.add_argument("--record", action="store_true", help="add the run to experiments/ (ledger + rows)")
     ap.add_argument("--note", default="", help="why this run was made, for the ledger")
@@ -216,11 +198,38 @@ def main() -> None:
     except ValueError as e:
         ap.error(str(e))
 
-    embedder = Embedder()
+    try:
+        build_tools = resolve(args.build_tools or args.tools)
+        manifest = build.load_manifest(args.memory) if args.memory else None
+    except ValueError as e:
+        ap.error(str(e))
+    if not answer_tools(tools):
+        ap.error("--tools needs a tool that can read the memory when answering")
+    if not manifest and not build.can_build(build_tools):
+        ap.error("the build needs a tool that can write (write, bash): add one, or set --build-tools or --memory")
+
+    convs = load_conversations(args.conv)
     rng = random.Random(args.seed)
+    samples = [(conv, sample(conv, args.per_category, rng)) for conv in convs]
+    questions = sum(len(qas) for _, qas in samples)
+    if not args.release and (why := ledger.over_daily_limit(questions)):
+        ap.error(f"{why}. Use a smaller sample, wait until tomorrow (UTC), or pass --release for a release's full-set run.")
+
+    embedder = Embedder()
+    if manifest:
+        missing = [conv.id for conv in convs if conv.id not in manifest["convs"]]
+        if missing:
+            ap.error(f"memory {args.memory} has no build of {missing}")
+    else:
+        settings = build.BuildSettings(build_tools, args.budget, args.build_steps, args.build_reply_tokens)
+        manifest = build.build_memories(convs, llm, embedder, settings, args.workers)
+        print(f"built memory {manifest['id']}: {manifest['tokens']} estimated tokens")
+
+    ledger.charge_questions(questions, args.note)
     jobs = []
-    for conv in load_conversations(args.conv):
-        qas = sample(conv, args.per_category, rng)
+    for conv, qas in samples:
+        memory_dir = build.memory_path(manifest["id"], conv.id)
+        memory_dir.mkdir(parents=True, exist_ok=True)  # git does not keep a folder the agent left empty
         ctx = {
             "llm": llm,
             "embedder": embedder,
@@ -228,9 +237,9 @@ def main() -> None:
             "steps": args.steps,
             "tools": tools,
             "max_reply_tokens": args.max_reply_tokens,
-            "item_embs": embedder.embed(conv.items),
+            "memory_dir": memory_dir,
         }
-        jobs += [(conv, qa, q, ctx) for qa, q in zip(qas, embedder.embed([qa["question"] for qa in qas]))]
+        jobs += [(conv, qa, ctx) for qa in qas]
 
     with ThreadPoolExecutor(args.workers) as pool:
         rows = list(pool.map(lambda j: run_episode(*j), jobs))
@@ -244,6 +253,14 @@ def main() -> None:
     print(table)
     if args.record:
         config = {k: getattr(args, k) for k in ("conv", "per_category", "budget", "steps", "seed", "max_reply_tokens")}
+        config |= {
+            "memory": manifest["id"],
+            "memory_reused": bool(args.memory),
+            "build_tools": manifest["build_tools"],
+            "build_tokens": sum(
+                s["tokens_in"] + s["tokens_out"] for c, s in manifest["convs"].items() if c in {c.id for c in convs}
+            ),
+        }
         run_id = ledger.record(rows, [t.name.lower() for t in tools], llm.model, config, args.note)
         print(f"recorded as {run_id}")
 

@@ -1,4 +1,4 @@
-"""Flat top-k retrieval: the baseline every memory tool is compared against."""
+"""Flat top-k retrieval, used by the single-shot baseline (eval.py) and the SEARCH tool."""
 
 from __future__ import annotations
 
