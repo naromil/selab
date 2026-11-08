@@ -33,6 +33,7 @@ python3 -m selab.eval [--conv conv-26]
 python3 -m selab.agent --llm-config chat.config.json --tools search,write --conv conv-26 [--per-category 1] [--budget 1024] [--steps 3]
 python3 -m selab.agent --llm-config chat.config.json --tools grep,read --memory <id> --record --note "why"
 python3 -m selab.ledger list            # or: compare <ids> vs <ids>, best, usage
+python3 scripts/viewer.py                # out/viewer.html: every run's calls and answers, and each build session by session
 ```
 
 `--llm-config` reads the `chat` section (`base_url`, `model`, optional `api_key`, `timeout_s`) of a
