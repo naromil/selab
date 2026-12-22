@@ -93,6 +93,16 @@ runs predate the build phase: the agent searched the original turns, not a memor
 | agent: evidence ever shown | 83–84% |
 | agent: context tokens read | ~2350 |
 
+## How this was made
+
+AI agents, mainly Claude Code, wrote the code and ran the experiments. The notes and answers under
+`experiments/` were written by the model being tested. I set the goal, the rule that the agent must
+build its own memory, and the test budget.
+
+I also decided what the results meant: most of the differences were noise, and the test data was too
+small and too poor to settle the question. So I stopped looking for a special tool set and moved to
+basic file tools, good instructions, and a separate step that reviews and connects notes later.
+
 ## Licence
 
 [MIT](LICENSE), except the parts that come from others, listed in
