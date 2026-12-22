@@ -3,7 +3,7 @@
 # Hashes are pinned so an upstream change fails loudly instead of silently moving benchmark numbers.
 #
 # all-MiniLM-L6-v2: https://huggingface.co/sentence-transformers/all-MiniLM-L6-v2 (Apache-2.0)
-# LoCoMo: https://github.com/snap-research/locomo (MIT); cite Maharana et al., ACL 2024
+# LoCoMo: https://github.com/snap-research/locomo (CC BY-NC 4.0, non-commercial); cite Maharana et al., ACL 2024
 
 set -euo pipefail
 

@@ -92,3 +92,10 @@ runs predate the build phase: the agent searched the original turns, not a memor
 | agent: score, adversarial | 0.33–0.35 |
 | agent: evidence ever shown | 83–84% |
 | agent: context tokens read | ~2350 |
+
+## Licence
+
+[MIT](LICENSE), except the parts that come from others, listed in
+[THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md): `selab/locomo_score.py`, `experiments/runs/` and
+`experiments/memories/` derive from LoCoMo and are CC BY-NC 4.0 (non-commercial), and
+`selab/porter.py` is Apache-2.0.

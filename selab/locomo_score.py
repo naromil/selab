@@ -1,4 +1,7 @@
-"""The official LoCoMo QA metric (port of task_eval/evaluation.py from snap-research/locomo)."""
+"""The official LoCoMo QA metric (port of task_eval/evaluation.py from snap-research/locomo).
+
+CC BY-NC 4.0 like the original, not MIT: see THIRD_PARTY_NOTICES.md.
+"""
 
 from __future__ import annotations
 

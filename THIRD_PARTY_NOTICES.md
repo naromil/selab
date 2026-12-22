@@ -1,5 +1,23 @@
 # Third-party notices
 
+## LoCoMo (dataset and scoring code)
+
+- **Project:** [snap-research/locomo](https://github.com/snap-research/locomo)
+- **Authors:** Adyasha Maharana, Dong-Ho Lee, Sergey Tulyakov, Mohit Bansal, Francesco Barbieri and
+  Yuwei Fang, *Evaluating Very Long-Term Conversational Memory of LLM Agents*, ACL 2024
+  ([arXiv:2402.17753](https://arxiv.org/abs/2402.17753))
+- **License:** [CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/) (attribution,
+  non-commercial use only), provided without warranties
+- **Used for, with changes:**
+  - `selab/locomo_score.py`: the QA metric of `task_eval/evaluation.py`, rewritten as a small port.
+  - `experiments/runs/`: questions and gold answers from the dataset, with quoted conversation turns,
+    next to the tested agents' own calls, answers and scores.
+  - `experiments/memories/`: notes that the tested agents wrote from the conversations, and the
+    transcripts of writing them.
+
+These files stay under CC BY-NC 4.0; the MIT license in `LICENSE` does not cover them. The dataset
+itself is not included: `scripts/fetch_data.sh` downloads it.
+
 ## NLTK (Porter stemmer)
 
 - **Project:** [nltk/nltk](https://github.com/nltk/nltk)
