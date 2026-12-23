@@ -178,6 +178,7 @@ def build_data() -> dict:
 PAGE = r"""<!doctype html>
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>SELab Run Viewer</title>
+<link rel="icon" href="data:,">
 <style>
 :root{--bg:#fbfbfa;--panel:#fff;--ink:#1d1d1b;--muted:#6b6b66;--line:#e4e3de;--accent:#2f5bd3;--warn:#a35a00;--bad:#b3261e;
 --s0:#f4d6d3;--s1:#f7e3c4;--s2:#eef0c8;--s3:#d5ecd0;--s4:#b9e0b4;--mono:ui-monospace,SFMono-Regular,Menlo,monospace}
@@ -187,7 +188,7 @@ PAGE = r"""<!doctype html>
 header{display:flex;gap:16px;align-items:center;padding:10px 16px;border-bottom:1px solid var(--line);background:var(--panel);position:sticky;top:0;z-index:5}
 header h1{font-size:15px;margin:0}nav button{background:none;border:0;padding:6px 10px;color:var(--muted);cursor:pointer;font:inherit;border-radius:6px}
 nav button.on{color:var(--ink);background:var(--bg);font-weight:600}
-main{padding:16px}.muted{color:var(--muted)}.small{font-size:12px}
+main{padding:16px}.intro{max-width:92ch;margin:0 0 16px}.intro p{margin:0 0 6px}.intro a{color:var(--accent)}.muted{color:var(--muted)}.small{font-size:12px}
 .bar{display:flex;flex-wrap:wrap;gap:6px 14px;align-items:center;margin-bottom:12px}
 .chip{display:inline-flex;gap:5px;align-items:center;border:1px solid var(--line);border-radius:14px;padding:2px 9px;background:var(--panel);font-size:12px;cursor:pointer}
 .chip input{margin:0}.chip.invalid{border-style:dashed;color:var(--muted)}
@@ -222,7 +223,13 @@ select{font:inherit;padding:4px 6px;background:var(--panel);color:var(--ink);bor
 </style></head><body>
 <header><h1>SELab Run Viewer</h1><nav><button data-tab="q" class="on">Answering</button><button data-tab="b">Builds</button></nav>
 <span class="muted small" id="gen"></span></header>
-<main><div id="q"></div><div id="b" hidden></div></main>
+<main><div class="intro"><p><a href="https://github.com/naromil/selab">SELab</a> tests which tools an AI agent needs to keep its own memory in files. Under <b>Builds</b>, an agent reads a long
+conversation one session at a time and writes notes about it. Under <b>Answering</b>, an agent answers questions with a given set of tools, one column per run: from those notes since
+5 November, from the conversation itself before that. Most of the differences are noise, which is what
+<a href="https://github.com/naromil/selab/blob/main/experiments/DECISIONS.md">the lab concluded</a>.</p>
+<p class="muted small">Conversations, questions and gold answers: <a href="https://github.com/snap-research/locomo">LoCoMo</a> (Maharana et al., ACL 2024),
+<a href="https://creativecommons.org/licenses/by-nc/4.0/">CC BY-NC 4.0</a>, shown beside the agents' own notes, calls, answers and scores. This page is under the same licence.</p></div>
+<div id="q"></div><div id="b" hidden></div></main>
 <script>
 const D = __DATA__;
 const $ = (t, a = {}, ...kids) => { const e = document.createElement(t); for (const [k, v] of Object.entries(a)) { if (k === 'class') e.className = v; else if (k.startsWith('on')) e[k] = v; else e.setAttribute(k, v); } for (const k of kids.flat()) if (k != null) e.append(k.nodeType ? k : String(k)); return e; };

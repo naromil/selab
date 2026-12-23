@@ -1,5 +1,6 @@
 #!/usr/bin/env bash
 # Download the embedding model and the LoCoMo dataset into data/ (gitignored). Idempotent.
+# `fetch_data.sh locomo` takes the dataset alone, which is all scripts/viewer.py needs.
 # Hashes are pinned so an upstream change fails loudly instead of silently moving benchmark numbers.
 #
 # all-MiniLM-L6-v2: https://huggingface.co/sentence-transformers/all-MiniLM-L6-v2 (Apache-2.0)
@@ -25,6 +26,8 @@ fetch() { # fetch <url> <dest> <sha256>
     echo "$sha  $dest" | sha256sum --check --quiet
 }
 
-fetch "$MINILM/onnx/model.onnx" "$DATA/all-minilm-l6-v2/model.onnx" 6fd5d72fe4589f189f8ebc006442dbb529bb7ce38f8082112682524616046452
-fetch "$MINILM/vocab.txt" "$DATA/all-minilm-l6-v2/vocab.txt" 07eced375cec144d27c900241f3e339478dec958f92fddbc551f295c992038a3
+if [[ "${1:-}" != locomo ]]; then
+    fetch "$MINILM/onnx/model.onnx" "$DATA/all-minilm-l6-v2/model.onnx" 6fd5d72fe4589f189f8ebc006442dbb529bb7ce38f8082112682524616046452
+    fetch "$MINILM/vocab.txt" "$DATA/all-minilm-l6-v2/vocab.txt" 07eced375cec144d27c900241f3e339478dec958f92fddbc551f295c992038a3
+fi
 fetch "$LOCOMO" "$DATA/locomo/locomo10.json" 79fa87e90f04081343b8c8debecb80a9a6842b76a7aa537dc9fdf651ea698ff4

@@ -4,6 +4,9 @@ A lab for finding the best set of tools for an agent to manage a memory director
 maintenance and retrieval. The objective and the way of working are in `experiments/PROTOCOL.md`. It
 needs no other repository: the data comes from `scripts/fetch_data.sh`.
 
+**[See every run in the browser](https://naromil.github.io/selab/)**: what each agent wrote into its memory, and
+what it answered from it.
+
 ## Modules
 
 | File | What it holds |
